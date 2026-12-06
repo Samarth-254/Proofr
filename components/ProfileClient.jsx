@@ -31,6 +31,7 @@ const CITIES = ['Bengaluru', 'Delhi-NCR', 'Mumbai', 'Hyderabad', 'Pune', 'Chenna
 export default function ProfileClient({ initialProfile }) {
   const [profile, setProfile] = useState(() => ({ ...EMPTY_PROFILE, ...(initialProfile || {}) }));
   const [whatWeRead, setWhatWeRead] = useState([]);
+  const [storedPdfName, setStoredPdfName] = useState(null);
   const [parsing, setParsing] = useState(false);
   const [saving, setSaving] = useState(false);
   const [toast, setToast] = useState(null);
@@ -62,7 +63,8 @@ export default function ProfileClient({ initialProfile }) {
       const fd = new FormData();
       fd.append('file', file);
       const upRes = await fetch('/api/cv-upload', { method: 'POST', body: fd });
-      const upOk = upRes.ok;
+      const upData = upRes.ok ? await upRes.json() : null;
+      if (upData?.stored) setStoredPdfName(upData.fileName);
 
       setProfile((prev) => ({
         ...prev,
@@ -76,8 +78,8 @@ export default function ProfileClient({ initialProfile }) {
       }));
       setToast({
         type: 'ok',
-        msg: upOk
-          ? 'CV parsed & stored locally on server. Review & save below.'
+        msg: upData?.stored
+          ? `CV parsed & stored on server (${upData.fileName}). Review & save below.`
           : 'CV parsed locally. Review & save below.',
       });
     } catch (err) {
@@ -185,6 +187,19 @@ export default function ProfileClient({ initialProfile }) {
             </span>
             <input type="file" accept="application/pdf" onChange={handlePdfUpload} className="hidden" />
           </label>
+          {storedPdfName && (
+            <div className="flex items-center justify-between border border-[var(--rule)] bg-[var(--paper-2)]/50 px-3 py-2 font-mono text-[11px]">
+              <span className="truncate">Stored: {storedPdfName}</span>
+              <a
+                href="/api/cv-upload"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline text-[var(--proof-red)] shrink-0 ml-2"
+              >
+                View PDF ↗
+              </a>
+            </div>
+          )}
 
           {whatWeRead.length > 0 && (
             <div className="space-y-2 border-t border-[var(--rule)] pt-4">

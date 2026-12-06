@@ -2,9 +2,42 @@
 
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { Check, RefreshCw, Send, Sparkles, Clock } from 'lucide-react';
+import { Check, Copy, Eye, Pencil, RefreshCw, Send, Sparkles, Clock } from 'lucide-react';
 import { lintDraft, stripFootnotes, TONES } from '@/lib/services/composer';
-import { Chip, EmptyState, MarginNote, ProofStamp, SectionHeader } from './ui/ManuscriptPrimitives';
+import { Chip, EmptyState, FootnoteMarker, MarginNote, ProofStamp, SectionHeader } from './ui/ManuscriptPrimitives';
+
+function AnnotatedBody({ body, activeNote, onSelectNote }) {
+  const lines = String(body || '').split('\n');
+  return (
+    <div className="border border-[var(--rule)] bg-[var(--paper)] p-4 text-sm leading-relaxed space-y-2.5 min-h-[210px]">
+      {lines.map((line, lIdx) => {
+        if (!line.trim()) return <div key={lIdx} className="h-1" />;
+        const parts = line.split(/(\[\d+\])/g);
+        return (
+          <p key={lIdx}>
+            {parts.map((part, pIdx) => {
+              const m = part.match(/^\[(\d+)\]$/);
+              if (m) {
+                const num = Number(m[1]);
+                return (
+                  <FootnoteMarker
+                    key={pIdx}
+                    number={num}
+                    active={activeNote === num}
+                    onClick={() => onSelectNote(num)}
+                  >
+                    receipt
+                  </FootnoteMarker>
+                );
+              }
+              return <span key={pIdx}>{part}</span>;
+            })}
+          </p>
+        );
+      })}
+    </div>
+  );
+}
 
 export default function DraftsClient({
   initialDrafts,
@@ -24,6 +57,7 @@ export default function DraftsClient({
     return initialDrafts[0]?.id || null;
   });
   const [activeNote, setActiveNote] = useState(1);
+  const [editMode, setEditMode] = useState(false);
   const [busy, setBusy] = useState(false);
   const [sendResult, setSendResult] = useState(null);
   const [toast, setToast] = useState(null);
@@ -301,15 +335,45 @@ export default function DraftsClient({
                 </div>
 
                 <div>
-                  <label className="block font-mono text-[10px] uppercase text-[var(--ink-2)] mb-1">
-                    Body (footnote markers [1], [2] are stripped automatically on send)
-                  </label>
-                  <textarea
-                    rows={9}
-                    value={activeDraft.body}
-                    onChange={(e) => updateActiveLocal({ body: e.target.value })}
-                    className="w-full border border-[var(--rule)] bg-[var(--paper)] px-3 py-2 text-sm leading-relaxed"
-                  />
+                  <div className="flex items-center justify-between mb-1">
+                    <label className="block font-mono text-[10px] uppercase text-[var(--ink-2)]">
+                      Body (markers [1], [2] stripped automatically on send)
+                    </label>
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => setEditMode((v) => !v)}
+                        className="inline-flex items-center gap-1 font-mono text-[10px] underline text-[var(--ink-2)] hover:text-[var(--ink)]"
+                      >
+                        {editMode ? <Eye className="h-3 w-3" strokeWidth={1.5} /> : <Pencil className="h-3 w-3" strokeWidth={1.5} />}
+                        {editMode ? 'Proofread View' : 'Edit Text'}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          navigator.clipboard?.writeText(stripFootnotes(activeDraft.body));
+                          setToast({ type: 'ok', msg: 'Copied clean email body (footnotes stripped).' });
+                        }}
+                        className="inline-flex items-center gap-1 font-mono text-[10px] underline text-[var(--ink-2)] hover:text-[var(--ink)]"
+                      >
+                        <Copy className="h-3 w-3" strokeWidth={1.5} /> Copy Clean
+                      </button>
+                    </div>
+                  </div>
+                  {editMode ? (
+                    <textarea
+                      rows={9}
+                      value={activeDraft.body}
+                      onChange={(e) => updateActiveLocal({ body: e.target.value })}
+                      className="w-full border border-[var(--rule)] bg-[var(--paper)] px-3 py-2 text-sm leading-relaxed"
+                    />
+                  ) : (
+                    <AnnotatedBody
+                      body={activeDraft.body}
+                      activeNote={activeNote}
+                      onSelectNote={(n) => setActiveNote(n)}
+                    />
+                  )}
                 </div>
 
                 {/* Live Quality Linter */}

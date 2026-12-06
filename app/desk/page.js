@@ -37,6 +37,7 @@ export default async function DeskPage() {
 
   const dueFollowups = followups.filter((f) => f.status === 'due');
   const draftsAwaiting = drafts.filter((d) => d.status === 'draft');
+  const funnelStages = ['Drafted', 'Test sent', 'Contacted', 'Replied', 'Chat booked'];
 
   const checklist = [
     { label: 'Upload CV or load demo persona', done: Boolean(profile?.name), href: '/profile' },
@@ -70,6 +71,19 @@ export default async function DeskPage() {
           </Link>
         }
       />
+
+      {/* Pipeline Funnel Strip */}
+      <section className="mb-6 grid grid-cols-2 sm:grid-cols-5 border border-[var(--rule)] bg-[var(--paper)] divide-y sm:divide-y-0 sm:divide-x divide-[var(--rule)]">
+        {funnelStages.map((st) => {
+          const count = pipeline.filter((p) => p.stage === st).length;
+          return (
+            <Link key={st} href="/outreach" className="p-3.5 hover:bg-[var(--paper-2)]/50 transition-colors">
+              <p className="font-mono text-[10px] uppercase tracking-widest text-[var(--ink-2)]">{st}</p>
+              <p className="mt-0.5 font-serif text-3xl text-[var(--ink)]">{count}</p>
+            </Link>
+          );
+        })}
+      </section>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* Onboarding + Queue */}

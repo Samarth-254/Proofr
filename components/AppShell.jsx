@@ -62,17 +62,49 @@ export default function AppShell({
   const [query, setQuery] = useState('');
 
   useEffect(() => {
+    let gPressedAt = 0;
+    const shortcutMap = {
+      d: '/desk',
+      p: '/profile',
+      f: '/discover',
+      o: '/dossier',
+      l: '/lists',
+      r: '/drafts',
+      u: '/outreach',
+      w: '/follow-ups',
+      a: '/analytics',
+      m: '/data-room',
+      s: '/settings',
+    };
+
     const onKeyDown = (e) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
         setCmdOpen((v) => !v);
-      } else if (e.key === 'Escape') {
+        return;
+      }
+      if (e.key === 'Escape') {
         setCmdOpen(false);
+        return;
+      }
+      const tag = (e.target?.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable) {
+        return;
+      }
+      const k = e.key.toLowerCase();
+      if (k === 'g') {
+        gPressedAt = Date.now();
+        return;
+      }
+      if (Date.now() - gPressedAt < 900 && shortcutMap[k]) {
+        e.preventDefault();
+        gPressedAt = 0;
+        router.push(shortcutMap[k]);
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, []);
+  }, [router]);
 
   const allItems = useMemo(() => NAV_GROUPS.flatMap((g) => g.items), []);
   const filteredItems = useMemo(() => {
@@ -288,7 +320,10 @@ export default function AppShell({
                         <Icon className="h-4 w-4 text-[var(--ink-2)]" strokeWidth={1.5} />
                         <span>{it.label}</span>
                       </span>
-                      <span className="font-mono text-[10px] text-[var(--ink-2)]">{it.href}</span>
+                      <span className="flex items-center gap-2 font-mono text-[10px] text-[var(--ink-2)]">
+                        <kbd className="border border-[var(--rule)] bg-[var(--paper-2)] px-1">{it.shortcut}</kbd>
+                        <span>{it.href}</span>
+                      </span>
                     </button>
                   </li>
                 );
