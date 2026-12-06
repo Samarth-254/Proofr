@@ -4,12 +4,36 @@ import React from 'react';
 import { ExternalLink } from 'lucide-react';
 
 const STAMP_CONFIG = {
-  confirmed: { label: 'CONFIRMED', color: 'text-[var(--verified)] border-[var(--verified)]' },
-  likely: { label: 'LIKELY', color: 'text-[var(--verified)] border-[var(--verified)]' },
-  handshake_accepted: { label: 'HANDSHAKE', color: 'text-[var(--caution)] border-[var(--caution)]' },
-  catch_all_unverifiable: { label: 'UNVERIFIABLE', color: 'text-[var(--caution)] border-[var(--caution)]' },
-  rejected: { label: 'REJECTED', color: 'text-[var(--proof-red)] border-[var(--proof-red)]' },
-  unknown: { label: 'UNKNOWN', color: 'text-[var(--ink-2)] border-[var(--ink-2)]' },
+  confirmed: {
+    label: 'CONFIRMED',
+    color: 'text-[var(--verified)] border-[var(--verified)]',
+    desc: 'Exact address published directly on an official company page',
+  },
+  likely: {
+    label: 'LIKELY',
+    color: 'text-[var(--verified)] border-[var(--verified)]',
+    desc: 'Inferred from a published employee email pattern on an official page',
+  },
+  handshake_accepted: {
+    label: 'HANDSHAKE',
+    color: 'text-[var(--caution)] border-[var(--caution)]',
+    desc: 'SMTP RCPT TO accepted (250) on a non-catch-all mail server',
+  },
+  catch_all_unverifiable: {
+    label: 'UNVERIFIABLE',
+    color: 'text-[var(--caution)] border-[var(--caution)]',
+    desc: 'Catch-all MX server accepts any address; mailbox cannot be verified via SMTP',
+  },
+  rejected: {
+    label: 'REJECTED',
+    color: 'text-[var(--proof-red)] border-[var(--proof-red)]',
+    desc: 'Top candidate patterns rejected by non-catch-all MX server',
+  },
+  unknown: {
+    label: 'UNKNOWN',
+    color: 'text-[var(--ink-2)] border-[var(--ink-2)]',
+    desc: 'Greylisted, timed out, or probe-unreliable provider (e.g. M365)',
+  },
 };
 
 export function ProofStamp({ outcome = 'unknown', size = 'sm' }) {
@@ -18,7 +42,7 @@ export function ProofStamp({ outcome = 'unknown', size = 'sm' }) {
   return (
     <span
       className={`proof-stamp-anim inline-flex items-center justify-center rounded-full border-2 font-mono font-semibold uppercase tracking-wider select-none ${pad} ${cfg.color}`}
-      title={`Email verification outcome: ${outcome}`}
+      title={cfg.desc}
     >
       {cfg.label}
     </span>

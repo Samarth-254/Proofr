@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { ExternalLink, FileText, ListPlus, Search, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ExternalLink, FileText, ListPlus, Search, X } from 'lucide-react';
 import { Chip, EmptyState, EvidenceLadder, ProofStamp, SectionHeader } from './ui/ManuscriptPrimitives';
 
 export default function DiscoverClient({ initialRows, initialLists, hasProfile }) {
@@ -17,6 +17,8 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
   const [proofFilter, setProofFilter] = useState('All');
   const [sortBy, setSortBy] = useState('score');
   const [compact, setCompact] = useState(false);
+  const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState(15);
   const [selectedIds, setSelectedIds] = useState([]);
   const [targetListId, setTargetListId] = useState(lists[0]?.id || '');
   const [activeRow, setActiveRow] = useState(null);
@@ -57,6 +59,14 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
     return out;
   }, [rows, search, sector, stage, city, hiringFilter, proofFilter, sortBy]);
 
+  const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+  const safePage = Math.min(page, totalPages);
+  const pageStart = (safePage - 1) * pageSize;
+  const paginatedRows = useMemo(
+    () => filtered.slice(pageStart, pageStart + pageSize),
+    [filtered, pageStart, pageSize]
+  );
+
   function applySavedView(view) {
     setSector('All');
     setStage('All');
@@ -71,6 +81,7 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
     } else if (view === 'verified-email') {
       setProofFilter('handshake_accepted');
     }
+    setPage(1);
   }
 
   function toggleSelect(id) {
@@ -191,33 +202,43 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
             <Search className="h-3.5 w-3.5 text-[var(--ink-2)]" strokeWidth={1.5} />
             <input
               value={search}
-              onChange={(e) => setSearch(e.target.value)}
+              onChange={(e) => {
+                setSearch(e.target.value);
+                setPage(1);
+              }}
               placeholder="Search founder, company, reason…"
               className="w-full bg-transparent text-xs outline-none"
             />
           </div>
-          <select value={sector} onChange={(e) => setSector(e.target.value)} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
+          <select value={sector} onChange={(e) => { setSector(e.target.value); setPage(1); }} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
             <option value="All">Sector: All</option>
             {['AI', 'Devtools', 'Fintech', 'B2B SaaS', 'Consumer', 'Health', 'Climate', 'Hiring/Edtech'].map((s) => (
               <option key={s} value={s}>{s}</option>
             ))}
           </select>
-          <select value={city} onChange={(e) => setCity(e.target.value)} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
+          <select value={city} onChange={(e) => { setCity(e.target.value); setPage(1); }} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
             <option value="All">City: All</option>
             {['Bengaluru', 'Delhi-NCR', 'Mumbai', 'Hyderabad', 'Pune', 'Chennai'].map((c) => (
               <option key={c} value={c}>{c}</option>
             ))}
           </select>
-          <select value={hiringFilter} onChange={(e) => setHiringFilter(e.target.value)} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
+          <select value={hiringFilter} onChange={(e) => { setHiringFilter(e.target.value); setPage(1); }} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
             <option value="All">Hiring: All</option>
             <option value="hiring">Actively Hiring</option>
             <option value="entry">Entry-level Friendly</option>
           </select>
-          <select value={sortBy} onChange={(e) => setSortBy(e.target.value)} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
+          <select value={sortBy} onChange={(e) => { setSortBy(e.target.value); setPage(1); }} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
             <option value="score">Sort: Match Score</option>
             <option value="hiring">Sort: Entry-level First</option>
             <option value="company">Sort: Company A–Z</option>
           </select>
+        </div>
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1 pt-1 font-mono text-[10px] text-[var(--ink-2)]">
+          <span>PROOF STAMPS:</span>
+          <span><strong className="text-[var(--verified)]">CONFIRMED</strong> = published on official site</span>
+          <span><strong className="text-[var(--verified)]">LIKELY</strong> = pattern from official email</span>
+          <span><strong className="text-[var(--caution)]">HANDSHAKE</strong> = SMTP accepted (non-catch-all MX)</span>
+          <span><strong className="text-[var(--caution)]">UNVERIFIABLE</strong> = catch-all MX</span>
         </div>
       </div>
 
@@ -270,11 +291,19 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
                 <th className="p-3 w-8">
                   <input
                     type="checkbox"
-                    aria-label="Select all visible"
-                    checked={selectedIds.length > 0 && selectedIds.length === filtered.length}
-                    onChange={(e) =>
-                      setSelectedIds(e.target.checked ? filtered.map((r) => r.founder.id) : [])
+                    aria-label="Select all on current page"
+                    checked={
+                      paginatedRows.length > 0 &&
+                      paginatedRows.every((r) => selectedIds.includes(r.founder.id))
                     }
+                    onChange={(e) => {
+                      const pageIds = paginatedRows.map((r) => r.founder.id);
+                      setSelectedIds((prev) =>
+                        e.target.checked
+                          ? [...new Set([...prev, ...pageIds])]
+                          : prev.filter((id) => !pageIds.includes(id))
+                      );
+                    }}
                   />
                 </th>
                 <th className="p-3 w-14">Rank</th>
@@ -287,26 +316,11 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
               </tr>
             </thead>
             <tbody className="divide-y divide-[var(--rule)]">
-              {filtered.map((row, idx) => {
+              {paginatedRows.map((row, idx) => {
                 const { founder, startup, emailEvidence, score, reasons } = row;
                 const topReason = reasons[0];
-                async function quickDraftOne(founderId) {
-    setBusy(true);
-    try {
-      const res = await fetch('/api/drafts', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'generate', founderIds: [founderId] }),
-      });
-      if (res.ok) {
-        router.push(`/drafts?founder=${encodeURIComponent(founderId)}`);
-      }
-    } finally {
-      setBusy(false);
-    }
-  }
-
-  return (
+                const globalRank = pageStart + idx + 1;
+                return (
                   <tr
                     key={founder.id}
                     onClick={() => setActiveRow(row)}
@@ -326,7 +340,7 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
                     </td>
                     <td className={compact ? 'px-3 py-2' : 'p-3'}>
                       <span className="font-serif text-2xl leading-none text-[var(--ink)]">
-                        {String(idx + 1).padStart(2, '0')}
+                        {String(globalRank).padStart(2, '0')}
                       </span>
                     </td>
                     <td className={compact ? 'px-3 py-2' : 'p-3'}>
@@ -390,6 +404,62 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
               })}
             </tbody>
           </table>
+
+          {/* Pagination Bar */}
+          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--rule)] bg-[var(--paper-2)]/40 px-4 py-3 font-mono text-xs">
+            <div className="flex items-center gap-3 text-[var(--ink-2)]">
+              <span>
+                Showing <strong className="text-[var(--ink)]">{pageStart + 1}–{Math.min(pageStart + pageSize, filtered.length)}</strong> of{' '}
+                <strong className="text-[var(--ink)]">{filtered.length}</strong> founders
+              </span>
+              <select
+                value={pageSize}
+                onChange={(e) => {
+                  setPageSize(Number(e.target.value));
+                  setPage(1);
+                }}
+                aria-label="Rows per page"
+                className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1 text-[11px] text-[var(--ink)]"
+              >
+                <option value={15}>15 / page</option>
+                <option value={25}>25 / page</option>
+                <option value={50}>50 / page</option>
+              </select>
+            </div>
+
+            <div className="flex items-center gap-1">
+              <button
+                type="button"
+                disabled={safePage <= 1}
+                onClick={() => setPage((p) => Math.max(1, p - 1))}
+                className="inline-flex items-center gap-1 border border-[var(--rule)] bg-[var(--paper)] px-2.5 py-1 hover:border-[var(--ink)] disabled:opacity-40"
+              >
+                <ChevronLeft className="h-3.5 w-3.5" strokeWidth={1.5} /> Prev
+              </button>
+              {Array.from({ length: totalPages }, (_, i) => i + 1).map((pNum) => (
+                <button
+                  key={pNum}
+                  type="button"
+                  onClick={() => setPage(pNum)}
+                  className={`border px-2.5 py-1 ${
+                    pNum === safePage
+                      ? 'border-[var(--ink)] bg-[var(--ink)] text-[var(--paper)] font-semibold'
+                      : 'border-[var(--rule)] bg-[var(--paper)] text-[var(--ink-2)] hover:border-[var(--ink)]'
+                  }`}
+                >
+                  {pNum}
+                </button>
+              ))}
+              <button
+                type="button"
+                disabled={safePage >= totalPages}
+                onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                className="inline-flex items-center gap-1 border border-[var(--rule)] bg-[var(--paper)] px-2.5 py-1 hover:border-[var(--ink)] disabled:opacity-40"
+              >
+                Next <ChevronRight className="h-3.5 w-3.5" strokeWidth={1.5} />
+              </button>
+            </div>
+          </div>
         </div>
       )}
 
