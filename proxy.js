@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { clerkMiddleware, createRouteMatcher } from '@clerk/nextjs/server';
+import { isClerkServerActive } from './lib/auth/clerk-config.js';
 
 const isProtectedRoute = createRouteMatcher([
   '/profile(.*)',
@@ -24,10 +25,6 @@ const isProtectedRoute = createRouteMatcher([
   '/api/workspace(.*)',
 ]);
 
-const hasClerkKeys = Boolean(
-  process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY && process.env.CLERK_SECRET_KEY
-);
-
 const clerkHandler = clerkMiddleware(async (auth, req) => {
   if (isProtectedRoute(req)) {
     await auth.protect();
@@ -35,7 +32,7 @@ const clerkHandler = clerkMiddleware(async (auth, req) => {
 });
 
 export default function proxy(req, event) {
-  if (!hasClerkKeys) {
+  if (!isClerkServerActive()) {
     return NextResponse.next();
   }
   return clerkHandler(req, event);

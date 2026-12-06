@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { Show, UserButton } from '@clerk/nextjs';
+import { isClerkClientActive } from '@/lib/auth/clerk-config';
 import {
   Bell,
   BookOpen,
@@ -237,7 +238,7 @@ export default function AppShell({
             >
               {workspaceCode}
             </Link>
-            {process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ? (
+            {isClerkClientActive() ? (
               <Show when="signed-in">
                 <UserButton />
               </Show>

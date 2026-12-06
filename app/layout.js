@@ -1,5 +1,6 @@
 import { Instrument_Serif, Instrument_Sans, JetBrains_Mono } from 'next/font/google';
 import { ClerkProvider } from '@clerk/nextjs';
+import { isClerkClientActive } from '@/lib/auth/clerk-config';
 import './globals.css';
 
 const instrumentSerif = Instrument_Serif({
@@ -28,7 +29,7 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  const hasClerk = Boolean(process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY);
+  const hasClerk = isClerkClientActive();
   return (
     <html
       lang="en"
