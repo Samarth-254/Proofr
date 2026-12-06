@@ -22,28 +22,23 @@ import {
 
 export const NAV_GROUPS = [
   {
-    label: 'WORKSPACE',
+    label: 'CORE WORKFLOW (5 STEPS)',
     items: [
-      { href: '/desk', label: 'Desk', icon: LayoutDashboard, shortcut: 'G D' },
-      { href: '/profile', label: 'Profile', icon: UserCheck, shortcut: 'G P' },
-      { href: '/discover', label: 'Discover', icon: Compass, shortcut: 'G F' },
-      { href: '/dossier', label: 'Dossier', icon: BookOpen, shortcut: 'G O' },
-      { href: '/lists', label: 'Lists', icon: ListChecks, shortcut: 'G L' },
+      { href: '/profile', label: '1. Background', icon: UserCheck, shortcut: 'G P', step: 1 },
+      { href: '/discover', label: '2. Find Founders', icon: Compass, shortcut: 'G F', step: 2 },
+      { href: '/dossier', label: '3. Founder Profile', icon: BookOpen, shortcut: 'G O', step: 3 },
+      { href: '/drafts', label: '4. Review & Send', icon: FileText, shortcut: 'G R', step: 4 },
+      { href: '/outreach', label: '5. Track Outreach', icon: FolderKanban, shortcut: 'G U', step: 5 },
     ],
   },
   {
-    label: 'OUTREACH',
+    label: 'BEYOND MAPPED & AUDIT',
     items: [
-      { href: '/drafts', label: 'Drafts', icon: FileText, shortcut: 'G R' },
-      { href: '/outreach', label: 'Outreach', icon: FolderKanban, shortcut: 'G U' },
+      { href: '/desk', label: 'Desk Overview', icon: LayoutDashboard, shortcut: 'G D' },
+      { href: '/lists', label: 'Target Lists', icon: ListChecks, shortcut: 'G L' },
       { href: '/follow-ups', label: 'Follow-ups', icon: MailCheck, shortcut: 'G W' },
-    ],
-  },
-  {
-    label: 'LEDGER & SYSTEM',
-    items: [
       { href: '/analytics', label: 'Analytics', icon: BarChart3, shortcut: 'G A' },
-      { href: '/data-room', label: 'Data room', icon: Database, shortcut: 'G M' },
+      { href: '/data-room', label: 'Data Room', icon: Database, shortcut: 'G M' },
       { href: '/settings', label: 'Settings', icon: Settings, shortcut: 'G S' },
     ],
   },
@@ -242,6 +237,28 @@ export default function AppShell({
             </Link>
           </div>
         </header>
+
+        {/* Slim 5-step Mapped progress bar */}
+        <div className="hidden sm:flex items-center gap-1 border-b border-[var(--rule)] bg-[var(--paper-2)]/40 px-8 py-1.5 font-mono text-[11px] overflow-x-auto">
+          {NAV_GROUPS[0].items.map((st, i) => {
+            const active = pathname === st.href || pathname.startsWith(`${st.href}/`);
+            return (
+              <React.Fragment key={st.href}>
+                {i > 0 && <span className="text-[var(--rule)] mx-1">→</span>}
+                <Link
+                  href={st.href}
+                  className={`px-2 py-0.5 transition-colors ${
+                    active
+                      ? 'bg-[var(--ink)] text-[var(--paper)] font-semibold'
+                      : 'text-[var(--ink-2)] hover:text-[var(--ink)]'
+                  }`}
+                >
+                  {st.label}
+                </Link>
+              </React.Fragment>
+            );
+          })}
+        </div>
 
         <main className="flex-1 px-4 sm:px-8 py-6 max-w-[1280px] w-full mx-auto">
           {children}

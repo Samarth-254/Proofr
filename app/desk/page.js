@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { redirect } from 'next/navigation';
 import { ArrowRight, CheckCircle2, Circle } from 'lucide-react';
 import AppShell from '@/components/AppShell';
 import { Chip, ProofStamp, SectionHeader } from '@/components/ui/ManuscriptPrimitives';
@@ -21,6 +22,10 @@ export default async function DeskPage() {
       ctx.workspace ? ctx.repo.getFollowups(ctx.workspace.id) : [],
       ctx.workspace ? ctx.repo.getActivity(ctx.workspace.id, 6) : [],
     ]);
+
+  if (!profile?.name) {
+    redirect('/profile');
+  }
 
   const startupMap = new Map(startups.map((s) => [s.id, s]));
   const topMatches = founders

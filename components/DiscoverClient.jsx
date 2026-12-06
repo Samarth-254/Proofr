@@ -114,6 +114,22 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
     }
   }
 
+  async function quickDraftOne(founderId) {
+    setBusy(true);
+    try {
+      const res = await fetch('/api/drafts', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'generate', founderIds: [founderId] }),
+      });
+      if (res.ok) {
+        router.push(`/drafts?founder=${encodeURIComponent(founderId)}`);
+      }
+    } finally {
+      setBusy(false);
+    }
+  }
+
   return (
     <div className="space-y-5">
       <SectionHeader
@@ -259,13 +275,30 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
                 <th className="p-3">Signals</th>
                 <th className="p-3">Email Proof</th>
                 <th className="p-3 text-right">Score</th>
+                <th className="p-3 text-right">Action</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[var(--rule)]">
               {filtered.map((row, idx) => {
                 const { founder, startup, emailEvidence, score, reasons } = row;
                 const topReason = reasons[0];
-                return (
+                async function quickDraftOne(founderId) {
+    setBusy(true);
+    try {
+      const res = await fetch('/api/drafts', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'generate', founderIds: [founderId] }),
+      });
+      if (res.ok) {
+        router.push(`/drafts?founder=${encodeURIComponent(founderId)}`);
+      }
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
                   <tr
                     key={founder.id}
                     className="ledger-row-reveal hover:bg-[var(--paper-2)]/40 transition-colors"
@@ -329,6 +362,16 @@ export default function DiscoverClient({ initialRows, initialLists, hasProfile }
                     </td>
                     <td className={`${compact ? 'px-3 py-2' : 'p-3'} text-right font-mono text-sm font-semibold`}>
                       {score}
+                    </td>
+                    <td className={`${compact ? 'px-3 py-2' : 'p-3'} text-right`}>
+                      <button
+                        type="button"
+                        disabled={busy}
+                        onClick={() => quickDraftOne(founder.id)}
+                        className="border border-[var(--ink)] bg-[var(--paper-2)] px-2.5 py-1 font-mono text-[11px] hover:bg-[var(--ink)] hover:text-[var(--paper)] transition-colors disabled:opacity-50"
+                      >
+                        Draft →
+                      </button>
                     </td>
                   </tr>
                 );
