@@ -2,9 +2,15 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { ArrowRight, Check, Sparkles, Upload, FileCheck2 } from 'lucide-react';
+import { ArrowRight, Check, Sparkles, Upload, FileCheck2, Loader2 } from 'lucide-react';
 import { parseCvText, DEMO_PERSONA } from '@/lib/services/cv-parser';
 import { Chip } from './ui/ManuscriptPrimitives';
+
+const PARSE_STAGES = [
+  'Uploading & storing PDF on server…',
+  'Extracting education, internships & skills…',
+  'Ranking your top 5 proof-of-work Spikes…',
+];
 
 export default function StepOneOnboarding({ initialProfile }) {
   const router = useRouter();
@@ -34,19 +40,31 @@ export default function StepOneOnboarding({ initialProfile }) {
   );
   const [whatWeRead, setWhatWeRead] = useState([]);
   const [storedFile, setStoredFile] = useState(null);
+  const [selectedFileInfo, setSelectedFileInfo] = useState(null);
+  const [parseStageIdx, setParseStageIdx] = useState(0);
+  const [dragOver, setDragOver] = useState(false);
   const [parsing, setParsing] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState(null);
 
-  async function handlePdfUpload(e) {
-    const file = e.target.files?.[0];
+  async function processPdfFile(file) {
     if (!file) return;
+    if (!file.name.toLowerCase().endsWith('.pdf') && file.type !== 'application/pdf') {
+      setError('Please select a PDF file (.pdf).');
+      return;
+    }
     if (file.size > 5 * 1024 * 1024) {
       setError('PDF must be under 5 MB.');
       return;
     }
+    setSelectedFileInfo({ name: file.name, kb: Math.max(1, Math.round(file.size / 1024)) });
+    setParseStageIdx(0);
     setParsing(true);
     setError(null);
+
+    const stageTimer = setInterval(() => {
+      setParseStageIdx((idx) => (idx < PARSE_STAGES.length - 1 ? idx + 1 : idx));
+    }, 1400);
 
     try {
       const fd = new FormData();
@@ -94,8 +112,21 @@ export default function StepOneOnboarding({ initialProfile }) {
     } catch (err) {
       setError(`Could not parse PDF: ${err.message}`);
     } finally {
+      clearInterval(stageTimer);
       setParsing(false);
     }
+  }
+
+  function handlePdfUpload(e) {
+    const file = e.target.files?.[0];
+    if (file) processPdfFile(file);
+  }
+
+  function handleDrop(e) {
+    e.preventDefault();
+    setDragOver(false);
+    const file = e.dataTransfer?.files?.[0];
+    if (file) processPdfFile(file);
   }
 
   function loadDemo() {
@@ -143,14 +174,69 @@ export default function StepOneOnboarding({ initialProfile }) {
           <Chip>Step 1 · PDF Parser</Chip>
         </div>
 
-        <label className="flex cursor-pointer flex-col items-center justify-center border-2 border-dashed border-[var(--ink-2)] bg-[var(--paper-2)]/50 px-6 py-12 text-center hover:bg-[var(--paper-2)] transition-colors">
-          <Upload className="h-7 w-7 text-[var(--proof-red)] mb-3" strokeWidth={1.5} />
-          <span className="font-serif text-2xl text-[var(--ink)]">
-            {parsing ? 'Reading your resume…' : 'Drop your PDF resume here, or click to browse'}
-          </span>
-          <span className="mt-1.5 font-mono text-xs text-[var(--ink-2)]">
-            PDF under 5 MB · Stored locally on server · Extracts education, internships, skills &amp; top 5 Spikes
-          </span>
+        <label
+          onDragOver={(e) => {
+            e.preventDefault();
+            setDragOver(true);
+          }}
+          onDragLeave={() => setDragOver(false)}
+          onDrop={handleDrop}
+          className={`flex cursor-pointer flex-col items-center justify-center border-2 border-dashed px-6 py-10 text-center transition-colors ${
+            dragOver
+              ? 'border-[var(--proof-red)] bg-[var(--highlight)]/25'
+              : 'border-[var(--ink-2)] bg-[var(--paper-2)]/50 hover:bg-[var(--paper-2)]'
+          }`}
+        >
+          {parsing ? (
+            <div className="w-full max-w-md space-y-4">
+              <div className="flex items-center justify-center gap-2.5">
+                <Loader2 className="h-6 w-6 animate-spin text-[var(--proof-red)]" strokeWidth={1.75} />
+                <span className="font-serif text-2xl text-[var(--ink)]">
+                  Parsing {selectedFileInfo?.name || 'resume.pdf'}…
+                </span>
+              </div>
+              {selectedFileInfo && (
+                <p className="font-mono text-[11px] text-[var(--ink-2)]">
+                  {selectedFileInfo.name} · {selectedFileInfo.kb} KB
+                </p>
+              )}
+              <div className="space-y-1.5 text-left border border-[var(--rule)] bg-[var(--paper)] p-3.5 font-mono text-xs">
+                {PARSE_STAGES.map((stage, idx) => (
+                  <div
+                    key={stage}
+                    className={`flex items-center gap-2 ${
+                      idx < parseStageIdx
+                        ? 'text-[var(--verified)]'
+                        : idx === parseStageIdx
+                          ? 'text-[var(--ink)] font-semibold'
+                          : 'text-[var(--ink-2)]/50'
+                    }`}
+                  >
+                    <span>{idx < parseStageIdx ? '✓' : idx === parseStageIdx ? '›' : '·'}</span>
+                    <span>{stage}</span>
+                  </div>
+                ))}
+              </div>
+              <div className="grid grid-cols-2 gap-2 pt-1">
+                <div className="h-7 animate-pulse bg-[var(--paper)] border border-[var(--rule)]/50" />
+                <div className="h-7 animate-pulse bg-[var(--paper)] border border-[var(--rule)]/50" />
+                <div className="col-span-2 h-12 animate-pulse bg-[var(--paper)] border border-[var(--rule)]/50" />
+              </div>
+            </div>
+          ) : (
+            <>
+              <Upload className="h-7 w-7 text-[var(--proof-red)] mb-3" strokeWidth={1.5} />
+              <span className="font-serif text-2xl text-[var(--ink)]">
+                Drop your PDF resume here, or click to upload
+              </span>
+              <span className="mt-1.5 font-mono text-xs text-[var(--ink-2)]">
+                PDF under 5 MB · Extracts education, internships, skills &amp; top 5 Spikes
+              </span>
+              <span className="mt-4 inline-flex items-center gap-2 border border-[var(--ink)] bg-[var(--ink)] px-4 py-2 font-mono text-xs uppercase tracking-wider text-[var(--paper)]">
+                <Upload className="h-3.5 w-3.5" strokeWidth={1.5} /> Choose PDF File
+              </span>
+            </>
+          )}
           <input
             type="file"
             accept="application/pdf"

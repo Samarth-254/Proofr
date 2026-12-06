@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Upload, Sparkles, Pin, Trash2, Check } from 'lucide-react';
+import { Upload, Sparkles, Pin, Trash2, Check, Loader2 } from 'lucide-react';
 import { parseCvText, DEMO_PERSONA } from '@/lib/services/cv-parser';
 import { Chip, SectionHeader } from './ui/ManuscriptPrimitives';
 
@@ -197,13 +197,25 @@ export default function ProfileClient({ initialProfile }) {
             1. Client-side CV Upload (&lt;5 MB PDF)
           </h2>
           <label className="flex cursor-pointer flex-col items-center justify-center border border-dashed border-[var(--ink-2)] bg-[var(--paper-2)]/40 p-6 text-center hover:bg-[var(--paper-2)]">
-            <Upload className="h-5 w-5 text-[var(--ink-2)] mb-2" strokeWidth={1.5} />
-            <span className="font-mono text-xs text-[var(--ink)]">
-              {parsing ? 'Extracting text in browser…' : 'Choose PDF resume'}
-            </span>
-            <span className="mt-1 text-[11px] text-[var(--ink-2)]">
-              Parsed locally via pdfjs-dist
-            </span>
+            {parsing ? (
+              <div className="space-y-2 py-2">
+                <Loader2 className="h-5 w-5 animate-spin text-[var(--proof-red)] mx-auto" strokeWidth={1.75} />
+                <span className="block font-mono text-xs text-[var(--ink)] font-semibold">
+                  Uploading &amp; extracting resume facts…
+                </span>
+                <div className="h-2.5 w-40 mx-auto animate-pulse bg-[var(--paper)] border border-[var(--rule)]/50" />
+              </div>
+            ) : (
+              <>
+                <Upload className="h-5 w-5 text-[var(--ink-2)] mb-2" strokeWidth={1.5} />
+                <span className="font-mono text-xs text-[var(--ink)]">
+                  Click or drop PDF resume to re-upload
+                </span>
+                <span className="mt-1 text-[11px] text-[var(--ink-2)]">
+                  Stored locally on server · Extracts facts &amp; Spikes
+                </span>
+              </>
+            )}
             <input type="file" accept="application/pdf" onChange={handlePdfUpload} className="hidden" />
           </label>
           {storedPdfName && (
