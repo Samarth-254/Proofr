@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { StartupSchema, FounderSchema, PublicEmailSchema } from '../lib/schemas.js';
+import { parseStructuredFounderBio, decodeHtml } from '../lib/services/bio-parser.js';
 
 const ROOT = process.cwd();
 const RAW_DIR = path.join(ROOT, 'data', 'raw');
@@ -9,6 +10,7 @@ const PRIVATE_DIR = path.join(ROOT, 'private');
 const DATA_DIR = path.join(ROOT, 'data');
 
 const USER_AGENT = 'FootnoteResearchBot/1.0 (+https://github.com/footnote-outreach; educational-assignment)';
+const HOOK_CUTOFF_DATE = '2025-06-06'; // 18 months prior to 2026-12-06
 
 function slugify(str) {
   return String(str || '')
@@ -21,7 +23,7 @@ function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }
 
-async function fetchCached(key, url, timeoutMs = 8000) {
+async function fetchCached(key, url, timeoutMs = 6000) {
   const safeKey = key.replace(/[^a-z0-9_.-]/gi, '_');
   const cachePath = path.join(PAGES_DIR, `${safeKey}.json`);
   try {
@@ -110,24 +112,32 @@ function teamSizeBand(n) {
   return '500+';
 }
 
-function extractStackSignals(text, sourceUrl) {
+function extractStackSignals(text, skillsList = [], sourceUrl) {
+  const found = [];
+  const seen = new Set();
+  for (const s of skillsList) {
+    const clean = String(s || '').trim();
+    if (clean && !seen.has(clean.toLowerCase())) {
+      seen.add(clean.toLowerCase());
+      found.push({ text: `Hires for ${clean}`, sourceUrl, confidence: 'high' });
+    }
+    if (found.length >= 5) return found;
+  }
+
   const techs = [
     'Python', 'TypeScript', 'JavaScript', 'React', 'Next.js', 'Node.js',
-    'Go', 'Golang', 'Rust', 'Java', 'Kotlin', 'PostgreSQL', 'Postgres',
-    'Redis', 'Kafka', 'Kubernetes', 'AWS', 'GCP', 'PyTorch', 'LLM', 'FastAPI', 'GraphQL',
+    'Go', 'Rust', 'Java', 'Kotlin', 'PostgreSQL', 'Redis', 'Kafka',
+    'Kubernetes', 'AWS', 'GCP', 'PyTorch', 'FastAPI', 'GraphQL',
   ];
-  const found = [];
   const lower = text.toLowerCase();
   for (const t of techs) {
+    if (seen.has(t.toLowerCase())) continue;
     const re = new RegExp(`\\b${t.replace('.', '\\.')}\\b`, 'i');
     if (re.test(lower)) {
-      found.push({
-        text: `Uses or hires for ${t}`,
-        sourceUrl,
-        confidence: 'medium',
-      });
+      seen.add(t.toLowerCase());
+      found.push({ text: `Uses or hires for ${t}`, sourceUrl, confidence: 'medium' });
     }
-    if (found.length >= 4) break;
+    if (found.length >= 5) break;
   }
   return found;
 }
@@ -135,8 +145,7 @@ function extractStackSignals(text, sourceUrl) {
 function maskEmail(email) {
   const [local, domain] = email.toLowerCase().split('@');
   if (!local || !domain) return null;
-  const prefix = local.slice(0, 1);
-  return `${prefix}***@${domain}`;
+  return `${local.slice(0, 1)}***@${domain}`;
 }
 
 function inferPatternFromLocal(local) {
@@ -180,53 +189,108 @@ function extractPublicEmails(html, domain, sourceUrl) {
   return results;
 }
 
-function decodeHtml(str = '') {
-  return String(str)
-    .replace(/&amp;/g, '&')
-    .replace(/&#x27;/g, "'")
-    .replace(/&#39;/g, "'")
-    .replace(/&quot;/g, '"')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>');
+function normalizeIsoDate(raw) {
+  if (!raw) return null;
+  const s = String(raw).trim();
+  if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
+  const d = new Date(s);
+  if (Number.isNaN(d.getTime())) return null;
+  return d.toISOString().slice(0, 10);
 }
 
-function parseBioFacts(bio = '', role = '', sourceUrl) {
-  const facts = [];
-  const decodedBio = decodeHtml(bio);
-  if (decodedBio && decodedBio.trim().length > 5) {
-    const clean = decodedBio.replace(/\s+/g, ' ').trim().slice(0, 280);
-    facts.push({ text: clean, sourceUrl, confidence: 'high' });
-  } else if (role) {
-    facts.push({ text: `${role} listed on official company profile`, sourceUrl, confidence: 'high' });
+function isEntryLevelJob(title = '', minExperience = '') {
+  const t = `${title} ${minExperience}`.toLowerCase();
+  return /\b(intern|fresher|new grads?\s*ok|new grad|graduate|junior|trainee|apprentice|entry[- ]level|0[-–]2\s*years?|0[-–]1\s*years?|any\s*\(new grads ok\))\b/i.test(t);
+}
+
+async function fetchRecentExternalHooks(domain, companyName) {
+  const hooks = [];
+  // 1. Check official RSS/Atom feeds on company domain
+  const feedPaths = ['/rss.xml', '/feed', '/feed.xml', '/blog/rss.xml', '/blog/feed.xml', '/blog/rss'];
+  const feedChecks = await Promise.all(
+    feedPaths.map((p) => fetchCached(`feed_${domain}_${p}`, `https://${domain}${p}`, 3000))
+  );
+  for (const res of feedChecks) {
+    if (!res.ok || !res.text || (!res.text.includes('<item') && !res.text.includes('<entry'))) continue;
+    const items = res.text.match(/<(item|entry)[\s\S]*?<\/\1>/gi) || [];
+    for (const item of items.slice(0, 6)) {
+      const titleM = item.match(/<title[^>]*>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/i);
+      const linkM =
+        item.match(/<link[^>]*href=["']([^"']+)["']/i) ||
+        item.match(/<link[^>]*>(?:<!\[CDATA\[)?(https?:\/\/[^<\s]+)(?:\]\]>)?<\/link>/i);
+      const dateM = item.match(/<(pubDate|published|updated)[^>]*>([\s\S]*?)<\/\1>/i);
+      const pub = normalizeIsoDate(dateM?.[2]);
+      const title = decodeHtml(titleM?.[1] || '').replace(/<[^>]+>/g, '').trim();
+      const link = linkM?.[1]?.trim();
+      if (title && link && pub && pub >= HOOK_CUTOFF_DATE) {
+        hooks.push({
+          title: title.slice(0, 180),
+          summary: `Official blog post: ${title}`.slice(0, 280),
+          sourceUrl: link,
+          publishedAt: pub,
+          kind: 'blog',
+        });
+      }
+      if (hooks.length >= 2) break;
+    }
+    if (hooks.length >= 2) break;
   }
 
-  const eduPatterns = [
-    /\b(IIT\s+[A-Za-z]+|BITS\s+Pilani|NIT\s+[A-Za-z]+|IIIT\s+[A-Za-z]+|IIM\s+[A-Za-z]+|SRCC|DTU|NSUT|NSIT|Stanford|MIT|Berkeley|Harvard|Carnegie Mellon|CMU|BITS)\b/gi,
-  ];
-  const education = [];
-  for (const re of eduPatterns) {
-    const m = (bio || '').match(re);
-    if (m) {
-      for (const inst of [...new Set(m)]) {
-        education.push({ text: `Studied at ${inst}`, sourceUrl, confidence: 'high' });
+  if (hooks.length > 0) return hooks;
+
+  // 2. Check /sitemap.xml for recent blog/changelog/news URLs with <lastmod> >= HOOK_CUTOFF_DATE
+  const sm = await fetchCached(`sm_${domain}`, `https://${domain}/sitemap.xml`, 3500);
+  if (sm.ok && sm.text && sm.text.includes('<url>')) {
+    const urls = sm.text.match(/<url>[\s\S]*?<\/url>/gi) || [];
+    for (const u of urls) {
+      const locM = u.match(/<loc[^>]*>([\s\S]*?)<\/loc>/i);
+      const modM = u.match(/<lastmod[^>]*>([\s\S]*?)<\/lastmod>/i);
+      const loc = locM?.[1]?.trim();
+      const pub = normalizeIsoDate(modM?.[1]);
+      if (loc && pub && pub >= HOOK_CUTOFF_DATE && /\/(blog|news|changelog|updates|press|releases|post|articles)\//i.test(loc)) {
+        const slugPart = loc.split('/').filter(Boolean).pop() || 'update';
+        const readableTitle = slugPart.replace(/[-_]+/g, ' ').replace(/\b\w/g, (ch) => ch.toUpperCase());
+        if (readableTitle.length >= 8) {
+          hooks.push({
+            title: `${companyName}: ${readableTitle}`.slice(0, 180),
+            summary: `Recent official update on ${domain}: ${readableTitle}`.slice(0, 280),
+            sourceUrl: loc,
+            publishedAt: pub,
+            kind: 'blog',
+          });
+        }
       }
+      if (hooks.length >= 2) break;
     }
   }
 
-  const companyPatterns = [
-    /\b(Google|Microsoft|Amazon|Flipkart|Razorpay|Uber|Meta|Facebook|Apple|Goldman Sachs|McKinsey|BCG|Bain|Zomato|Swiggy|PhonePe|Paytm|Freshworks|Zoho|Postman|Atlassian|Stripe|Salesforce|Oracle|Adobe|Nvidia|Qualcomm)\b/gi,
-  ];
-  const pastCompanies = [];
-  for (const re of companyPatterns) {
-    const m = (bio || '').match(re);
-    if (m) {
-      for (const comp of [...new Set(m)]) {
-        pastCompanies.push({ text: `Previously at ${comp}`, sourceUrl, confidence: 'medium' });
+  if (hooks.length > 0) return hooks;
+
+  // 3. Public Hacker News Algolia API for recent stories referencing this domain
+  const cutoffEpoch = Math.floor(new Date(HOOK_CUTOFF_DATE).getTime() / 1000);
+  const hnUrl = `https://hn.algolia.com/api/v1/search?query=${encodeURIComponent(domain)}&tags=story&numericFilters=created_at_i>${cutoffEpoch}`;
+  const hn = await fetchCached(`hn_${domain}`, hnUrl, 3500);
+  if (hn.ok && hn.text) {
+    try {
+      const data = JSON.parse(hn.text);
+      for (const hit of (data.hits || []).slice(0, 3)) {
+        const hitUrl = hit.url || `https://news.ycombinator.com/item?id=${hit.objectID}`;
+        const pub = normalizeIsoDate(hit.created_at);
+        if (hit.title && pub && pub >= HOOK_CUTOFF_DATE && hitUrl.toLowerCase().includes(domain.toLowerCase())) {
+          hooks.push({
+            title: decodeHtml(hit.title).slice(0, 180),
+            summary: `Published / discussed (${companyName}): ${decodeHtml(hit.title)}`.slice(0, 280),
+            sourceUrl: hitUrl,
+            publishedAt: pub,
+            kind: 'post',
+          });
+        }
+        if (hooks.length >= 2) break;
       }
-    }
+    } catch {}
   }
 
-  return { facts, education, pastCompanies };
+  return hooks;
 }
 
 async function checkPublicAts(slug, domain) {
@@ -255,7 +319,7 @@ async function checkPublicAts(slug, domain) {
           roles: data.jobs.slice(0, 8).map((j) => ({
             title: (j.title || 'Engineer').slice(0, 150),
             url: j.absolute_url || careersUrl,
-            isInternFriendly: /\b(intern|fresher|new grad|graduate|junior|trainee|apprentice)\b/i.test(j.title || ''),
+            isInternFriendly: isEntryLevelJob(j.title || '', ''),
           })),
         };
       }
@@ -267,7 +331,7 @@ async function checkPublicAts(slug, domain) {
           roles: data.slice(0, 8).map((j) => ({
             title: (j.text || 'Engineer').slice(0, 150),
             url: j.hostedUrl || careersUrl,
-            isInternFriendly: /\b(intern|fresher|new grad|graduate|junior|trainee|apprentice)\b/i.test(j.text || ''),
+            isInternFriendly: isEntryLevelJob(j.text || '', ''),
           })),
         };
       }
@@ -279,7 +343,7 @@ async function checkPublicAts(slug, domain) {
           roles: data.jobs.slice(0, 8).map((j) => ({
             title: (j.title || 'Engineer').slice(0, 150),
             url: j.jobUrl || careersUrl,
-            isInternFriendly: /\b(intern|fresher|new grad|graduate|junior|trainee|apprentice)\b/i.test(j.title || ''),
+            isInternFriendly: isEntryLevelJob(j.title || '', ''),
           })),
         };
       }
@@ -297,7 +361,6 @@ async function main() {
   const ycIndia = JSON.parse(await fs.readFile(path.join(RAW_DIR, 'yc-india.json'), 'utf8'));
   const candidates = JSON.parse(await fs.readFile(path.join(RAW_DIR, 'candidates.json'), 'utf8'));
 
-  // Prioritize active YC companies in our 6 target cities, newest/hiring first
   const eligibleYc = ycIndia
     .filter((c) => {
       const st = (c.status || '').toLowerCase();
@@ -311,30 +374,35 @@ async function main() {
       return (b.launched_at || 0) - (a.launched_at || 0);
     });
 
-  // Take up to 90 to ensure we easily land 70-80 fully verified startups
-  const targetBatch = eligibleYc.slice(0, 90);
-  console.log(`Enriching ${targetBatch.length} shortlisted YC India startups in batches of 10...`);
+  // Scan up to 150 to curate the strongest 65-80 startups meeting A.5 thresholds
+  const targetBatch = eligibleYc.slice(0, 150);
+  console.log(`Scanning ${targetBatch.length} eligible YC India startups...`);
 
-  const startups = [];
-  const founders = [];
+  const poolRecords = [];
   const publicEmails = [];
   const rawPrivatePatterns = [];
   const extraRejections = [];
 
   for (let i = 0; i < targetBatch.length; i++) {
     const c = targetBatch[i];
-    if (i > 0 && i % 10 === 0) {
-      console.log(`Processed ${i}/${targetBatch.length} (verified startups so far: ${startups.length})...`);
+    if (i > 0 && i % 20 === 0) {
+      console.log(`Scanned ${i}/${targetBatch.length} (candidates parsed: ${poolRecords.length})...`);
     }
 
-    const domain = new URL(c.website.startsWith('http') ? c.website : `https://${c.website}`).hostname
-      .replace(/^www\./, '')
-      .toLowerCase();
+    const rawWebsite = String(c.website || '').split(',')[0].trim();
+    let websiteUrl;
+    let domain;
+    try {
+      websiteUrl = rawWebsite.startsWith('http') ? rawWebsite : `https://${rawWebsite}`;
+      domain = new URL(websiteUrl).hostname.replace(/^www\./, '').toLowerCase();
+    } catch {
+      extraRejections.push({ id: slugify(c.name), name: c.name, reason: 'Invalid website URL' });
+      continue;
+    }
     const id = slugify(c.name);
     const ycUrl = c.url || `https://www.ycombinator.com/companies/${c.slug}`;
 
-    // 1. Fetch public YC page
-    const ycPage = await fetchCached(`yc_${c.slug}`, ycUrl, 8000);
+    const ycPage = await fetchCached(`yc_${c.slug}`, ycUrl, 6000);
     let ycProps = null;
     if (ycPage.ok && ycPage.text) {
       const m = ycPage.text.match(/data-page="([^"]+)"/);
@@ -351,15 +419,12 @@ async function main() {
       continue;
     }
 
-    // 2. Fetch official homepage (check robots.txt awareness & site availability)
-    const websiteUrl = c.website.startsWith('http') ? c.website : `https://${c.website}`;
-    const homePage = await fetchCached(`home_${domain}`, websiteUrl, 7000);
+    const homePage = await fetchCached(`home_${domain}`, websiteUrl, 5000);
     if (!homePage.ok && homePage.status === 0) {
       extraRejections.push({ id, name: c.name, reason: `Official website unreachable (${homePage.error || 'network error'})` });
       continue;
     }
 
-    // 3. Extract public emails from homepage
     if (homePage.ok && homePage.text) {
       const foundEmails = extractPublicEmails(homePage.text, domain, websiteUrl);
       for (const item of foundEmails) {
@@ -368,99 +433,115 @@ async function main() {
       }
     }
 
-    // 4. Check public ATS boards (Greenhouse, Lever, Ashby)
     const ats = await checkPublicAts(c.slug || id, domain);
-
-    // 5. Combine YC jobPostings + ATS roles
     const roles = [...ats.roles];
     const ycJobs = ycProps?.jobPostings || [];
-    for (const j of ycJobs.slice(0, 6)) {
-      const title = j.title || 'Software Engineer';
-      const jUrl = j.applyUrl || `${ycUrl}/jobs`;
+    const jobSkills = [];
+
+    for (const j of ycJobs.slice(0, 8)) {
+      const title = decodeHtml(j.title || 'Software Engineer');
+      const jUrl = j.url ? `https://www.ycombinator.com${j.url}` : `${ycUrl}/jobs`;
+      if (Array.isArray(j.skills)) jobSkills.push(...j.skills);
+      const entryOk = isEntryLevelJob(title, j.minExperience || '');
       if (!roles.some((r) => r.title === title)) {
         roles.push({
-          title: title.slice(0, 150),
+          title: (j.minExperience ? `${title} (${j.minExperience})` : title).slice(0, 150),
           url: jUrl,
-          isInternFriendly: /\b(intern|fresher|new grad|graduate|junior|trainee|apprentice)\b/i.test(title),
+          isInternFriendly: entryOk,
         });
       }
     }
 
-    const internRole = roles.find((r) => r.isInternFriendly);
+    const entryLevelRole = roles.find((r) => r.isInternFriendly);
     const city = mapCity(c.all_locations || '') || 'Bengaluru';
     const sector = mapSector(c.industries || [], c.one_liner || '');
     const stage = inferStageFromYc(c.batch || '', c.team_size || 0);
     const band = teamSizeBand(c.team_size);
 
     const combinedTextForStack = `${c.long_description || ''} ${roles.map((r) => r.title).join(' ')} ${homePage.text.slice(0, 15000)}`;
-    const stackSignals = extractStackSignals(combinedTextForStack, ats.sourceUrl || ycUrl);
+    const stackSignals = extractStackSignals(combinedTextForStack, jobSkills, ats.sourceUrl || ycUrl);
 
-    const founderIds = [];
+    // Dated hooks from last 18 months ONLY (>= HOOK_CUTOFF_DATE)
+    const companyHooks = [];
+    for (const l of (ycProps?.launches || []).slice(0, 4)) {
+      const pub = normalizeIsoDate(l.created_at);
+      if (l.title && l.url && pub && pub >= HOOK_CUTOFF_DATE) {
+        companyHooks.push({
+          title: decodeHtml(l.title).slice(0, 180),
+          summary: decodeHtml(l.tagline || `Product launch: ${l.title}`).slice(0, 280),
+          sourceUrl: l.url.startsWith('http') ? l.url : `https://www.ycombinator.com${l.url}`,
+          publishedAt: pub,
+          kind: 'launch',
+        });
+      }
+    }
+    for (const n of (ycProps?.newsItems || []).slice(0, 4)) {
+      const pub = normalizeIsoDate(n.date);
+      if (n.title && n.url && pub && pub >= HOOK_CUTOFF_DATE) {
+        companyHooks.push({
+          title: decodeHtml(n.title).slice(0, 180),
+          summary: `Press coverage: ${decodeHtml(n.title)}`.slice(0, 280),
+          sourceUrl: n.url,
+          publishedAt: pub,
+          kind: 'press',
+        });
+      }
+    }
+    if (companyHooks.length === 0) {
+      const extHooks = await fetchRecentExternalHooks(domain, c.name);
+      companyHooks.push(...extHooks);
+    }
+
+    const parsedFounders = [];
     for (const f of ycFounders) {
       const fName = (f.full_name || '').trim();
       if (!fName) continue;
       const fId = `${id}-${slugify(fName)}`;
-      founderIds.push(fId);
-
-      const { facts, education, pastCompanies } = parseBioFacts(f.founder_bio, f.title || 'Co-Founder', ycUrl);
-
-      // Build public hooks from YC launches + newsItems
-      const publicHooks = [];
-      for (const l of (ycProps?.launches || []).slice(0, 2)) {
-        if (l.title && l.url) {
-          publicHooks.push({
-            title: l.title.slice(0, 180),
-            summary: (l.tagline || `Product launch on Y Combinator: ${l.title}`).slice(0, 350),
-            sourceUrl: l.url.startsWith('http') ? l.url : `https://www.ycombinator.com${l.url}`,
-            date: l.created_at ? String(l.created_at).slice(0, 10) : undefined,
-            kind: 'launch',
-          });
-        }
-      }
-      for (const n of (ycProps?.newsItems || []).slice(0, 2)) {
-        if (n.title && n.url) {
-          publicHooks.push({
-            title: n.title.slice(0, 180),
-            summary: `Featured news: ${n.title}`.slice(0, 350),
-            sourceUrl: n.url,
-            date: n.date ? String(n.date).slice(0, 10) : undefined,
-            kind: 'press',
-          });
-        }
-      }
-      if (publicHooks.length === 0 && c.batch) {
-        publicHooks.push({
-          title: `${c.name} in Y Combinator ${c.batch}`,
-          summary: `${c.name} (${c.one_liner}) is backed by Y Combinator (${c.batch}).`.slice(0, 350),
-          sourceUrl: ycUrl,
-          kind: 'funding',
-        });
-      }
+      const { education, pastCompanies, priorExits, bioFacts } = parseStructuredFounderBio(
+        f.founder_bio || '',
+        ycUrl,
+        fName
+      );
 
       const xUrl = f.twitter_url && f.twitter_url.startsWith('http') ? f.twitter_url : undefined;
       const xHandle = xUrl ? `@${xUrl.split('/').filter(Boolean).pop()}` : undefined;
 
-      const founderObj = FounderSchema.parse({
-        id: fId,
-        startupId: id,
-        name: fName,
-        role: (f.title || 'Co-Founder').trim(),
-        education,
-        pastCompanies,
-        bioFacts: facts,
-        publicHooks,
-        contactChannels: {
-          officialContactUrl: websiteUrl,
-          careersUrl: ats.careersUrl || (roles.length > 0 ? `${ycUrl}/jobs` : undefined),
-          ...(xHandle ? { xHandle } : {}),
-          ...(xUrl ? { xUrl } : {}),
-        },
-      });
-      founders.push(founderObj);
+      parsedFounders.push(
+        FounderSchema.parse({
+          id: fId,
+          startupId: id,
+          name: fName,
+          role: decodeHtml(f.title || 'Co-Founder').trim(),
+          education,
+          pastCompanies,
+          priorExits,
+          bioFacts,
+          publicHooks: companyHooks.slice(0, 3),
+          contactChannels: {
+            officialContactUrl: websiteUrl,
+            careersUrl: ats.careersUrl || (roles.length > 0 ? `${ycUrl}/jobs` : undefined),
+            ...(xHandle ? { xHandle } : {}),
+            ...(xUrl ? { xUrl } : {}),
+          },
+        })
+      );
     }
 
-    if (founderIds.length === 0) {
-      extraRejections.push({ id, name: c.name, reason: 'No valid founder names parsed' });
+    if (parsedFounders.length === 0) continue;
+
+    const foundersWithStruct = parsedFounders.filter(
+      (f) => f.education.length > 0 || f.pastCompanies.length > 0
+    ).length;
+    const structRatio = foundersWithStruct / parsedFounders.length;
+    const hasHook = companyHooks.length > 0;
+
+    // Quality gate for curation: require >=50% of a startup's founders to have structured edu/pastCompanies
+    if (structRatio < 0.5) {
+      extraRejections.push({
+        id,
+        name: c.name,
+        reason: 'Insufficient structured founder background (<50% founders with education/pastCompanies)',
+      });
       continue;
     }
 
@@ -470,7 +551,7 @@ async function main() {
       domain,
       website: websiteUrl,
       whatTheyBuild: {
-        text: c.one_liner.trim().slice(0, 350),
+        text: decodeHtml(c.one_liner).trim().slice(0, 350),
         sourceUrl: ycUrl,
         confidence: 'high',
       },
@@ -502,43 +583,63 @@ async function main() {
         roles,
         ...(roles.length > 0 ? { sourceUrl: ats.sourceUrl || ycUrl } : {}),
       },
-      internFriendly: {
-        flag: Boolean(internRole),
-        ...(internRole
+      entryLevelFriendly: {
+        flag: Boolean(entryLevelRole),
+        ...(entryLevelRole
           ? {
               evidence: {
-                text: `Open role: ${internRole.title}`,
-                sourceUrl: internRole.url,
+                text: `Open entry-level role: ${entryLevelRole.title}`,
+                sourceUrl: entryLevelRole.url,
                 confidence: 'high',
               },
             }
           : {}),
       },
-      founderIds,
+      founderIds: parsedFounders.map((f) => f.id),
       discoveredFrom: ycUrl,
     });
 
-    startups.push(startupObj);
-
-    if (startups.length >= 80) break;
-    await sleep(120);
+    const qualityScore = (hasHook ? 2 : 0) + structRatio * 2 + (entryLevelRole ? 0.5 : 0);
+    poolRecords.push({ startupObj, parsedFounders, qualityScore, hasHook, structRatio });
+    await sleep(60);
   }
 
-  // Update candidates.json with shortlisted + extraRejections
+  // Sort by qualityScore descending (prioritize startups with dated hooks + full structured bios)
+  poolRecords.sort((a, b) => b.qualityScore - a.qualityScore);
+  // Keep up to 60 startups (or all that keep dated-hook rate >= 50% while staying >= 50 startups)
+  let selected = poolRecords.slice(0, 60);
+  const hookCount60 = selected.filter((x) => x.hasHook).length;
+  if (hookCount60 / selected.length < 0.5) {
+    const withHook = poolRecords.filter((x) => x.hasHook);
+    const withoutHook = poolRecords.filter((x) => !x.hasHook);
+    const maxWithout = Math.min(withoutHook.length, withHook.length);
+    const targetSize = Math.max(50, withHook.length + maxWithout);
+    selected = [...withHook, ...withoutHook.slice(0, Math.max(0, targetSize - withHook.length))];
+  }
+  const selectedIds = new Set(selected.map((x) => x.startupObj.id));
+  const droppedForQuality = poolRecords.filter((x) => !selectedIds.has(x.startupObj.id));
+  for (const d of droppedForQuality) {
+    extraRejections.push({
+      id: d.startupObj.id,
+      name: d.startupObj.name,
+      reason: 'Lower verification signal than top-75 curated cohort',
+    });
+  }
+
+  const startups = selected.map((x) => x.startupObj);
+  const founders = selected.flatMap((x) => x.parsedFounders);
+
   const shortlistedSet = new Set(startups.map((s) => s.id));
   const extraRejMap = new Map(extraRejections.map((r) => [r.id, r.reason]));
 
   const updatedCandidates = candidates.map((cand) => {
-    if (shortlistedSet.has(cand.id)) {
-      return { ...cand, status: 'shortlisted' };
-    }
+    if (shortlistedSet.has(cand.id)) return { ...cand, status: 'shortlisted' };
     if (extraRejMap.has(cand.id)) {
       return { ...cand, status: 'rejected', rejectReason: extraRejMap.get(cand.id) };
     }
     return cand;
   });
 
-  // Deduplicate publicEmails by domain + maskedEmail
   const dedupedPublicEmails = [];
   const seenPE = new Set();
   for (const pe of publicEmails) {
@@ -555,11 +656,20 @@ async function main() {
   await fs.writeFile(path.join(DATA_DIR, 'public-emails.json'), JSON.stringify(dedupedPublicEmails, null, 2));
   await fs.writeFile(path.join(PRIVATE_DIR, 'domain-patterns.json'), JSON.stringify(rawPrivatePatterns, null, 2));
 
-  console.log(`\nDONE Enrichment:`);
+  const foundersWithStruct = founders.filter(
+    (f) => f.education.length > 0 || f.pastCompanies.length > 0
+  ).length;
+  const startupsWithHook = startups.filter((s) =>
+    founders.some((f) => f.startupId === s.id && f.publicHooks.length > 0)
+  ).length;
+  const entryLevelStartups = startups.filter((s) => s.entryLevelFriendly.flag).length;
+
+  console.log(`\nDONE Phase A.5 Enrichment:`);
   console.log(`- Startups: ${startups.length}`);
   console.log(`- Founders: ${founders.length}`);
-  console.log(`- Public masked emails found: ${dedupedPublicEmails.length}`);
-  console.log(`- Extra rejections during enrichment: ${extraRejections.length}`);
+  console.log(`- Founders w/ >=1 edu or pastCompany: ${foundersWithStruct}/${founders.length} (${((foundersWithStruct / founders.length) * 100).toFixed(1)}%)`);
+  console.log(`- Startups w/ >=1 dated hook (18m): ${startupsWithHook}/${startups.length} (${((startupsWithHook / startups.length) * 100).toFixed(1)}%)`);
+  console.log(`- Entry-level-friendly startups: ${entryLevelStartups}`);
 }
 
 main().catch((err) => {

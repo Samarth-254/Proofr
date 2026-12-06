@@ -141,6 +141,25 @@ async function inspectDomainDns(domain) {
   };
 }
 
+async function loadPublicControlsFromCache(domains) {
+  const controls = new Map();
+  const pagesDir = path.join(ROOT, 'data', 'raw', 'pages');
+  for (const domain of domains) {
+    const safeKey = `home_${domain}`.replace(/[^a-z0-9_.-]/gi, '_');
+    try {
+      const rec = JSON.parse(await fs.readFile(path.join(pagesDir, `${safeKey}.json`), 'utf8'));
+      const matches = (rec.text || '').match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g) || [];
+      const valid = matches
+        .map((m) => m.toLowerCase())
+        .filter((m) => m.endsWith(`@${domain}`) && !/\.(png|jpg|jpeg|svg|webp|gif)$/i.test(m));
+      if (valid.length > 0) {
+        controls.set(domain, [...new Set(valid)].slice(0, 2));
+      }
+    } catch {}
+  }
+  return controls;
+}
+
 async function main() {
   const startedAt = Date.now();
   await fs.mkdir(PRIVATE_DIR, { recursive: true });
@@ -162,6 +181,7 @@ async function main() {
   console.log(`Outbound port 25 reachable: ${port25Reachable}`);
 
   const uniqueDomains = [...new Set(startups.map((s) => s.domain))];
+  const publicControlsByDomain = await loadPublicControlsFromCache(uniqueDomains);
   console.log(`Inspecting DNS (MX, SPF, DMARC) for ${uniqueDomains.length} unique domains...`);
 
   const dnsCache = new Map();
@@ -174,6 +194,11 @@ async function main() {
 
   const entries = [];
   const rawPrivateEntries = [];
+  const domainCatchAllByProvider = {};
+  const calibration = {
+    positiveControls: { total: 0, accepted: 0, rejected: 0, other: 0, byProvider: {} },
+    negativeControls: { total: 0, rejectedNonCatchAll: 0, acceptedCatchAll: 0, other: 0, byProvider: {} },
+  };
 
   // Group founders by domain so we keep strictly 1 SMTP connection per domain at a time,
   // while processing up to 8 different domains in parallel.
@@ -199,8 +224,34 @@ async function main() {
           hasSpf: false,
           hasDmarc: false,
         };
+        const prov = dnsInfo.mxProvider;
+        if (!domainCatchAllByProvider[prov]) {
+          domainCatchAllByProvider[prov] = { catchAll: 0, nonCatchAll: 0, greylistedOrError: 0 };
+        }
         const publicHint = publicPatternByDomain.get(domain) || null;
         let domainCatchAllKnown = null;
+        let domainRecordedStats = false;
+
+        // Run positive control once per domain if a published address exists in cache
+        const posControls = publicControlsByDomain.get(domain) || [];
+        if (port25Reachable && dnsInfo.hasMx && dnsInfo.mxRecords[0]?.exchange && posControls.length > 0) {
+          const ctrlProbe = await smtpRcptProbe(dnsInfo.mxRecords[0].exchange, [posControls[0]], domain, 3000);
+          calibration.positiveControls.total++;
+          if (!calibration.positiveControls.byProvider[prov]) {
+            calibration.positiveControls.byProvider[prov] = { total: 0, accepted: 0, rejected: 0, other: 0 };
+          }
+          calibration.positiveControls.byProvider[prov].total++;
+          if (ctrlProbe.smtpStatus === 'accepted' || ctrlProbe.smtpStatus === 'skipped_catch_all') {
+            calibration.positiveControls.accepted++;
+            calibration.positiveControls.byProvider[prov].accepted++;
+          } else if (ctrlProbe.smtpStatus === 'rejected') {
+            calibration.positiveControls.rejected++;
+            calibration.positiveControls.byProvider[prov].rejected++;
+          } else {
+            calibration.positiveControls.other++;
+            calibration.positiveControls.byProvider[prov].other++;
+          }
+        }
 
         for (const { founder: f, startup } of items) {
           const patterns = generateEmailPatterns(f.name, domain);
@@ -209,6 +260,7 @@ async function main() {
             email: `unknown@${domain}`,
           };
 
+          const confirmedPublic = posControls.some((addr) => addr === chosen.email);
           let smtpStatus = port25Reachable ? 'error' : 'skipped_port_blocked';
           let isCatchAll = domainCatchAllKnown;
 
@@ -223,7 +275,28 @@ async function main() {
             );
             smtpStatus = probe.smtpStatus;
             isCatchAll = probe.isCatchAll;
-            if (isCatchAll === true) domainCatchAllKnown = true;
+            if (!domainRecordedStats) {
+              domainRecordedStats = true;
+              calibration.negativeControls.total++;
+              if (!calibration.negativeControls.byProvider[prov]) {
+                calibration.negativeControls.byProvider[prov] = { total: 0, rejectedNonCatchAll: 0, acceptedCatchAll: 0, other: 0 };
+              }
+              calibration.negativeControls.byProvider[prov].total++;
+              if (isCatchAll === true) {
+                domainCatchAllKnown = true;
+                domainCatchAllByProvider[prov].catchAll++;
+                calibration.negativeControls.acceptedCatchAll++;
+                calibration.negativeControls.byProvider[prov].acceptedCatchAll++;
+              } else if (isCatchAll === false) {
+                domainCatchAllByProvider[prov].nonCatchAll++;
+                calibration.negativeControls.rejectedNonCatchAll++;
+                calibration.negativeControls.byProvider[prov].rejectedNonCatchAll++;
+              } else {
+                domainCatchAllByProvider[prov].greylistedOrError++;
+                calibration.negativeControls.other++;
+                calibration.negativeControls.byProvider[prov].other++;
+              }
+            }
             if (probe.acceptedEmail) {
               const matched = patterns.find((p) => p.email === probe.acceptedEmail);
               if (matched) chosen = matched;
@@ -232,6 +305,7 @@ async function main() {
 
           const classification = classifyEmailResult({
             hasMx: dnsInfo.hasMx,
+            confirmedPublic,
             publicPatternHint: publicHint,
             isCatchAll,
             smtpStatus,
@@ -309,6 +383,8 @@ async function main() {
     outcomeMix,
     evidenceMix,
     providerMix,
+    domainCatchAllByProvider,
+    calibration,
     entries,
   };
 
@@ -319,7 +395,9 @@ async function main() {
   console.log(`- Founders checked: ${entries.length} across ${uniqueDomains.length} domains in ${runtimeMs}ms`);
   console.log(`- Port 25 reachable: ${port25Reachable}`);
   console.log(`- Outcome mix:`, outcomeMix);
-  console.log(`- MX Providers:`, providerMix);
+  console.log(`- Evidence mix:`, evidenceMix);
+  console.log(`- Domain catch-all by provider:`, domainCatchAllByProvider);
+  console.log(`- Calibration:`, JSON.stringify(calibration));
 }
 
 main().catch((err) => {

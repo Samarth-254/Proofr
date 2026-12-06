@@ -1,52 +1,52 @@
-# Email Intelligence Benchmark — Footnote Phase A
+# Email Intelligence Benchmark — Footnote Phase A.5
 
-**Run timestamp**: `2026-12-06T11:38:38.444Z`  
-**Runtime**: `53,144 ms` (~53.1s)  
-**Scope**: 158 founders across 80 unique Indian startup domains  
+**Run timestamp**: `2026-12-06T11:55:50Z`  
+**Runtime**: `42,684 ms` (~42.7s)  
+**Scope**: 110 founders across 60 unique Indian startup domains  
 **Outbound Port 25 Reachable**: `true` (polite read-only `EHLO` -> `MAIL FROM` -> catch-all `RCPT TO` -> up to 3 pattern `RCPT TO` probes -> `QUIT`; zero `DATA` commands sent)
 
 ---
 
-## 1. DNS & Mail Provider Hygiene
-- **Domains with valid MX**: 80 / 80 (100%)
-- **Domains with SPF (`v=spf1`)**: 73 / 80 (91.3%)
-- **Domains with DMARC (`v=DMARC1`)**: 70 / 80 (87.5%)
-- **MX Provider Breakdown**:
-  - Google Workspace: 75 (93.8%)
-  - Custom / Other: 3 (3.8%)
-  - Microsoft 365: 2 (2.5%)
+## 1. Outcome Mix & Evidence Ladder (110 Founders)
+| Outcome | Count | Share | Evidence Type | Meaning |
+|---|---:|---:|---|---|
+| `catch_all_unverifiable` | 57 | 51.8% | `guess` | MX accepts random non-existent addresses; individual mailbox cannot be verified via SMTP |
+| `handshake_accepted` | 22 | 20.0% | `smtp_accepted_non_catchall` | SMTP `RCPT TO` accepted (`250`) on a non-catch-all MX server |
+| `likely` | 19 | 17.3% | `pattern_inferred` | Non-generic employee email pattern observed on an official public page |
+| `unknown` | 7 | 6.4% | `guess` | MX returned 4xx/greylisting or connection timed out; aborted politely |
+| `rejected` | 4 | 3.6% | `guess` | Top 3 candidate patterns rejected (`550`) on a non-catch-all MX server |
+| `confirmed` | 1 | 0.9% | `confirmed_public` | Exact founder address directly published on an official company page |
+
+**Counts by Evidence Type**:
+- `confirmed_public`: **1**
+- `pattern_inferred`: **19**
+- `smtp_accepted_non_catchall`: **22**
+- `guess`: **68** (57 catch-all + 7 unknown + 4 rejected)
 
 ---
 
-## 2. Outcome Mix (158 Founders)
-| Outcome | Count | Share | Meaning |
-|---|---:|---:|---|
-| `catch_all_unverifiable` | 79 | 50.0% | MX accepts random non-existent addresses; individual mailbox cannot be verified via SMTP |
-| `confirmed` | 39 | 24.7% | SMTP `RCPT TO` accepted (`250`) on a non-catch-all MX server |
-| `likely` | 29 | 18.4% | Non-generic employee email pattern observed on an official public company page |
-| `rejected` | 6 | 3.8% | Top 3 candidate patterns rejected (`550`) on a non-catch-all MX server (e.g. founder uses alias/personal/different pattern) |
-| `unknown` | 5 | 3.2% | MX returned 4xx/greylisting or connection timed out; aborted politely |
+## 2. Probe Calibration (Positive & Negative Controls)
+- **Positive Controls** (30 published addresses extracted from official company pages):
+  - **28 / 30 (93.3%)** accepted via `RCPT TO`:
+    - Google Workspace: **28 / 28 (100.0%)** accepted
+    - Microsoft 365: **0 / 2 (0.0%)** accepted (both rejected `550` on unauthenticated probe)
+- **Negative Controls** (59 random nonexistent local-parts across 59 MX-active domains):
+  - **18 / 59** rejected (`non-catch-all`), **40 / 59** accepted (`catch-all`), **1 / 59** greylisted/error:
+    - Google Workspace (54 domains): **40 catch-all (74.1%)**, **14 non-catch-all (25.9%)**
+    - Microsoft 365 (4 domains): **0 catch-all (0.0%)**, **3 non-catch-all**, **1 greylisted/error**
+    - Custom/Other (1 domain): **0 catch-all (0.0%)**, **1 non-catch-all**
 
-## 3. Evidence Ladder Breakdown
-- `smtp_accepted_non_catchall`: **39** (24.7%)
-- `pattern_inferred`: **29** (18.4%)
-- `guess`: **90** (57.0% — includes 79 catch-all domains + 6 rejected + 5 unknown/greylisted)
-
----
-
-## 4. Honest Limitations & Failure Modes
-1. **Catch-all dominance (50.0%)**: Half of the Indian startup domains (largely Google Workspace with catch-all routing enabled) accept any `RCPT TO` address. Footnote explicitly labels these `catch_all_unverifiable` rather than falsely claiming verification.
-2. **Greylisting / 4xx aborts (3.2%)**: 5 founders hit temporary 4xx or socket timeouts; our probe aborts immediately and marks them `unknown`.
-3. **Top-3 pattern cap (3.8% rejected)**: To stay polite and avoid triggering rate-limits, we test at most 3 ranked patterns per founder. 6 founders were `rejected` within those top 3 patterns (likely using middle initials, nicknames, or founder-specific aliases).
-4. **Cloud/serverless port 25**: In serverless production (e.g. Vercel), outbound port 25 is typically blocked; live runtime checks gracefully fall back to DNS-only (`MX`/`SPF`/`DMARC`) + public pattern hints.
+## 3. Data-Backed Explanation of the ~50% Catch-All Rate
+1. **100% of catch-all domains (40/40) are on Google Workspace**, where **74.1% (40/54)** of the sampled Indian startups have catch-all routing enabled, compared to **0% (0/5)** on Microsoft 365 and Custom/Other.
+2. Because Google Workspace powers 90% of the domains in this dataset, its 74.1% catch-all rate directly produces the overall **51.8% (`57/110`)** `catch_all_unverifiable` founder rate.
+3. On non-catch-all Google Workspace domains (14 domains), positive controls passed 100% and negative controls were rejected 100%, confirming the probe accurately distinguishes real vs nonexistent mailboxes whenever catch-all is disabled.
 
 ---
 
-## 5. Cost-per-1,000-Founders Model *(Assumptions — verify current prices)*
-
+## 4. Cost-per-1,000-Founders Model *(Assumptions — verify current prices)*
 | Approach | Estimated Cost / 1,000 Founders | Coverage & Trade-offs |
 |---|---:|---|
-| **Footnote In-House Pipeline** (Public crawl + `node:dns` + polite SMTP RCPT where port 25 open) | **\$0** direct API cost (compute/egress negligible on a single small VPS ~$5/mo) | 43.0% confirmed/likely (`confirmed` + `likely`); 50.0% catch-all; requires non-blocked port 25 for SMTP step |
-| **Third-Party Email Verification API** *(e.g. ZeroBounce / NeverBounce list-price tier)* | **~\$6 – \$13 / 1,000 checks** *(verify current prices)* | Checks 1 pattern per credit; if testing 3 patterns per founder on non-public domains, effective cost rises to **~\$18 – \$39 / 1,000 founders**; still cannot bypass catch-all MX servers |
-| **Third-Party Email Finder Credits** *(e.g. Hunter / Apollo / Prospeo list-price tier)* | **~\$17+ / 1,000 credits** *(verify current prices)* | Higher match rate on catch-all domains via historical/crowdsourced signals, but higher per-founder cost and vendor lock-in |
-| **Hybrid Recommendation (Scale-Up)** | **~\$4 – \$9 / 1,000 founders** | Run Footnote's \$0 in-house DNS + public pattern + SMTP check first (resolves ~43% free); only spend paid finder/verifier credits on the remaining `catch_all_unverifiable` / `unknown` founders |
+| **Footnote In-House Pipeline** | **\$0** direct API cost | 38.2% resolved (`confirmed` + `likely` + `handshake_accepted`); 51.8% catch-all |
+| **Third-Party Verification API** | **~\$6 – \$13 / 1,000 checks** *(verify current prices)* | Testing 3 patterns costs **~\$18 – \$39 / 1,000 founders**; still cannot bypass catch-all MX |
+| **Third-Party Finder Credits** | **~\$17+ / 1,000 credits** *(verify current prices)* | Higher match rate on catch-all domains via historical signals |
+| **Hybrid Recommendation** | **~\$4 – \$9 / 1,000 founders** | Run Footnote's \$0 pipeline first; spend paid credits only on `catch_all_unverifiable` / `unknown` |

@@ -55,6 +55,17 @@ test('classifyEmailResult follows the evidence ladder and outcome rules', () => 
   assert.equal(noMx.outcome, 'unknown');
   assert.equal(noMx.evidenceLevel, 'guess');
 
+  // Directly published address -> confirmed_public + confirmed
+  const pubDirect = classifyEmailResult({
+    hasMx: true,
+    confirmedPublic: true,
+    publicPatternHint: 'first',
+    isCatchAll: null,
+    smtpStatus: 'skipped_port_blocked',
+  });
+  assert.equal(pubDirect.outcome, 'confirmed');
+  assert.equal(pubDirect.evidenceLevel, 'confirmed_public');
+
   // Public employee email pattern -> pattern_inferred + likely
   const pub = classifyEmailResult({
     hasMx: true,
@@ -65,14 +76,14 @@ test('classifyEmailResult follows the evidence ladder and outcome rules', () => 
   assert.equal(pub.outcome, 'likely');
   assert.equal(pub.evidenceLevel, 'pattern_inferred');
 
-  // SMTP accepted on non-catch-all -> confirmed
+  // SMTP accepted on non-catch-all -> handshake_accepted
   const smtpOk = classifyEmailResult({
     hasMx: true,
     publicPatternHint: null,
     isCatchAll: false,
     smtpStatus: 'accepted',
   });
-  assert.equal(smtpOk.outcome, 'confirmed');
+  assert.equal(smtpOk.outcome, 'handshake_accepted');
   assert.equal(smtpOk.evidenceLevel, 'smtp_accepted_non_catchall');
 
   // Catch-all -> catch_all_unverifiable

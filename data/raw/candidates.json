@@ -30,7 +30,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/cleartax",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "razorpay",
@@ -46,7 +47,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/razorpay",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "drip-capital",
@@ -79,7 +81,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/redcarpetup",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Official website unreachable (timeout)"
   },
   {
     "id": "golorry",
@@ -95,7 +98,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/golorry",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "kisan-network",
@@ -145,7 +149,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/meesho",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "drivezy",
@@ -212,7 +217,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/bulk-mro-industrial-supply",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "wifi-dabba-inc",
@@ -228,7 +234,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/wifi-dabba-inc",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "playment",
@@ -261,7 +268,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/onefin",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "dost-education",
@@ -277,7 +285,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "piggy",
@@ -394,7 +402,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/groww",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "algosurg-inc",
@@ -444,7 +453,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "khatabook",
@@ -460,7 +470,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/khatabook",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "leena-ai",
@@ -476,7 +487,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/leena-ai",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "okcredit",
@@ -492,7 +504,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/okcredit",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "swadesh",
@@ -524,7 +537,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/skill-lync",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "mudrex",
@@ -540,7 +554,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/mudrex",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "seawise-capital",
@@ -573,7 +588,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/acciojob",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "edyst",
@@ -589,7 +605,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/edyst",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Official website unreachable (fetch failed)"
   },
   {
     "id": "exly",
@@ -605,7 +622,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/exly",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "cityfurnish",
@@ -621,7 +639,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "pulse-active-stations-network",
@@ -637,7 +656,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/pulse-active-stations-network",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "dockup",
@@ -653,7 +673,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/dockup",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "inito",
@@ -669,7 +690,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/inito",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "taali-inc",
@@ -685,7 +707,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/taali-inc",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Official website unreachable (fetch failed)"
   },
   {
     "id": "nonu",
@@ -735,7 +758,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/binks",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "lokal",
@@ -751,7 +775,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/lokal",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "chaos-genius",
@@ -784,7 +809,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/docvita",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "helpnow",
@@ -850,7 +875,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/digi-prex",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "namaste-business",
@@ -900,7 +926,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/fampay",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "kosh",
@@ -916,7 +943,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/kosh",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "godutch",
@@ -983,7 +1010,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/stayqrious",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "urbankisaan",
@@ -999,7 +1027,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/urbankisaan",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "farmtheory",
@@ -1015,7 +1044,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/farmtheory",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "pillarplus",
@@ -1082,7 +1112,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/morphle-labs",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "zeo-route-planner",
@@ -1115,7 +1146,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/hiration",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "thunderpod",
@@ -1148,7 +1179,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/anatomic",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "edurev",
@@ -1181,7 +1213,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/spenny",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "synapsica-healthcare",
@@ -1265,7 +1298,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/volopay",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "explorex",
@@ -1281,7 +1315,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/explorex",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "farmako-healthcare",
@@ -1297,7 +1332,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/farmako-healthcare",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "cradle",
@@ -1313,7 +1348,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/cradle",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Official website unreachable (fetch failed)"
   },
   {
     "id": "statiq",
@@ -1329,7 +1365,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/statiq",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "wareiq",
@@ -1345,7 +1381,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/wareiq",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "decentro",
@@ -1361,7 +1398,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/decentro",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "orange-health-labs",
@@ -1377,7 +1415,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/orange-health-labs",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "medpiper-technologies-inc",
@@ -1393,7 +1432,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/medpiper-technologies-inc",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Official website unreachable (fetch failed)"
   },
   {
     "id": "zuddl",
@@ -1426,7 +1466,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/rocketsdr",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "pensil",
@@ -1492,7 +1533,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/flux-auto",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "krab",
@@ -1558,7 +1600,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/cashbook",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "yourquote",
@@ -1625,7 +1668,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/bimaplan",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "fifthtry",
@@ -1692,7 +1735,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/zingbus",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "verak",
@@ -1809,7 +1853,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/tilt-2",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "unschool",
@@ -1825,7 +1870,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/unschool",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "zoko",
@@ -1841,7 +1887,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/zoko",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "aerotime",
@@ -1874,7 +1921,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/reclaim-protocol",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "redcliffe-lifetech",
@@ -1890,7 +1938,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/redcliffe-lifetech",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "betterhalf",
@@ -1923,7 +1972,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/zealth",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "swadesi-way",
@@ -1939,7 +1988,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/swadesi-way",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "businessonbot",
@@ -1955,7 +2004,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/businessonbot",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "voosh",
@@ -1971,7 +2021,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/voosh",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "marketfeed",
@@ -1987,7 +2038,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/marketfeed",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "karbon-card",
@@ -2003,7 +2055,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/karbon-card",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "frontpage",
@@ -2052,7 +2104,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/koshex",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "akudo",
@@ -2085,7 +2137,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "propreturns",
@@ -2118,7 +2171,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/odwen",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Official website unreachable (fetch failed)"
   },
   {
     "id": "salarybook",
@@ -2134,7 +2188,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/salarybook",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "rivia-ai",
@@ -2150,7 +2205,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/rivia-ai",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "nino-foods",
@@ -2183,7 +2239,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/advantage-club",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "swipe",
@@ -2199,7 +2256,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/swipe-2",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "algouniversity",
@@ -2215,7 +2273,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "neodocs",
@@ -2248,7 +2307,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/appx",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "ivy-homes",
@@ -2264,7 +2324,7 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/ivy-homes",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted"
   },
   {
     "id": "salarybox",
@@ -2280,7 +2340,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/salarybox",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "enerjazz",
@@ -2312,7 +2373,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "shortlisted",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "writesonic",
@@ -2328,7 +2390,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/writesonic",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "infer",
@@ -2344,7 +2407,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/infer",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "stownest",
@@ -2360,7 +2424,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/stownest",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "novatr",
@@ -2376,7 +2441,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/novatr",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "apollo",
@@ -2392,7 +2458,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/apollo-3",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "inferedge",
@@ -2425,7 +2492,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/mysivi",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "fieldproxy",
@@ -2441,7 +2509,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "rehook-ai",
@@ -2474,7 +2543,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/rdash",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Official website unreachable (fetch failed)"
   },
   {
     "id": "castled-io",
@@ -2507,7 +2577,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/national-finance-olympiad",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "redbrick-ai",
@@ -2573,7 +2644,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/salt",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "imt-care",
@@ -2623,7 +2695,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/kaagaz",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "paycrunch",
@@ -2639,7 +2712,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/paycrunch",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Official website unreachable (fetch failed)"
   },
   {
     "id": "blitzllama",
@@ -2689,7 +2763,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/savein",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Official website unreachable (fetch failed)"
   },
   {
     "id": "material-depot",
@@ -2705,7 +2780,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "fello",
@@ -2755,7 +2831,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/better-opinions",
     "sourceType": "yc-directory",
-    "status": "pool"
+    "status": "rejected",
+    "rejectReason": "Official website unreachable (fetch failed)"
   },
   {
     "id": "gosats",
@@ -2771,7 +2848,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/gosats",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "clinikally",
@@ -2868,7 +2946,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/raven",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "gullak-money",
@@ -2884,7 +2963,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/gullak-money",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "slidely-ai",
@@ -2948,7 +3028,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/maya-labs",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "compup",
@@ -2964,7 +3045,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/compup",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "primevault",
@@ -2980,7 +3062,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/primevault",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "algotest",
@@ -3012,7 +3095,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/flatx",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "landeed",
@@ -3028,7 +3112,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/landeed",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "cone",
@@ -3044,7 +3129,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/cone",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "drdroid",
@@ -3092,7 +3178,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/shortloop",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "clickpe",
@@ -3157,7 +3244,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/retape",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "superapi",
@@ -3173,7 +3261,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/superapi",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "codeparrot-ai",
@@ -3304,7 +3393,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/xpay",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "paasa",
@@ -3320,7 +3410,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/paasa",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Lower verification signal than top-75 curated cohort"
   },
   {
     "id": "surebright",
@@ -3368,7 +3459,8 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/optifye-ai",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "frekil",
@@ -3432,7 +3524,8 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/efficient-computation-inc",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "rejected",
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
   },
   {
     "id": "ramain",

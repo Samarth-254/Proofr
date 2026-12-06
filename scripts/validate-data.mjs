@@ -88,16 +88,14 @@ async function main() {
     if (err.code !== 'ENOENT') throw err;
   }
 
-  // Sample URL resolution check (8 URLs)
+  // Sample URL resolution check (40 URLs)
   const urlsToTest = [];
-  for (let i = 0; i < startups.length && urlsToTest.length < 8; i += Math.max(1, Math.floor(startups.length / 8))) {
+  const step = Math.max(1, Math.floor(startups.length / 40));
+  for (let i = 0; i < startups.length && urlsToTest.length < 40; i += step) {
     urlsToTest.push(startups[i].discoveredFrom);
   }
-  let okCount = 0;
-  for (const u of urlsToTest) {
-    const ok = await checkUrl(u);
-    if (ok) okCount++;
-  }
+  const results = await Promise.all(urlsToTest.map((u) => checkUrl(u)));
+  const okCount = results.filter(Boolean).length;
 
   console.log(`Data validation PASSED:`);
   console.log(`- Startups: ${startups.length}`);
