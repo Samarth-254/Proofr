@@ -7,7 +7,6 @@ import { Show, UserButton } from '@clerk/nextjs';
 import { isClerkClientActive } from '@/lib/auth/clerk-config';
 import {
   Bell,
-  BookOpen,
   Compass,
   FileText,
   FolderKanban,
@@ -24,13 +23,12 @@ import {
 
 export const NAV_GROUPS = [
   {
-    label: 'CORE WORKFLOW (5 STEPS)',
+    label: 'CORE WORKFLOW',
     items: [
       { href: '/profile', label: '1. Background', icon: UserCheck, shortcut: 'G P', step: 1 },
       { href: '/discover', label: '2. Find Founders', icon: Compass, shortcut: 'G F', step: 2 },
-      { href: '/dossier', label: '3. Founder Profile', icon: BookOpen, shortcut: 'G O', step: 3 },
-      { href: '/drafts', label: '4. Review & Send', icon: FileText, shortcut: 'G R', step: 4 },
-      { href: '/outreach', label: '5. Track Outreach', icon: FolderKanban, shortcut: 'G U', step: 5 },
+      { href: '/drafts', label: '3. Review & Send', icon: FileText, shortcut: 'G R', step: 3 },
+      { href: '/outreach', label: '4. Track Outreach', icon: FolderKanban, shortcut: 'G U', step: 4 },
     ],
   },
   {
@@ -64,7 +62,6 @@ export default function AppShell({
       d: '/desk',
       p: '/profile',
       f: '/discover',
-      o: '/dossier',
       l: '/lists',
       r: '/drafts',
       u: '/outreach',
@@ -231,18 +228,19 @@ export default function AppShell({
                 <span className="absolute -top-0.5 -right-0.5 h-2 w-2 rounded-full bg-[var(--proof-red)]" />
               )}
             </Link>
-            <Link
-              href="/settings"
-              className="border border-[var(--rule)] bg-[var(--paper-2)] px-2.5 py-1 font-mono text-[11px] text-[var(--ink)] hover:border-[var(--ink)]"
-              title="Workspace code"
-            >
-              {workspaceCode}
-            </Link>
             {isClerkClientActive() ? (
               <Show when="signed-in">
                 <UserButton />
               </Show>
-            ) : null}
+            ) : (
+              <Link
+                href="/settings"
+                className="border border-[var(--rule)] bg-[var(--paper-2)] px-2.5 py-1 font-mono text-[11px] text-[var(--ink)] hover:border-[var(--ink)]"
+                title="Workspace code"
+              >
+                {workspaceCode}
+              </Link>
+            )}
           </div>
         </header>
 

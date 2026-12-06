@@ -2,15 +2,14 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Download, Trash2, KeyRound, Check } from 'lucide-react';
+import { Download, Trash2, Check } from 'lucide-react';
 import { Chip, SectionHeader } from './ui/ManuscriptPrimitives';
 
-export default function SettingsClient({ workspaceCode, initialProfile, sendMode, dbMode }) {
+export default function SettingsClient({ initialProfile, sendMode, dbMode }) {
   const router = useRouter();
   const [tone, setTone] = useState(initialProfile?.defaultTone || 'crisp');
   const [cadence, setCadence] = useState((initialProfile?.followupCadence || [3, 7, 14]).join(', '));
   const [signature, setSignature] = useState(initialProfile?.signature || '');
-  const [resumeCode, setResumeCode] = useState('');
   const [toast, setToast] = useState(null);
   const [busy, setBusy] = useState(false);
 
@@ -33,48 +32,27 @@ export default function SettingsClient({ workspaceCode, initialProfile, sendMode
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
       });
-      if (res.ok) setToast({ type: 'ok', msg: 'Defaults saved.' });
+      if (res.ok) setToast({ type: 'ok', msg: 'Outreach defaults saved.' });
       else setToast({ type: 'error', msg: 'Failed to save defaults.' });
     } finally {
       setBusy(false);
     }
   }
 
-  async function handleResume(e) {
-    e.preventDefault();
-    setBusy(true);
-    setToast(null);
-    try {
-      const res = await fetch('/api/workspace', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ code: resumeCode.trim().toUpperCase() }),
-      });
-      const d = await res.json();
-      if (!res.ok) setToast({ type: 'error', msg: d.error || 'Code not found.' });
-      else {
-        setToast({ type: 'ok', msg: `Resumed workspace ${d.workspace.code}.` });
-        router.refresh();
-      }
-    } finally {
-      setBusy(false);
-    }
-  }
-
-  async function handleDelete() {
-    if (!confirm('Delete this anonymous workspace and all saved lists/drafts/pipeline?')) return;
+  async function handleResetData() {
+    if (!confirm('Reset your saved profile, lists, drafts, and outreach pipeline?')) return;
     await fetch('/api/workspace', { method: 'DELETE' });
-    router.push('/');
+    router.push('/profile');
     router.refresh();
   }
 
   return (
     <div className="space-y-6 max-w-3xl">
       <SectionHeader
-        eyebrow="11 / WORKSPACE SETTINGS"
-        title="Workspace & sending config"
-        italicWord="config"
-        subtitle="Manage your anonymous workspace code, default cadence, and data exports."
+        eyebrow="SETTINGS"
+        title="Outreach defaults & data"
+        italicWord="defaults"
+        subtitle="Configure default email tone, follow-up cadence, signature, and data exports."
       />
 
       {toast && (
@@ -91,31 +69,14 @@ export default function SettingsClient({ workspaceCode, initialProfile, sendMode
 
       <section className="border border-[var(--rule)] bg-[var(--paper)] p-5 space-y-3">
         <h2 className="font-mono text-xs uppercase tracking-widest text-[var(--ink-2)]">
-          Connection &amp; Identity Status
+          Connected Services
         </h2>
         <div className="flex flex-wrap gap-3 font-mono text-xs">
-          <Chip>Workspace Code: {workspaceCode}</Chip>
-          <Chip tone={dbMode === 'neon' ? 'verified' : 'neutral'}>DB: {dbMode.toUpperCase()}</Chip>
+          <Chip tone={dbMode === 'neon' ? 'verified' : 'neutral'}>Database: {dbMode.toUpperCase()}</Chip>
           <Chip tone={sendMode === 'brevo' ? 'verified' : 'caution'}>
-            Sending: {sendMode === 'brevo' ? 'Brevo Live (owner only)' : 'Dry-run Mode'}
+            Sending: {sendMode === 'brevo' ? 'Brevo Live (owner test address only)' : 'Dry-run Mode'}
           </Chip>
         </div>
-
-        <form onSubmit={handleResume} className="pt-2 flex flex-wrap gap-2">
-          <input
-            value={resumeCode}
-            onChange={(e) => setResumeCode(e.target.value)}
-            placeholder="Resume another workspace (FN-XXXX-XXXX)"
-            className="flex-1 min-w-[220px] border border-[var(--rule)] bg-[var(--paper)] px-3 py-1.5 font-mono text-xs"
-          />
-          <button
-            type="submit"
-            disabled={busy}
-            className="inline-flex items-center gap-1.5 border border-[var(--rule)] bg-[var(--paper-2)] px-3 py-1.5 font-mono text-xs hover:border-[var(--ink)]"
-          >
-            <KeyRound className="h-3.5 w-3.5" strokeWidth={1.5} /> Switch Workspace
-          </button>
-        </form>
       </section>
 
       <form onSubmit={saveDefaults} className="border border-[var(--rule)] bg-[var(--paper)] p-5 space-y-4">
@@ -170,14 +131,14 @@ export default function SettingsClient({ workspaceCode, initialProfile, sendMode
           href="/api/export?format=json"
           className="inline-flex items-center gap-1.5 border border-[var(--rule)] bg-[var(--paper-2)] px-3.5 py-2 font-mono text-xs hover:border-[var(--ink)]"
         >
-          <Download className="h-3.5 w-3.5" strokeWidth={1.5} /> Export All Workspace Data (JSON)
+          <Download className="h-3.5 w-3.5" strokeWidth={1.5} /> Export All Data (JSON)
         </a>
         <button
           type="button"
-          onClick={handleDelete}
+          onClick={handleResetData}
           className="inline-flex items-center gap-1.5 border border-[var(--proof-red)] px-3.5 py-2 font-mono text-xs text-[var(--proof-red)] hover:bg-[var(--proof-red)] hover:text-[var(--paper)]"
         >
-          <Trash2 className="h-3.5 w-3.5" strokeWidth={1.5} /> Delete Workspace
+          <Trash2 className="h-3.5 w-3.5" strokeWidth={1.5} /> Reset Account Data
         </button>
       </section>
     </div>

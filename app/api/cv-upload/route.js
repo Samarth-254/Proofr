@@ -29,6 +29,7 @@ export async function POST(req) {
     await fs.writeFile(dest, buf);
 
     const safeName = String(file.name || 'resume.pdf').replace(/[^a-zA-Z0-9._-]/g, '_').slice(0, 120);
+    await fs.writeFile(path.join(UPLOAD_DIR, `${safeId}.meta.json`), JSON.stringify({ fileName: safeName, bytes: buf.length, uploadedAt: new Date().toISOString() }));
     await repo.logActivity(workspace.id, 'cv_stored_server', { fileName: safeName, bytes: buf.length });
 
     let parsed = null;

@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Upload, Sparkles, Pin, Trash2, Check, Loader2 } from 'lucide-react';
+import { Upload, Sparkles, Pin, Trash2, Check, Loader2, FileCheck2 } from 'lucide-react';
 import { parseCvText, DEMO_PERSONA } from '@/lib/services/cv-parser';
 import { Chip, SectionHeader } from './ui/ManuscriptPrimitives';
 
@@ -28,10 +28,10 @@ const EMPTY_PROFILE = {
 const SECTORS = ['AI', 'Devtools', 'Fintech', 'B2B SaaS', 'Consumer', 'Health', 'Climate', 'Hiring/Edtech'];
 const CITIES = ['Bengaluru', 'Delhi-NCR', 'Mumbai', 'Hyderabad', 'Pune', 'Chennai'];
 
-export default function ProfileClient({ initialProfile }) {
+export default function ProfileClient({ initialProfile, initialStoredCv = null }) {
   const [profile, setProfile] = useState(() => ({ ...EMPTY_PROFILE, ...(initialProfile || {}) }));
   const [whatWeRead, setWhatWeRead] = useState([]);
-  const [storedPdfName, setStoredPdfName] = useState(null);
+  const [storedPdfName, setStoredPdfName] = useState(initialStoredCv?.fileName || null);
   const [parsing, setParsing] = useState(false);
   const [saving, setSaving] = useState(false);
   const [toast, setToast] = useState(null);
@@ -152,10 +152,10 @@ export default function ProfileClient({ initialProfile }) {
   return (
     <form onSubmit={saveProfile} className="space-y-8">
       <SectionHeader
-        eyebrow="02 / CANDIDATE DOSSIER"
+        eyebrow="01 / YOUR BACKGROUND"
         title="Your profile & Spikes"
         italicWord="Spikes"
-        subtitle="Your CV PDF is parsed strictly in your browser and never uploaded. Only confirmed facts are stored."
+        subtitle="Your uploaded resume is stored privately on the server. Confirm or edit the extracted facts and Spikes below."
         right={
           <div className="flex flex-wrap gap-2">
             <button
@@ -194,8 +194,24 @@ export default function ProfileClient({ initialProfile }) {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <div className="lg:col-span-5 border border-[var(--rule)] bg-[var(--paper)] p-5 space-y-4">
           <h2 className="font-mono text-xs uppercase tracking-widest text-[var(--ink-2)]">
-            1. Client-side CV Upload (&lt;5 MB PDF)
+            1. Uploaded Resume (&lt;5 MB PDF)
           </h2>
+          {storedPdfName && (
+            <div className="flex items-center justify-between border border-[var(--verified)]/50 bg-[var(--verified)]/10 px-3.5 py-2.5 font-mono text-xs">
+              <span className="inline-flex items-center gap-2 truncate text-[var(--ink)]">
+                <FileCheck2 className="h-4 w-4 text-[var(--verified)] shrink-0" strokeWidth={1.5} />
+                <span className="truncate font-semibold">{storedPdfName}</span>
+              </span>
+              <a
+                href="/api/cv-upload"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline text-[var(--proof-red)] shrink-0 ml-2 font-semibold"
+              >
+                View PDF ↗
+              </a>
+            </div>
+          )}
           <label className="flex cursor-pointer flex-col items-center justify-center border border-dashed border-[var(--ink-2)] bg-[var(--paper-2)]/40 p-6 text-center hover:bg-[var(--paper-2)]">
             {parsing ? (
               <div className="space-y-2 py-2">
@@ -209,28 +225,15 @@ export default function ProfileClient({ initialProfile }) {
               <>
                 <Upload className="h-5 w-5 text-[var(--ink-2)] mb-2" strokeWidth={1.5} />
                 <span className="font-mono text-xs text-[var(--ink)]">
-                  Click or drop PDF resume to re-upload
+                  {storedPdfName ? 'Replace uploaded PDF resume' : 'Upload PDF resume'}
                 </span>
                 <span className="mt-1 text-[11px] text-[var(--ink-2)]">
-                  Stored locally on server · Extracts facts &amp; Spikes
+                  Stored securely on server · Extracts facts &amp; Spikes
                 </span>
               </>
             )}
             <input type="file" accept="application/pdf" onChange={handlePdfUpload} className="hidden" />
           </label>
-          {storedPdfName && (
-            <div className="flex items-center justify-between border border-[var(--rule)] bg-[var(--paper-2)]/50 px-3 py-2 font-mono text-[11px]">
-              <span className="truncate">Stored: {storedPdfName}</span>
-              <a
-                href="/api/cv-upload"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline text-[var(--proof-red)] shrink-0 ml-2"
-              >
-                View PDF ↗
-              </a>
-            </div>
-          )}
 
           {whatWeRead.length > 0 && (
             <div className="space-y-2 border-t border-[var(--rule)] pt-4">

@@ -1,3 +1,5 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
 import { Suspense } from 'react';
 import Link from 'next/link';
 import { Show, UserButton } from '@clerk/nextjs';
@@ -8,9 +10,29 @@ import { getPageContext } from '@/lib/server-context';
 
 export const dynamic = 'force-dynamic';
 
+async function readStoredCvMeta(workspaceId) {
+  if (!workspaceId) return null;
+  const safeId = workspaceId.replace(/[^a-zA-Z0-9_-]/g, '');
+  const uploadDir = path.join(process.cwd(), 'private', 'uploads');
+  try {
+    const metaRaw = await fs.readFile(path.join(uploadDir, `${safeId}.meta.json`), 'utf8');
+    return JSON.parse(metaRaw);
+  } catch {
+    try {
+      const stat = await fs.stat(path.join(uploadDir, `${safeId}.pdf`));
+      return { fileName: 'resume.pdf', bytes: stat.size };
+    } catch {
+      return null;
+    }
+  }
+}
+
 export default async function ProfilePage() {
   const ctx = await getPageContext();
-  const initialProfile = ctx.workspace ? await ctx.repo.getProfile(ctx.workspace.id) : null;
+  const [initialProfile, storedCv] = await Promise.all([
+    ctx.workspace ? ctx.repo.getProfile(ctx.workspace.id) : null,
+    ctx.workspace ? readStoredCvMeta(ctx.workspace.id) : null,
+  ]);
 
   // Step 1 focus: before a resume/profile is confirmed, do not show the full dashboard shell
   if (!initialProfile?.name) {
@@ -44,7 +66,7 @@ export default async function ProfilePage() {
       degraded={ctx.degraded}
       dueFollowupsCount={ctx.dueFollowupsCount}
     >
-      <ProfileClient initialProfile={initialProfile} />
+      <ProfileClient initialProfile={initialProfile} initialStoredCv={storedCv} />
     </AppShell>
   );
 }
