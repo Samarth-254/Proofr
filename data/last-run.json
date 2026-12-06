@@ -1,0 +1,122 @@
+{
+  "runId": "run_1796591611778_7fe9b4",
+  "startedAt": "2026-12-06T21:13:31.778Z",
+  "finishedAt": "2026-12-06T21:13:33.773Z",
+  "durationMs": 1995,
+  "flags": {
+    "stage": null,
+    "only": null,
+    "dryRun": false,
+    "force": false,
+    "offline": true,
+    "probe": false,
+    "finders": false,
+    "maxCredits": 20
+  },
+  "stages": [
+    {
+      "name": "discover",
+      "ttlDays": 30,
+      "added": 0,
+      "updated": 0,
+      "unchanged": 279,
+      "stale": 0,
+      "failed": 0,
+      "skipped": false,
+      "durationMs": 9
+    },
+    {
+      "name": "enrich",
+      "ttlDays": 7,
+      "added": 0,
+      "updated": 0,
+      "unchanged": 170,
+      "stale": 0,
+      "failed": 0,
+      "skipped": false,
+      "durationMs": 11
+    },
+    {
+      "name": "harvest",
+      "ttlDays": 30,
+      "added": 0,
+      "updated": 0,
+      "unchanged": 60,
+      "stale": 0,
+      "failed": 0,
+      "skipped": false,
+      "durationMs": 1920
+    },
+    {
+      "name": "email-intel",
+      "ttlDays": 30,
+      "added": 0,
+      "updated": 0,
+      "unchanged": 110,
+      "stale": 0,
+      "failed": 0,
+      "skipped": false,
+      "durationMs": 8
+    },
+    {
+      "name": "reconcile",
+      "ttlDays": 0,
+      "added": 0,
+      "updated": 0,
+      "unchanged": 110,
+      "stale": 0,
+      "failed": 0,
+      "skipped": false,
+      "durationMs": 17
+    },
+    {
+      "name": "validate",
+      "ttlDays": 0,
+      "added": 0,
+      "updated": 0,
+      "unchanged": 400,
+      "stale": 0,
+      "failed": 0,
+      "skipped": false,
+      "durationMs": 24
+    },
+    {
+      "name": "seed",
+      "ttlDays": 0,
+      "added": 0,
+      "updated": 0,
+      "unchanged": 0,
+      "stale": 0,
+      "failed": 0,
+      "skipped": true,
+      "durationMs": 1
+    }
+  ],
+  "totals": {
+    "added": 0,
+    "updated": 0,
+    "unchanged": 1129,
+    "stale": 0,
+    "failed": 0
+  },
+  "creditsSpent": 0,
+  "errors": [],
+  "datasetSummary": {
+    "startups": 60,
+    "founders": 110,
+    "tierMix": {
+      "T2_handshake_accepted": 26,
+      "T3_pattern_from_2plus": 9,
+      "T5_prior_guess": 57,
+      "T4_pattern_from_1": 17,
+      "T1_published_official": 1
+    },
+    "sure": 27,
+    "patternEval": {
+      "domainsTested": 7,
+      "n": 14,
+      "hits": 14,
+      "hitRate": 1
+    }
+  }
+}

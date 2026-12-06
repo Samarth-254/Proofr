@@ -1,57 +1,37 @@
-# Email Intelligence Benchmark — Footnote Phase A.5
+# Email Intelligence Benchmark — Footnote Pipeline
 
-**Run timestamp**: `2026-12-06T11:55:50Z`  
-**Runtime**: `42,684 ms` (~42.7s)  
-**Scope**: 110 founders across 60 unique Indian startup domains  
-**Outbound Port 25 Reachable**: `true` (polite read-only `EHLO` -> `MAIL FROM` -> catch-all `RCPT TO` -> up to 3 pattern `RCPT TO` probes -> `QUIT`; zero `DATA` commands sent)
+**Scope**: `110` founders across `60` unique Indian startup domains (`60` startups).  
+**Probe policy**: Polite read-only `EHLO -> MAIL FROM -> catch-all RCPT TO -> pattern RCPT TO -> QUIT` (zero `DATA`), **opt-in only via CLI `--probe`** (disabled in default `pipeline:offline` runs and never callable from the web app).
 
 ---
 
-## 1. Outcome Mix & Evidence Ladder (110 Founders)
-| Outcome | Count | Share | Evidence Type | Meaning |
-|---|---:|---:|---|---|
-| `catch_all_unverifiable` | 57 | 51.8% | `guess` | MX accepts random non-existent addresses; individual mailbox cannot be verified via SMTP |
-| `handshake_accepted` | 22 | 20.0% | `smtp_accepted_non_catchall` | SMTP `RCPT TO` accepted (`250`) on a non-catch-all MX server |
-| `likely` | 19 | 17.3% | `pattern_inferred` | Non-generic employee email pattern observed on an official public page |
-| `unknown` | 10 | 9.1% | `guess` | MX returned 4xx/greylisting, timed out, or uses Microsoft 365 (probe-unreliable) |
-| `rejected` | 1 | 0.9% | `guess` | Top 3 candidate patterns rejected (`550`) on a non-catch-all, probe-reliable MX server |
-| `confirmed` | 1 | 0.9% | `confirmed_public` | Exact founder address directly published on an official company page |
+## 1. Tier Distribution & Evidence (Independent Layers Only, n = 110)
+| Tier | Outcome Label | Count | Share | Sure? | Channel Rule |
+|---|---|---:|---:|---|---|
+| `T1_published_official` | `confirmed` | 1 | 0.9% | Yes | Direct email (`<120w` draft) |
+| `T2_handshake_accepted` | `handshake_accepted` | 26 | 23.6% | Yes | Direct email (`<120w` draft) |
+| `T3_pattern_from_2plus` | `likely` | 9 | 8.2% | No | Direct email (`<120w` draft) |
+| `T4_pattern_from_1` | `likely` | 17 | 15.5% | No | Fallback channel (`~60w` note) |
+| `T5_prior_guess` | `catch_all_unverifiable` / `unknown` / `rejected` | 57 | 51.8% | No | Fallback channel (`~60w` note) |
 
-**Counts by Evidence Type**:
-- `confirmed_public`: **1**
-- `pattern_inferred`: **19**
-- `smtp_accepted_non_catchall`: **22**
-- `guess`: **68** (57 catch-all + 10 unknown + 1 rejected)
+- **Sure (`T1 + T2`)**: `27 / 110 (24.5%)`.
+- **Microsoft 365**: Flagged `probe_unreliable`; SMTP rejections on M365 convert to `unknown` rather than `rejected`.
 
 ---
 
-## 2. Probe Calibration (Non-Catch-All Positive Controls & Negative Controls)
-- **Positive Controls on Non-Catch-All Domains** (published official addresses on domains where the random negative control was rejected):
-  - **10 / 11 (90.9%)** accepted via `RCPT TO`:
-    - Google Workspace: **10 / 10 (100.0%)** accepted
-    - Microsoft 365: **0 / 1 (0.0%)** accepted (`karboncard.com` rejected unauthenticated `RCPT TO`, so Microsoft 365 is treated as **probe-unreliable** and any M365 `rejected` result is mapped to `unknown`).
-- **Negative Controls** (59 random nonexistent local-parts across 59 MX-active domains):
-  - **18 / 59** rejected (`non-catch-all`), **40 / 59** accepted (`catch-all`), **1 / 59** greylisted/error:
-    - Google Workspace (54 domains): **40 accepted random probe (74.1%)**, **14 rejected (25.9%)**
-    - Microsoft 365 (4 domains): **0 accepted (0.0%)**, **3 rejected**, **1 greylisted/error**
-    - Custom/Other (1 domain): **0 accepted (0.0%)**, **1 rejected**
-- **10-Domain Catch-All Re-test**:
-  - Re-tested 10 Google Workspace catch-all domains (`ramain.ai`, `ressl.ai`, `algotest.in`, `hiration.com`, `drdroid.io`, `peoplebox.ai`, `yenmo.in`, `coupl.money`, `bolna.ai`, `rowboatlabs.com`) using a different `MAIL FROM` (`probe-retest@example.org`) on the **same network** (a second outbound network was not available in this environment): **10 / 10 returned `accepted_250` (0 changed)**.
-
-## 3. What the Data Shows on the ~51.8% Catch-All Rate
-- Every domain that accepted our random probe in this sample (`40 / 40`) used Google Workspace (`40 / 54` Workspace domains, vs `0 / 5` on Microsoft 365 and Custom/Other).
-- Possible causes (not mutually exclusive, and not asserted as a single cause without multi-network testing):
-  1. **Domain-level catch-all routing** enabled by startup admins in Google Workspace (common for small teams so mistyped customer/inbound mail is not dropped).
-  2. **Google MX anti-enumeration / deferred-reject behavior** where certain Workspace configurations accept `RCPT TO` at the edge and bounce later rather than rejecting at SMTP handshake time.
-  3. **Sender-IP / `MAIL FROM` reputation effects** on unauthenticated port 25 probes from a single residential/cloud IP.
-- Footnote labels all such domains `catch_all_unverifiable` rather than claiming verification.
+## 2. Calibration, Leave-One-Out Pattern Eval & Catch-All Observations
+- **Positive Controls (non-catch-all domains only)**: Positive-control checks are evaluated **only** on domains where the random negative control rejected (`n = 2` non-catch-all domains with cached published official controls in the dataset; M365 rejected `0/1` known control, confirming M365 `probe_unreliable`). Catch-all domains accept all probes and are excluded from positive-control accuracy claims.
+- **Negative Controls (Catch-All Rates by Provider)**: Observed random-probe acceptance by provider across `59` MX-tested domains:
+  - Google Workspace (`54` domains): `40` catch-all accepted, `14` rejected (`non-catch-all`).
+  - Microsoft 365 (`4` domains): `0` accepted, `3` rejected, `1` error.
+  - Custom/Other (`1` domain): `0` accepted, `1` rejected.
+  - **Single-network caveat**: Probes were executed from a single network only; an independent multi-network re-test was **not** performed. Possible causes include domain-level catch-all forwarding, provider anti-enumeration policies, or single-IP probe behavior; no single explanation is asserted as proven.
+- **Leave-One-Out Pattern Evaluation (`/data/pattern-eval.json`)**: Across domains with `>= 2` published personal addresses (`cardboard.ai`, `superkalam.com`, `ziffyhomes.com`, `mayalabs.io`, `koshex.com`, `hiration.com`, `ramain.ai`), leave-one-out format prediction achieved **14 / 14 (100.0%, n = 14 across 7 domains)**. Dataset prior across all `38` published personal addresses is `first` (`38/38`).
 
 ---
 
-## 4. Cost-per-1,000-Founders Model *(Assumptions — verify current prices)*
-| Approach | Estimated Cost / 1,000 Founders | Coverage & Trade-offs |
-|---|---:|---|
-| **Footnote In-House Pipeline** | **\$0** direct API cost | 38.2% resolved (`confirmed` + `likely` + `handshake_accepted`); 51.8% catch-all |
-| **Third-Party Verification API** | **~\$6 – \$13 / 1,000 checks** *(verify current prices)* | Testing 3 patterns costs **~\$18 – \$39 / 1,000 founders**; still cannot bypass catch-all MX |
-| **Third-Party Finder Credits** | **~\$17+ / 1,000 credits** *(verify current prices)* | Higher match rate on catch-all domains via historical signals |
-| **Hybrid Recommendation** | **~\$4 – \$9 / 1,000 founders** | Run Footnote's \$0 pipeline first; spend paid credits only on `catch_all_unverifiable` / `unknown` |
+## 3. Cost-per-1,000-Founders Model *(Assumptions — verify current prices)*
+Applied **only to founders who are not T1/T2 (`83 / 110 = 75.5%`)**:
+- **Independent Pipeline (`T1`–`T5`)**: **\$0 API cost** (`27/110` Sure; `9/110` `T3`; `17/110` `T4`; `57/110` `T5`).
+- **Paid Verifier (~\$8.50 / 1k list price — verify current prices)**: **~\$6.41 / 1k blended** across the non-T1/T2 slice, **but third-party verifiers mostly return `accept-all` on catch-all domains (`40/59`), so paid verification does not resolve that subset**.
+- **Third-Party Finder (~\$17.00 / 1k credits list price — verify current prices)**: **~\$12.83 / 1k blended** across non-T1/T2 founders (strictly cached via CLI `--finders --max-credits` and kept in a separate `thirdParty` baseline without overwriting independent tiers).

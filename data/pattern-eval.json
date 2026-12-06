@@ -1,0 +1,135 @@
+{
+  "generatedAt": "2026-12-06T21:11:29.794Z",
+  "domainsTested": 7,
+  "n": 14,
+  "hits": 14,
+  "hitRate": 1,
+  "note": "Leave-one-out accuracy across 7 domain(s) with >=2 published personal addresses.",
+  "prior": {
+    "totalPublishedPersonal": 38,
+    "bestPriorFormat": "first",
+    "distribution": [
+      {
+        "format": "first",
+        "count": 38,
+        "share": 1
+      },
+      {
+        "format": "first.last",
+        "count": 0,
+        "share": 0
+      },
+      {
+        "format": "flast",
+        "count": 0,
+        "share": 0
+      },
+      {
+        "format": "f.last",
+        "count": 0,
+        "share": 0
+      },
+      {
+        "format": "firstl",
+        "count": 0,
+        "share": 0
+      },
+      {
+        "format": "first_last",
+        "count": 0,
+        "share": 0
+      },
+      {
+        "format": "last",
+        "count": 0,
+        "share": 0
+      }
+    ]
+  },
+  "details": [
+    {
+      "domain": "cardboard.ai",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "cardboard.ai",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "superkalam.com",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "superkalam.com",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "ziffyhomes.com",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "ziffyhomes.com",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "mayalabs.io",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "mayalabs.io",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "koshex.com",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "koshex.com",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "ramain.ai",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "ramain.ai",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "hiration.com",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    },
+    {
+      "domain": "hiration.com",
+      "actual": "first",
+      "predicted": "first",
+      "hit": true
+    }
+  ]
+}

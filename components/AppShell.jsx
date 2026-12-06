@@ -14,7 +14,6 @@ import {
   ListChecks,
   MailCheck,
   BarChart3,
-  Database,
   Settings,
   Search,
   UserCheck,
@@ -38,7 +37,6 @@ export const NAV_GROUPS = [
       { href: '/lists', label: 'Target Lists', icon: ListChecks, shortcut: 'G L' },
       { href: '/follow-ups', label: 'Follow-ups', icon: MailCheck, shortcut: 'G W' },
       { href: '/analytics', label: 'Analytics', icon: BarChart3, shortcut: 'G A' },
-      { href: '/data-room', label: 'Data Room', icon: Database, shortcut: 'G M' },
       { href: '/settings', label: 'Settings', icon: Settings, shortcut: 'G S' },
     ],
   },
@@ -67,7 +65,6 @@ export default function AppShell({
       u: '/outreach',
       w: '/follow-ups',
       a: '/analytics',
-      m: '/data-room',
       s: '/settings',
     };
 

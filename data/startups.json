@@ -1,13 +1,18 @@
 [
   {
-    "id": "adalat-ai",
+    "id": "adalat.ai",
     "name": "Adalat AI",
     "domain": "adalat.ai",
     "website": "https://adalat.ai/",
     "whatTheyBuild": {
       "text": "AI OS transforming courts, accelerating justice",
       "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series B",
@@ -15,38 +20,73 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Fall 2026)",
       "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~80)",
       "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Go",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for GraphQL",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for PostgreSQL",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for React",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for TypeScript",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -99,20 +139,30 @@
       "flag": false
     },
     "founderIds": [
-      "adalat-ai-utkarsh-saxena",
-      "adalat-ai-arghya-bhattacharya"
+      "adalat.ai:utkarsh-saxena",
+      "adalat.ai:arghya-bhattacharya"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/adalat-ai"
+    "discoveredFrom": "https://www.ycombinator.com/companies/adalat-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ramain",
+    "id": "ramain.ai",
     "name": "RamAIn",
     "domain": "ramain.ai",
     "website": "https://ramain.ai",
     "whatTheyBuild": {
       "text": "RamAIn - AI Employees with a computer to perform business tasks just…",
       "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Seed",
@@ -120,23 +170,43 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2026)",
       "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~7)",
       "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Python",
         "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Machine learning",
         "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -159,20 +229,30 @@
       "flag": false
     },
     "founderIds": [
-      "ramain-shourya-vir-jain",
-      "ramain-vansh-ramani"
+      "ramain.ai:shourya-vir-jain",
+      "ramain.ai:vansh-ramani"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/ramain"
+    "discoveredFrom": "https://www.ycombinator.com/companies/ramain",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "surebright",
+    "id": "surebright.com",
     "name": "SureBright",
     "domain": "surebright.com",
     "website": "https://surebright.com/",
     "whatTheyBuild": {
       "text": "Apple Care-like warranty program for every retailer",
       "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "B2B SaaS",
     "stage": "Series A",
@@ -180,33 +260,63 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2024)",
       "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~35)",
       "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Python",
         "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for LLMs",
         "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for AI Agents",
         "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -224,20 +334,30 @@
       "flag": false
     },
     "founderIds": [
-      "surebright-manish-chauhan",
-      "surebright-sanket-munjal"
+      "surebright.com:manish-chauhan",
+      "surebright.com:sanket-munjal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/surebright"
+    "discoveredFrom": "https://www.ycombinator.com/companies/surebright",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "algotest",
+    "id": "algotest.in",
     "name": "AlgoTest",
     "domain": "algotest.in",
     "website": "https://algotest.in",
     "whatTheyBuild": {
       "text": "Ecosystem for options trading in India",
       "sourceUrl": "https://www.ycombinator.com/companies/algotest",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series A",
@@ -245,38 +365,73 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/algotest",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~40)",
       "sourceUrl": "https://www.ycombinator.com/companies/algotest",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for CSS",
         "sourceUrl": "https://www.ycombinator.com/companies/algotest",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/algotest",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for React",
         "sourceUrl": "https://www.ycombinator.com/companies/algotest",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Flask",
         "sourceUrl": "https://www.ycombinator.com/companies/algotest",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Python",
         "sourceUrl": "https://www.ycombinator.com/companies/algotest",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -299,19 +454,29 @@
       "flag": false
     },
     "founderIds": [
-      "algotest-raghav-malik"
+      "algotest.in:raghav-malik"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/algotest"
+    "discoveredFrom": "https://www.ycombinator.com/companies/algotest",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "clinikally",
+    "id": "clinikally.com",
     "name": "Clinikally",
     "domain": "clinikally.com",
     "website": "https://www.clinikally.com/",
     "whatTheyBuild": {
       "text": "India's Telemedicine Platform & Online Pharmacy for Dermatology Care",
       "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Health",
     "stage": "Series B",
@@ -319,28 +484,53 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~125)",
       "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Drug development",
         "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Pharmacology",
         "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Biology",
         "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -393,19 +583,29 @@
       "flag": false
     },
     "founderIds": [
-      "clinikally-arjun-soin"
+      "clinikally.com:arjun-soin"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/clinikally"
+    "discoveredFrom": "https://www.ycombinator.com/companies/clinikally",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "gromo",
+    "id": "gromo.in",
     "name": "GroMo",
     "domain": "gromo.in",
     "website": "https://www.gromo.in",
     "whatTheyBuild": {
       "text": "App for independent agents to sell financial products in India",
       "sourceUrl": "https://www.ycombinator.com/companies/gromo",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series B",
@@ -413,23 +613,43 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/gromo",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~100)",
       "sourceUrl": "https://www.ycombinator.com/companies/gromo",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Growth design",
         "sourceUrl": "https://www.ycombinator.com/companies/gromo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Marketing design",
         "sourceUrl": "https://www.ycombinator.com/companies/gromo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -457,20 +677,30 @@
       "flag": false
     },
     "founderIds": [
-      "gromo-ankit-khandelwal",
-      "gromo-darpan-khurana"
+      "gromo.in:ankit-khandelwal",
+      "gromo.in:darpan-khurana"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/gromo"
+    "discoveredFrom": "https://www.ycombinator.com/companies/gromo",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ressl-ai",
+    "id": "ressl.ai",
     "name": "Ressl AI",
     "domain": "ressl.ai",
     "website": "https://ressl.ai",
     "whatTheyBuild": {
       "text": "Train, eval and build autonomous agents",
       "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "B2B SaaS",
     "stage": "Seed",
@@ -478,12 +708,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2026)",
       "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~3)",
       "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -494,20 +734,30 @@
       "flag": false
     },
     "founderIds": [
-      "ressl-ai-arushi-gandhi",
-      "ressl-ai-abhishek-e"
+      "ressl.ai:arushi-gandhi",
+      "ressl.ai:abhishek-e"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/ressl-ai"
+    "discoveredFrom": "https://www.ycombinator.com/companies/ressl-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "frekil",
+    "id": "frekil.com",
     "name": "Frekil",
     "domain": "frekil.com",
     "website": "https://www.frekil.com",
     "whatTheyBuild": {
       "text": "RWE Generation in minutes",
       "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Consumer",
     "stage": "Seed",
@@ -515,12 +765,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Spring 2025)",
       "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~2)",
       "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -531,20 +791,30 @@
       "flag": false
     },
     "founderIds": [
-      "frekil-nikhil-tiwari",
-      "frekil-shivesh-gupta"
+      "frekil.com:nikhil-tiwari",
+      "frekil.com:shivesh-gupta"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/frekil"
+    "discoveredFrom": "https://www.ycombinator.com/companies/frekil",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "yenmo",
+    "id": "yenmo.in",
     "name": "Yenmo",
     "domain": "yenmo.in",
     "website": "https://yenmo.in/",
     "whatTheyBuild": {
       "text": "Loans against mutual funds and shares from 9.89% p.a",
       "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Seed",
@@ -552,12 +822,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2024)",
       "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~5)",
       "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -568,20 +848,30 @@
       "flag": false
     },
     "founderIds": [
-      "yenmo-ashutosh-purohit",
-      "yenmo-aryan-agarwal"
+      "yenmo.in:ashutosh-purohit",
+      "yenmo.in:aryan-agarwal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/yenmo"
+    "discoveredFrom": "https://www.ycombinator.com/companies/yenmo",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "core",
+    "id": "getcore.me",
     "name": "CORE",
     "domain": "getcore.me",
     "website": "https://getcore.me",
     "whatTheyBuild": {
       "text": "Your AI butler that understands you really well and proactively acts…",
       "sourceUrl": "https://www.ycombinator.com/companies/heysol",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Seed",
@@ -589,12 +879,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2023)",
       "sourceUrl": "https://www.ycombinator.com/companies/heysol",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~3)",
       "sourceUrl": "https://www.ycombinator.com/companies/heysol",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -605,20 +905,30 @@
       "flag": false
     },
     "founderIds": [
-      "core-manik-aggarwal",
-      "core-manoj-koncha"
+      "getcore.me:manik-aggarwal",
+      "getcore.me:manoj-koncha"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/heysol"
+    "discoveredFrom": "https://www.ycombinator.com/companies/heysol",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "drdroid",
+    "id": "drdroid.io",
     "name": "DrDroid",
     "domain": "drdroid.io",
     "website": "https://drdroid.io/",
     "whatTheyBuild": {
       "text": "Your best friend in production.",
       "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "B2B SaaS",
     "stage": "Seed",
@@ -626,12 +936,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2023)",
       "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~8)",
       "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -642,20 +962,30 @@
       "flag": false
     },
     "founderIds": [
-      "drdroid-siddarth-jain",
-      "drdroid-dipesh-mittal"
+      "drdroid.io:siddarth-jain",
+      "drdroid.io:dipesh-mittal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/drdroid"
+    "discoveredFrom": "https://www.ycombinator.com/companies/drdroid",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "coupl",
+    "id": "coupl.money",
     "name": "Coupl",
     "domain": "coupl.money",
     "website": "https://coupl.money/",
     "whatTheyBuild": {
       "text": "Banking designed for Indian couples.",
       "sourceUrl": "https://www.ycombinator.com/companies/coupl",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series A",
@@ -663,12 +993,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/coupl",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~8)",
       "sourceUrl": "https://www.ycombinator.com/companies/coupl",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -679,19 +1019,29 @@
       "flag": false
     },
     "founderIds": [
-      "coupl-kushagra-manglik"
+      "coupl.money:kushagra-manglik"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/coupl"
+    "discoveredFrom": "https://www.ycombinator.com/companies/coupl",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "craze",
+    "id": "craze.ai",
     "name": "Craze",
     "domain": "craze.ai",
     "website": "https://www.craze.ai/?utm_source=yc",
     "whatTheyBuild": {
       "text": "The AI video platform where creatives make something people watch",
       "sourceUrl": "https://www.ycombinator.com/companies/craze",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series A",
@@ -699,12 +1049,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/craze",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~8)",
       "sourceUrl": "https://www.ycombinator.com/companies/craze",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -723,20 +1083,30 @@
       "flag": false
     },
     "founderIds": [
-      "craze-kabir-nagral",
-      "craze-deepit-patil"
+      "craze.ai:kabir-nagral",
+      "craze.ai:deepit-patil"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/craze"
+    "discoveredFrom": "https://www.ycombinator.com/companies/craze",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "slidely-ai",
+    "id": "slidely.ai",
     "name": "Slidely AI",
     "domain": "slidely.ai",
     "website": "https://slidely.ai/",
     "whatTheyBuild": {
       "text": "AI for professional PowerPoint presentations, available in PowerPoint",
       "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series A",
@@ -744,12 +1114,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~5)",
       "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -760,20 +1140,30 @@
       "flag": false
     },
     "founderIds": [
-      "slidely-ai-apoorve-singhal",
-      "slidely-ai-nikhil-shah"
+      "slidely.ai:apoorve-singhal",
+      "slidely.ai:nikhil-shah"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/slidely-ai"
+    "discoveredFrom": "https://www.ycombinator.com/companies/slidely-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "peoplebox-ai",
+    "id": "peoplebox.ai",
     "name": "Peoplebox.ai",
     "domain": "peoplebox.ai",
     "website": "https://www.peoplebox.ai",
     "whatTheyBuild": {
       "text": "AI talent platform to hire, manage, and grow your people",
       "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series B",
@@ -781,12 +1171,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~75)",
       "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -797,20 +1197,30 @@
       "flag": false
     },
     "founderIds": [
-      "peoplebox-ai-abhinav-chugh",
-      "peoplebox-ai-alagu-m"
+      "peoplebox.ai:abhinav-chugh",
+      "peoplebox.ai:alagu-m"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/peoplebox"
+    "discoveredFrom": "https://www.ycombinator.com/companies/peoplebox",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "hiration",
+    "id": "hiration.com",
     "name": "Hiration",
     "domain": "hiration.com",
     "website": "https://www.hiration.com/",
     "whatTheyBuild": {
       "text": "We help job seekers quickly create resumes that get 2X more interviews",
       "sourceUrl": "https://www.ycombinator.com/companies/hiration",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Hiring/Edtech",
     "stage": "Series B",
@@ -818,12 +1228,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2020)",
       "sourceUrl": "https://www.ycombinator.com/companies/hiration",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~22)",
       "sourceUrl": "https://www.ycombinator.com/companies/hiration",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -834,19 +1254,29 @@
       "flag": false
     },
     "founderIds": [
-      "hiration-anish-raj-sikka"
+      "hiration.com:anish-raj-sikka"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/hiration"
+    "discoveredFrom": "https://www.ycombinator.com/companies/hiration",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "karbon-card",
+    "id": "karboncard.com",
     "name": "Karbon Card",
     "domain": "karboncard.com",
     "website": "https://www.karboncard.com/",
     "whatTheyBuild": {
       "text": "Corporate Card solution for Indian businesses",
       "sourceUrl": "https://www.ycombinator.com/companies/karbon-card",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series B",
@@ -854,18 +1284,33 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/karbon-card",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~144)",
       "sourceUrl": "https://www.ycombinator.com/companies/karbon-card",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/karbon-card",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -876,19 +1321,29 @@
       "flag": false
     },
     "founderIds": [
-      "karbon-card-pei-fu-hsieh"
+      "karboncard.com:pei-fu-hsieh"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/karbon-card"
+    "discoveredFrom": "https://www.ycombinator.com/companies/karbon-card",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "weekday",
+    "id": "weekday.works",
     "name": "Weekday",
     "domain": "weekday.works",
     "website": "https://weekday.works",
     "whatTheyBuild": {
       "text": "AI recruiter that runs outbound sourcing campaigns to find top talent",
       "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series A",
@@ -896,18 +1351,33 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~38)",
       "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -945,21 +1415,31 @@
       }
     },
     "founderIds": [
-      "weekday-amit-singh",
-      "weekday-chetan-dalal",
-      "weekday-anubhav-malik"
+      "weekday.works:amit-singh",
+      "weekday.works:chetan-dalal",
+      "weekday.works:anubhav-malik"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/weekday"
+    "discoveredFrom": "https://www.ycombinator.com/companies/weekday",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "cardboard",
+    "id": "cardboard.ai",
     "name": "Cardboard",
     "domain": "cardboard.ai",
     "website": "https://cardboard.ai",
     "whatTheyBuild": {
       "text": "AI video editor (raw footage into finished videos)",
       "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Seed",
@@ -967,12 +1447,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2026)",
       "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~8)",
       "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1031,20 +1521,30 @@
       }
     },
     "founderIds": [
-      "cardboard-saksham-aggarwal",
-      "cardboard-ishan-sharma"
+      "cardboard.ai:saksham-aggarwal",
+      "cardboard.ai:ishan-sharma"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/cardboard"
+    "discoveredFrom": "https://www.ycombinator.com/companies/cardboard",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "lab0",
+    "id": "lab0.ai",
     "name": "Lab0",
     "domain": "lab0.ai",
     "website": "https://lab0.ai",
     "whatTheyBuild": {
       "text": "Agent harness for ERP implementations",
       "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Seed",
@@ -1052,33 +1552,63 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Spring 2026)",
       "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~10)",
       "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Marketing design",
         "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for AI Agents",
         "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Software Architecture",
         "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Uses or hires for Go",
         "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -1111,21 +1641,31 @@
       "flag": false
     },
     "founderIds": [
-      "lab0-onkar-borade",
-      "lab0-lakshya-gupta",
-      "lab0-sujay-srivastava"
+      "lab0.ai:onkar-borade",
+      "lab0.ai:lakshya-gupta",
+      "lab0.ai:sujay-srivastava"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/lab0"
+    "discoveredFrom": "https://www.ycombinator.com/companies/lab0",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "clueso",
+    "id": "clueso.io",
     "name": "Clueso",
     "domain": "clueso.io",
     "website": "https://clueso.io",
     "whatTheyBuild": {
       "text": "Create beautiful videos & docs for any product or process in minutes",
       "sourceUrl": "https://www.ycombinator.com/companies/clueso",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "B2B SaaS",
     "stage": "Series A",
@@ -1133,12 +1673,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2023)",
       "sourceUrl": "https://www.ycombinator.com/companies/clueso",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~25)",
       "sourceUrl": "https://www.ycombinator.com/companies/clueso",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1167,21 +1717,31 @@
       "flag": false
     },
     "founderIds": [
-      "clueso-akash-anand",
-      "clueso-neel-balar",
-      "clueso-prajwal-prakash"
+      "clueso.io:akash-anand",
+      "clueso.io:neel-balar",
+      "clueso.io:prajwal-prakash"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/clueso"
+    "discoveredFrom": "https://www.ycombinator.com/companies/clueso",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "bolna-ai",
+    "id": "bolna.ai",
     "name": "Bolna AI",
     "domain": "bolna.ai",
     "website": "https://bolna.ai",
     "whatTheyBuild": {
       "text": "Voice AI to enable India's next billion",
       "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series A",
@@ -1189,12 +1749,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Fall 2025)",
       "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~21)",
       "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1248,20 +1818,30 @@
       "flag": false
     },
     "founderIds": [
-      "bolna-ai-maitreya-wagh",
-      "bolna-ai-prateek-sachan"
+      "bolna.ai:maitreya-wagh",
+      "bolna.ai:prateek-sachan"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/bolna-ai"
+    "discoveredFrom": "https://www.ycombinator.com/companies/bolna-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "cashfree-payments",
+    "id": "cashfree.com",
     "name": "Cashfree Payments",
     "domain": "cashfree.com",
     "website": "https://www.cashfree.com/",
     "whatTheyBuild": {
       "text": "Next-gen digital payments provider for India.",
       "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Growth",
@@ -1269,28 +1849,53 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2017)",
       "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~200)",
       "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Uses or hires for React",
         "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Uses or hires for Go",
         "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -1308,20 +1913,30 @@
       "flag": false
     },
     "founderIds": [
-      "cashfree-payments-akash-sinha",
-      "cashfree-payments-reeju-datta"
+      "cashfree.com:akash-sinha",
+      "cashfree.com:reeju-datta"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/cashfree-payments"
+    "discoveredFrom": "https://www.ycombinator.com/companies/cashfree-payments",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "waybill",
+    "id": "waybill.to",
     "name": "Waybill",
     "domain": "waybill.to",
     "website": "https://www.waybill.to/",
     "whatTheyBuild": {
       "text": "Agentic procurement & inventory for deep tech teams.",
       "sourceUrl": "https://www.ycombinator.com/companies/waybill",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "B2B SaaS",
     "stage": "Seed",
@@ -1329,12 +1944,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2026)",
       "sourceUrl": "https://www.ycombinator.com/companies/waybill",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~3)",
       "sourceUrl": "https://www.ycombinator.com/companies/waybill",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1345,20 +1970,30 @@
       "flag": false
     },
     "founderIds": [
-      "waybill-rishi-laddha",
-      "waybill-tushar-goyal"
+      "waybill.to:rishi-laddha",
+      "waybill.to:tushar-goyal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/waybill"
+    "discoveredFrom": "https://www.ycombinator.com/companies/waybill",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "result",
+    "id": "result.dev",
     "name": "Result",
     "domain": "result.dev",
     "website": "https://result.dev/",
     "whatTheyBuild": {
       "text": "Where new internet entrepreneurs build and run their companies",
       "sourceUrl": "https://www.ycombinator.com/companies/result",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Consumer",
     "stage": "Seed",
@@ -1366,12 +2001,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Spring 2026)",
       "sourceUrl": "https://www.ycombinator.com/companies/result",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~2)",
       "sourceUrl": "https://www.ycombinator.com/companies/result",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1382,20 +2027,30 @@
       "flag": false
     },
     "founderIds": [
-      "result-aaryan-kushwah",
-      "result-savio-martin"
+      "result.dev:aaryan-kushwah",
+      "result.dev:savio-martin"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/result"
+    "discoveredFrom": "https://www.ycombinator.com/companies/result",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "rowboat-labs",
+    "id": "rowboatlabs.com",
     "name": "Rowboat Labs",
     "domain": "rowboatlabs.com",
     "website": "https://www.rowboatlabs.com",
     "whatTheyBuild": {
       "text": "Open-source AI coworker with memory",
       "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Seed",
@@ -1403,12 +2058,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2024)",
       "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~3)",
       "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1419,20 +2084,30 @@
       "flag": false
     },
     "founderIds": [
-      "rowboat-labs-arjun-maheswaran",
-      "rowboat-labs-ramnique-singh"
+      "rowboatlabs.com:arjun-maheswaran",
+      "rowboatlabs.com:ramnique-singh"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/rowboat-labs"
+    "discoveredFrom": "https://www.ycombinator.com/companies/rowboat-labs",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "floworks",
+    "id": "floworks.ai",
     "name": "Floworks",
     "domain": "floworks.ai",
     "website": "https://floworks.ai/",
     "whatTheyBuild": {
       "text": "Hire the best AI Sales employees | AI SDR | AI RevOps | AI EA",
       "sourceUrl": "https://www.ycombinator.com/companies/floworks",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series A",
@@ -1440,12 +2115,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2023)",
       "sourceUrl": "https://www.ycombinator.com/companies/floworks",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~20)",
       "sourceUrl": "https://www.ycombinator.com/companies/floworks",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1456,20 +2141,30 @@
       "flag": false
     },
     "founderIds": [
-      "floworks-sarthak-shrivastava",
-      "floworks-sudipta-biswas"
+      "floworks.ai:sarthak-shrivastava",
+      "floworks.ai:sudipta-biswas"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/floworks"
+    "discoveredFrom": "https://www.ycombinator.com/companies/floworks",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "100x",
+    "id": "100x.bot",
     "name": "100x",
     "domain": "100x.bot",
     "website": "https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122",
     "whatTheyBuild": {
       "text": "Create, Share, and Monetize AI Agents",
       "sourceUrl": "https://www.ycombinator.com/companies/100x",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series A",
@@ -1477,23 +2172,43 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/100x",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~3)",
       "sourceUrl": "https://www.ycombinator.com/companies/100x",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/100x",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Uses or hires for React",
         "sourceUrl": "https://www.ycombinator.com/companies/100x",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -1504,20 +2219,30 @@
       "flag": false
     },
     "founderIds": [
-      "100x-shardul-lavekar",
-      "100x-parth-mudgal"
+      "100x.bot:shardul-lavekar",
+      "100x.bot:parth-mudgal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/100x"
+    "discoveredFrom": "https://www.ycombinator.com/companies/100x",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "cone",
+    "id": "getcone.io",
     "name": "Cone",
     "domain": "getcone.io",
     "website": "https://www.getcone.io",
     "whatTheyBuild": {
       "text": "Work operating system for professional service businesses",
       "sourceUrl": "https://www.ycombinator.com/companies/cone",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series A",
@@ -1525,18 +2250,33 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/cone",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~8)",
       "sourceUrl": "https://www.ycombinator.com/companies/cone",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/cone",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -1547,20 +2287,30 @@
       "flag": false
     },
     "founderIds": [
-      "cone-jahangir-mohammed",
-      "cone-bharath-kumar-reddy"
+      "getcone.io:jahangir-mohammed",
+      "getcone.io:bharath-kumar-reddy"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/cone"
+    "discoveredFrom": "https://www.ycombinator.com/companies/cone",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "fieldproxy",
+    "id": "fieldproxy.ai",
     "name": "Fieldproxy",
     "domain": "fieldproxy.ai",
     "website": "http://fieldproxy.ai/",
     "whatTheyBuild": {
       "text": "AI-native field service software built around how you work",
       "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series A",
@@ -1568,12 +2318,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~15)",
       "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1584,20 +2344,30 @@
       "flag": false
     },
     "founderIds": [
-      "fieldproxy-swaroop-vijayakumar",
-      "fieldproxy-balakrishna-balasubramanian"
+      "fieldproxy.ai:swaroop-vijayakumar",
+      "fieldproxy.ai:balakrishna-balasubramanian"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/fieldproxy"
+    "discoveredFrom": "https://www.ycombinator.com/companies/fieldproxy",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "koshex",
+    "id": "koshex.com",
     "name": "Koshex",
     "domain": "koshex.com",
     "website": "https://www.koshex.com",
     "whatTheyBuild": {
       "text": "Automating wealth creation for 400M Indian millennials",
       "sourceUrl": "https://www.ycombinator.com/companies/koshex",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series A",
@@ -1605,12 +2375,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/koshex",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~21)",
       "sourceUrl": "https://www.ycombinator.com/companies/koshex",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1621,20 +2401,30 @@
       "flag": false
     },
     "founderIds": [
-      "koshex-akash-agrawal",
-      "koshex-komal-kumar-gupta"
+      "koshex.com:akash-agrawal",
+      "koshex.com:komal-kumar-gupta"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/koshex"
+    "discoveredFrom": "https://www.ycombinator.com/companies/koshex",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "spark-studio",
+    "id": "sparkstudio.co",
     "name": "Spark Studio",
     "domain": "sparkstudio.co",
     "website": "https://sparkstudio.co",
     "whatTheyBuild": {
       "text": "The most magical personal Voice-Led AI English Learning Buddy for Kids",
       "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series A",
@@ -1642,18 +2432,33 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~27)",
       "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -1664,22 +2469,32 @@
       "flag": false
     },
     "founderIds": [
-      "spark-studio-anushree-goenka",
-      "spark-studio-namita-goel",
-      "spark-studio-kaustubh-khade",
-      "spark-studio-jyothika-sahajanandan"
+      "sparkstudio.co:anushree-goenka",
+      "sparkstudio.co:namita-goel",
+      "sparkstudio.co:kaustubh-khade",
+      "sparkstudio.co:jyothika-sahajanandan"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/spark-studio"
+    "discoveredFrom": "https://www.ycombinator.com/companies/spark-studio",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "statiq",
+    "id": "statiq.in",
     "name": "Statiq.",
     "domain": "statiq.in",
     "website": "https://statiq.in/",
     "whatTheyBuild": {
       "text": "India's Largest EV charging network",
       "sourceUrl": "https://www.ycombinator.com/companies/statiq",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Climate",
     "stage": "Growth",
@@ -1687,12 +2502,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2020)",
       "sourceUrl": "https://www.ycombinator.com/companies/statiq",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~200)",
       "sourceUrl": "https://www.ycombinator.com/companies/statiq",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1703,20 +2528,30 @@
       "flag": false
     },
     "founderIds": [
-      "statiq-akshit-bansal",
-      "statiq-raghav-arora"
+      "statiq.in:akshit-bansal",
+      "statiq.in:raghav-arora"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/statiq"
+    "discoveredFrom": "https://www.ycombinator.com/companies/statiq",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "enerjazz",
+    "id": "enerjazz.tech",
     "name": "Enerjazz",
     "domain": "enerjazz.tech",
     "website": "https://www.enerjazz.tech/",
     "whatTheyBuild": {
       "text": "Making electric vehicle batteries affordable",
       "sourceUrl": "https://www.ycombinator.com/companies/enerjazz",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Climate",
     "stage": "Series A",
@@ -1724,12 +2559,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/enerjazz",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~9)",
       "sourceUrl": "https://www.ycombinator.com/companies/enerjazz",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -1787,19 +2632,29 @@
       }
     },
     "founderIds": [
-      "enerjazz-ravi-bharihoke"
+      "enerjazz.tech:ravi-bharihoke"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/enerjazz"
+    "discoveredFrom": "https://www.ycombinator.com/companies/enerjazz",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "frontpage",
+    "id": "front.page",
     "name": "FrontPage",
     "domain": "front.page",
     "website": "https://front.page",
     "whatTheyBuild": {
       "text": "Community for 100M Indian Financial Market Traders & Investors",
       "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series A",
@@ -1807,33 +2662,63 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~5)",
       "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Android",
         "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for iOS",
         "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Node.js",
         "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Python",
         "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -1856,19 +2741,29 @@
       }
     },
     "founderIds": [
-      "frontpage-avijit-sharma"
+      "front.page:avijit-sharma"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/frontpage"
+    "discoveredFrom": "https://www.ycombinator.com/companies/frontpage",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "codingal",
+    "id": "codingal.com",
     "name": "Codingal",
     "domain": "codingal.com",
     "website": "https://www.codingal.com/?utm_source=yc",
     "whatTheyBuild": {
       "text": "Leading online after-school for kids & teens to learn AI & coding",
       "sourceUrl": "https://www.ycombinator.com/companies/codingal",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series B",
@@ -1876,28 +2771,53 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/codingal",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~100)",
       "sourceUrl": "https://www.ycombinator.com/companies/codingal",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for Python",
         "sourceUrl": "https://www.ycombinator.com/companies/codingal",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Uses or hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/codingal",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Uses or hires for Java",
         "sourceUrl": "https://www.ycombinator.com/companies/codingal",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -1955,20 +2875,30 @@
       }
     },
     "founderIds": [
-      "codingal-vivek-prakash",
-      "codingal-satyam-baranwal"
+      "codingal.com:vivek-prakash",
+      "codingal.com:satyam-baranwal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/codingal"
+    "discoveredFrom": "https://www.ycombinator.com/companies/codingal",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "swadesh",
+    "id": "swadesh.co",
     "name": "Swadesh",
     "domain": "swadesh.co",
     "website": "http://www.swadesh.co",
     "whatTheyBuild": {
       "text": "We setup Immigrants with a free US Bank Account, Credit Card, SIM…",
       "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series B",
@@ -1976,38 +2906,73 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2019)",
       "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~10)",
       "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Amazon Web Services (AWS)",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Python",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for SQL",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Docker",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Uses or hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -2040,19 +3005,29 @@
       }
     },
     "founderIds": [
-      "swadesh-prateek-swain"
+      "swadesh.co:prateek-swain"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/swadesh"
+    "discoveredFrom": "https://www.ycombinator.com/companies/swadesh",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "infinity",
+    "id": "infinityapp.in",
     "name": "Infinity",
     "domain": "infinityapp.in",
     "website": "https://www.infinityapp.in/",
     "whatTheyBuild": {
       "text": "Business banking for cross-border SMBs & Startups",
       "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Seed",
@@ -2060,28 +3035,53 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2024)",
       "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~15)",
       "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Amazon Web Services (AWS)",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Java",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Uses or hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -2099,20 +3099,30 @@
       "flag": false
     },
     "founderIds": [
-      "infinity-sourav-choraria",
-      "infinity-sidharth-choraria"
+      "infinityapp.in:sourav-choraria",
+      "infinityapp.in:sidharth-choraria"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/infinity"
+    "discoveredFrom": "https://www.ycombinator.com/companies/infinity",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "vahan",
+    "id": "vahan.ai",
     "name": "Vahan",
     "domain": "vahan.ai",
     "website": "https://vahan.ai",
     "whatTheyBuild": {
       "text": "AI recruiter for India's massive blue-collar workforce",
       "sourceUrl": "https://www.ycombinator.com/companies/vahan",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series B",
@@ -2120,38 +3130,73 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2019)",
       "sourceUrl": "https://www.ycombinator.com/companies/vahan",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~85)",
       "sourceUrl": "https://www.ycombinator.com/companies/vahan",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Python",
         "sourceUrl": "https://www.ycombinator.com/companies/vahan",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for LLMs",
         "sourceUrl": "https://www.ycombinator.com/companies/vahan",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for RAG",
         "sourceUrl": "https://www.ycombinator.com/companies/vahan",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Fine-tuning",
         "sourceUrl": "https://www.ycombinator.com/companies/vahan",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for AI Agents",
         "sourceUrl": "https://www.ycombinator.com/companies/vahan",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -2184,19 +3229,29 @@
       "flag": false
     },
     "founderIds": [
-      "vahan-madhav-krishna"
+      "vahan.ai:madhav-krishna"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/vahan"
+    "discoveredFrom": "https://www.ycombinator.com/companies/vahan",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "kailash-labs",
+    "id": "kailashlabs.com",
     "name": "Kailash Labs",
     "domain": "kailashlabs.com",
     "website": "https://www.kailashlabs.com/",
     "whatTheyBuild": {
       "text": "A factory for small and specialized video reasoning models",
       "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "B2B SaaS",
     "stage": "Seed",
@@ -2204,12 +3259,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Fall 2026)",
       "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~2)",
       "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -2220,19 +3285,29 @@
       "flag": false
     },
     "founderIds": [
-      "kailash-labs-shubham-sharma"
+      "kailashlabs.com:shubham-sharma"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/kailash-labs"
+    "discoveredFrom": "https://www.ycombinator.com/companies/kailash-labs",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "redapto",
+    "id": "redapto.com",
     "name": "Redapto",
     "domain": "redapto.com",
     "website": "https://www.redapto.com/",
     "whatTheyBuild": {
       "text": "Intelligence that moves the world",
       "sourceUrl": "https://www.ycombinator.com/companies/redapto",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "B2B SaaS",
     "stage": "Seed",
@@ -2240,12 +3315,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Fall 2025)",
       "sourceUrl": "https://www.ycombinator.com/companies/redapto",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~7)",
       "sourceUrl": "https://www.ycombinator.com/companies/redapto",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -2256,19 +3341,29 @@
       "flag": false
     },
     "founderIds": [
-      "redapto-anirudh-pupneja"
+      "redapto.com:anirudh-pupneja"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/redapto"
+    "discoveredFrom": "https://www.ycombinator.com/companies/redapto",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "solari-ai",
+    "id": "usesolari.ai",
     "name": "Solari AI",
     "domain": "usesolari.ai",
     "website": "https://www.usesolari.ai/",
     "whatTheyBuild": {
       "text": "Gives non-technical team members agents that work right out of the box",
       "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "B2B SaaS",
     "stage": "Seed",
@@ -2276,12 +3371,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2024)",
       "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~1)",
       "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -2292,19 +3397,29 @@
       "flag": false
     },
     "founderIds": [
-      "solari-ai-sahil-sinha"
+      "usesolari.ai:sahil-sinha"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/solari-ai"
+    "discoveredFrom": "https://www.ycombinator.com/companies/solari-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ethosx",
+    "id": "ethosx.finance",
     "name": "EthosX",
     "domain": "ethosx.finance",
     "website": "https://www.ethosx.finance/",
     "whatTheyBuild": {
       "text": "The protocol for derivatives on blockchains",
       "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series A",
@@ -2312,12 +3427,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~2)",
       "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -2328,20 +3453,30 @@
       "flag": false
     },
     "founderIds": [
-      "ethosx-deepanshu",
-      "ethosx-smit-patoliya"
+      "ethosx.finance:deepanshu-",
+      "ethosx.finance:smit-patoliya"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/ethosx"
+    "discoveredFrom": "https://www.ycombinator.com/companies/ethosx",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "recordbook",
+    "id": "google.com",
     "name": "RecordBook",
-    "domain": "play.google.com",
+    "domain": "google.com",
     "website": "https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp",
     "whatTheyBuild": {
       "text": "Airtable for 400 Million SMBs Globally",
       "sourceUrl": "https://www.ycombinator.com/companies/recordbook",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "B2B SaaS",
     "stage": "Series A",
@@ -2349,12 +3484,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/recordbook",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~15)",
       "sourceUrl": "https://www.ycombinator.com/companies/recordbook",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -2365,19 +3510,29 @@
       "flag": false
     },
     "founderIds": [
-      "recordbook-abhishek-choudhary"
+      "google.com:abhishek-choudhary"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/recordbook"
+    "discoveredFrom": "https://www.ycombinator.com/companies/recordbook",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "docvita",
+    "id": "docvita.com",
     "name": "DocVita",
     "domain": "docvita.com",
     "website": "https://docvita.com",
     "whatTheyBuild": {
       "text": "Telehealth provider for India.",
       "sourceUrl": "https://www.ycombinator.com/companies/docvita",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Health",
     "stage": "Series B",
@@ -2385,12 +3540,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2020)",
       "sourceUrl": "https://www.ycombinator.com/companies/docvita",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~14)",
       "sourceUrl": "https://www.ycombinator.com/companies/docvita",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -2401,20 +3566,30 @@
       "flag": false
     },
     "founderIds": [
-      "docvita-anmol-arora",
-      "docvita-vikram-patel"
+      "docvita.com:anmol-arora",
+      "docvita.com:vikram-patel"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/docvita"
+    "discoveredFrom": "https://www.ycombinator.com/companies/docvita",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ivy-homes",
+    "id": "ivy.homes",
     "name": "Ivy Homes",
     "domain": "ivy.homes",
     "website": "https://ivy.homes",
     "whatTheyBuild": {
       "text": "We make instant offers to buy homes in India",
       "sourceUrl": "https://www.ycombinator.com/companies/ivy-homes",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Consumer",
     "stage": "Series B",
@@ -2422,12 +3597,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/ivy-homes",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~80)",
       "sourceUrl": "https://www.ycombinator.com/companies/ivy-homes",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -2438,19 +3623,29 @@
       "flag": false
     },
     "founderIds": [
-      "ivy-homes-pritam-thakur"
+      "ivy.homes:pritam-thakur"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/ivy-homes"
+    "discoveredFrom": "https://www.ycombinator.com/companies/ivy-homes",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "zealth",
+    "id": "zealth-ai.com",
     "name": "Zealth",
     "domain": "zealth-ai.com",
     "website": "https://zealth-ai.com/",
     "whatTheyBuild": {
       "text": "Software for remote monitoring of cancer patients",
       "sourceUrl": "https://www.ycombinator.com/companies/zealth",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Consumer",
     "stage": "Series A",
@@ -2458,12 +3653,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/zealth",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~2)",
       "sourceUrl": "https://www.ycombinator.com/companies/zealth",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -2474,20 +3679,30 @@
       "flag": false
     },
     "founderIds": [
-      "zealth-monika-mehta",
-      "zealth-dheeraj-mundhra"
+      "zealth-ai.com:monika-mehta",
+      "zealth-ai.com:dheeraj-mundhra"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/zealth"
+    "discoveredFrom": "https://www.ycombinator.com/companies/zealth",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "bimaplan",
+    "id": "bimaplan.co",
     "name": "Bimaplan",
     "domain": "bimaplan.co",
     "website": "https://www.bimaplan.co",
     "whatTheyBuild": {
       "text": "Affordable insurance for the next billion Indians",
       "sourceUrl": "https://www.ycombinator.com/companies/bimaplan",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series A",
@@ -2495,12 +3710,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/bimaplan",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~30)",
       "sourceUrl": "https://www.ycombinator.com/companies/bimaplan",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -2511,19 +3736,29 @@
       "flag": false
     },
     "founderIds": [
-      "bimaplan-vikul-goyal"
+      "bimaplan.co:vikul-goyal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/bimaplan"
+    "discoveredFrom": "https://www.ycombinator.com/companies/bimaplan",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "swadesi-way",
+    "id": "swadesiway.com",
     "name": "Swadesi Way",
     "domain": "swadesiway.com",
     "website": "https://swadesiway.com/",
     "whatTheyBuild": {
       "text": "Healthy organic food that creates a positive impact",
       "sourceUrl": "https://www.ycombinator.com/companies/swadesi-way",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Consumer",
     "stage": "Series A",
@@ -2531,12 +3766,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/swadesi-way",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~9)",
       "sourceUrl": "https://www.ycombinator.com/companies/swadesi-way",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -2547,20 +3792,30 @@
       "flag": false
     },
     "founderIds": [
-      "swadesi-way-shubham-bansal",
-      "swadesi-way-divish-gupta"
+      "swadesiway.com:shubham-bansal",
+      "swadesiway.com:divish-gupta"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/swadesi-way"
+    "discoveredFrom": "https://www.ycombinator.com/companies/swadesi-way",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "farmako-healthcare",
+    "id": "farmako.ai",
     "name": "Farmako Healthcare",
     "domain": "farmako.ai",
     "website": "https://farmako.ai",
     "whatTheyBuild": {
       "text": "India's fastest medicine delivery in just 30 minutes",
       "sourceUrl": "https://www.ycombinator.com/companies/farmako-healthcare",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Consumer",
     "stage": "Series B",
@@ -2568,18 +3823,33 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2020)",
       "sourceUrl": "https://www.ycombinator.com/companies/farmako-healthcare",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~40)",
       "sourceUrl": "https://www.ycombinator.com/companies/farmako-healthcare",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for Go",
         "sourceUrl": "https://www.ycombinator.com/companies/farmako-healthcare",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -2590,19 +3860,29 @@
       "flag": false
     },
     "founderIds": [
-      "farmako-healthcare-aman-bhandula"
+      "farmako.ai:aman-bhandula"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/farmako-healthcare"
+    "discoveredFrom": "https://www.ycombinator.com/companies/farmako-healthcare",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "kosh",
+    "id": "getkosh.com",
     "name": "Kosh",
     "domain": "getkosh.com",
     "website": "https://getkosh.com",
     "whatTheyBuild": {
       "text": "Creating Microfinance 2.0.",
       "sourceUrl": "https://www.ycombinator.com/companies/kosh",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series B",
@@ -2610,18 +3890,33 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2020)",
       "sourceUrl": "https://www.ycombinator.com/companies/kosh",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "51-200 employees (reported ~56)",
       "sourceUrl": "https://www.ycombinator.com/companies/kosh",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for Go",
         "sourceUrl": "https://www.ycombinator.com/companies/kosh",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -2632,20 +3927,30 @@
       "flag": false
     },
     "founderIds": [
-      "kosh-sahil-bansal",
-      "kosh-aayush-goel"
+      "getkosh.com:sahil-bansal",
+      "getkosh.com:aayush-goel"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/kosh"
+    "discoveredFrom": "https://www.ycombinator.com/companies/kosh",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "dost-education",
+    "id": "dosteducation.com",
     "name": "Dost Education",
     "domain": "dosteducation.com",
     "website": "http://www.dosteducation.com/",
     "whatTheyBuild": {
       "text": "Getting kids ready for school in India.",
       "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Hiring/Edtech",
     "stage": "Growth",
@@ -2653,18 +3958,33 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2017)",
       "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~30)",
       "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -2675,20 +3995,30 @@
       "flag": false
     },
     "founderIds": [
-      "dost-education-sneha-sheth",
-      "dost-education-sindhuja-jeyabal"
+      "dosteducation.com:sneha-sheth",
+      "dosteducation.com:sindhuja-jeyabal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/dost-education"
+    "discoveredFrom": "https://www.ycombinator.com/companies/dost-education",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "superkalam",
+    "id": "superkalam.com",
     "name": "SuperKalam",
     "domain": "superkalam.com",
     "website": "https://superkalam.com",
     "whatTheyBuild": {
       "text": "AI-Powered Super Mentor for Test Prep",
       "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Series A",
@@ -2696,38 +4026,73 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2023)",
       "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~20)",
       "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Figma",
         "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Amazon Web Services (AWS)",
         "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Node.js",
         "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for PostgreSQL",
         "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Python",
         "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -2785,20 +4150,30 @@
       }
     },
     "founderIds": [
-      "superkalam-vimal-singh-rathore",
-      "superkalam-aseem-gupta"
+      "superkalam.com:vimal-singh-rathore",
+      "superkalam.com:aseem-gupta"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/superkalam"
+    "discoveredFrom": "https://www.ycombinator.com/companies/superkalam",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "material-depot",
+    "id": "materialdepot.com",
     "name": "Material Depot",
     "domain": "materialdepot.com",
     "website": "https://materialdepot.com",
     "whatTheyBuild": {
       "text": "India's Fastest Growing Home Decor destination for Floor & Wall Decor",
       "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Consumer",
     "stage": "Series B",
@@ -2806,33 +4181,63 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~50)",
       "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Photoshop",
         "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Figma",
         "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Adobe After Effects",
         "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Adobe Premiere",
         "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -2890,20 +4295,30 @@
       }
     },
     "founderIds": [
-      "material-depot-manish-reddy",
-      "material-depot-sarthak-agrawal"
+      "materialdepot.com:manish-reddy",
+      "materialdepot.com:sarthak-agrawal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/material-depot"
+    "discoveredFrom": "https://www.ycombinator.com/companies/material-depot",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "coulomb-ai",
+    "id": "coulomb.ai",
     "name": "Coulomb AI",
     "domain": "coulomb.ai",
     "website": "https://coulomb.ai/",
     "whatTheyBuild": {
       "text": "Battery Observability Platform for Electric Vehicles",
       "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Devtools",
     "stage": "Series A",
@@ -2911,38 +4326,73 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~10)",
       "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for CSS",
         "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for HTML",
         "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for JavaScript",
         "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for React",
         "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Flask",
         "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -3000,20 +4450,30 @@
       }
     },
     "founderIds": [
-      "coulomb-ai-khushboo-shrivastava",
-      "coulomb-ai-santanu-mondal"
+      "coulomb.ai:khushboo-shrivastava",
+      "coulomb.ai:santanu-mondal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/coulomb-ai"
+    "discoveredFrom": "https://www.ycombinator.com/companies/coulomb-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "algouniversity",
+    "id": "algouniversity.com",
     "name": "AlgoUniversity",
     "domain": "algouniversity.com",
     "website": "http://algouniversity.com/",
     "whatTheyBuild": {
       "text": "Building Job driven Virtual Tech University for India 🇮🇳",
       "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Hiring/Edtech",
     "stage": "Series A",
@@ -3021,38 +4481,73 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2021)",
       "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~40)",
       "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Growth design",
         "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Marketing design",
         "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Photoshop",
         "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Illustrator",
         "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Adobe After Effects",
         "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -3100,20 +4595,30 @@
       }
     },
     "founderIds": [
-      "algouniversity-manas-kumar-verma",
-      "algouniversity-swapnil-daga"
+      "algouniversity.com:manas-kumar-verma",
+      "algouniversity.com:swapnil-daga"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/algouniversity"
+    "discoveredFrom": "https://www.ycombinator.com/companies/algouniversity",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "retape",
+    "id": "retape.ai",
     "name": "Retape",
     "domain": "retape.ai",
     "website": "https://www.retape.ai/",
     "whatTheyBuild": {
       "text": "AI Operating System for Debt Settlement",
       "sourceUrl": "https://www.ycombinator.com/companies/retape",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "AI",
     "stage": "Seed",
@@ -3121,18 +4626,33 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2023)",
       "sourceUrl": "https://www.ycombinator.com/companies/retape",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~3)",
       "sourceUrl": "https://www.ycombinator.com/companies/retape",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Uses or hires for Go",
         "sourceUrl": "https://www.ycombinator.com/companies/retape",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -3143,21 +4663,31 @@
       "flag": false
     },
     "founderIds": [
-      "retape-sahil-singla",
-      "retape-ankit-goyal",
-      "retape-shubham-rana"
+      "retape.ai:sahil-singla",
+      "retape.ai:ankit-goyal",
+      "retape.ai:shubham-rana"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/retape"
+    "discoveredFrom": "https://www.ycombinator.com/companies/retape",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "xpay",
+    "id": "xpaycheckout.com",
     "name": "xPay",
     "domain": "xpaycheckout.com",
     "website": "https://www.xpaycheckout.com/",
     "whatTheyBuild": {
       "text": "International Billing Ops, Sales Tax and Payments for SaaS businesses",
       "sourceUrl": "https://www.ycombinator.com/companies/xpay",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Seed",
@@ -3165,12 +4695,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Winter 2024)",
       "sourceUrl": "https://www.ycombinator.com/companies/xpay",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "1-10 employees (reported ~3)",
       "sourceUrl": "https://www.ycombinator.com/companies/xpay",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -3188,20 +4728,30 @@
       "flag": false
     },
     "founderIds": [
-      "xpay-aniket-gupta",
-      "xpay-rakshit-bansal"
+      "xpaycheckout.com:aniket-gupta",
+      "xpaycheckout.com:rakshit-bansal"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/xpay"
+    "discoveredFrom": "https://www.ycombinator.com/companies/xpay",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "primevault",
+    "id": "primevault.com",
     "name": "PrimeVault",
     "domain": "primevault.com",
     "website": "https://www.primevault.com",
     "whatTheyBuild": {
       "text": "Infrastructure powering stablecoin and digital finance",
       "sourceUrl": "https://www.ycombinator.com/companies/primevault",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Fintech",
     "stage": "Series A",
@@ -3209,12 +4759,22 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2022)",
       "sourceUrl": "https://www.ycombinator.com/companies/primevault",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~11)",
       "sourceUrl": "https://www.ycombinator.com/companies/primevault",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [],
     "hiringSignal": {
@@ -3237,20 +4797,30 @@
       "flag": false
     },
     "founderIds": [
-      "primevault-prashant-upadhyay",
-      "primevault-vivek-kumar"
+      "primevault.com:prashant-upadhyay",
+      "primevault.com:vivek-kumar"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/primevault"
+    "discoveredFrom": "https://www.ycombinator.com/companies/primevault",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "explorex",
+    "id": "explorex.co",
     "name": "Explorex",
     "domain": "explorex.co",
     "website": "https://explorex.co",
     "whatTheyBuild": {
       "text": "Ecosystem Platform for Restaurants in India",
       "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "sector": "Consumer",
     "stage": "Series B",
@@ -3258,38 +4828,73 @@
     "lastFunding": {
       "text": "Backed by Y Combinator (Summer 2020)",
       "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "teamSizeBand": {
       "text": "11-50 employees (reported ~25)",
       "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-      "confidence": "high"
+      "confidence": "high",
+      "firstSeenAt": "2026-12-06T20:47:32.332Z",
+      "lastSeenAt": "2026-12-06T20:47:32.332Z",
+      "verifiedAt": "2026-12-06T20:47:32.332Z",
+      "runId": "run_1796590052332_9e8cb7",
+      "status": "active"
     },
     "stackSignals": [
       {
         "text": "Hires for Amazon Web Services (AWS)",
         "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Angular",
         "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Java",
         "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for PostgreSQL",
         "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Hires for Flutter",
         "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "hiringSignal": {
@@ -3342,9 +4947,14 @@
       "flag": false
     },
     "founderIds": [
-      "explorex-mainak-sarkar",
-      "explorex-pritam-khan"
+      "explorex.co:mainak-sarkar",
+      "explorex.co:pritam-khan"
     ],
-    "discoveredFrom": "https://www.ycombinator.com/companies/explorex"
+    "discoveredFrom": "https://www.ycombinator.com/companies/explorex",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   }
 ]

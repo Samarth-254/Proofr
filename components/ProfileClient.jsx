@@ -168,10 +168,10 @@ export default function ProfileClient({ initialProfile, initialStoredCv = null }
             </button>
             <button
               type="submit"
-              disabled={saving}
+              disabled={saving || parsing}
               className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-4 py-2 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-50"
             >
-              <Check className="h-3.5 w-3.5" strokeWidth={1.5} />
+              {saving ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <Check className="h-3.5 w-3.5" strokeWidth={1.5} />}
               {saving ? 'Saving…' : 'Save Profile'}
             </button>
           </div>

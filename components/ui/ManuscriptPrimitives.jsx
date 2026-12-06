@@ -49,6 +49,130 @@ export function ProofStamp({ outcome = 'unknown', size = 'sm' }) {
   );
 }
 
+const TIER_CONFIG = {
+  T1_published_official: {
+    short: 'Tier 1 · Published',
+    tone: 'border-[var(--verified)] text-[var(--verified)] bg-[var(--verified)]/10',
+    desc: 'Published Official: address published on official page for this named person (Sure)',
+  },
+  T2_handshake_accepted: {
+    short: 'Tier 2 · Handshake',
+    tone: 'border-[var(--verified)] text-[var(--verified)] bg-[var(--verified)]/10',
+    desc: 'Handshake Accepted: SMTP RCPT accepted on a non-catch-all server (Sure)',
+  },
+  T3_pattern_from_2plus: {
+    short: 'Tier 3 · Pattern (2+)',
+    tone: 'border-[var(--caution)] text-[var(--caution)] bg-[var(--caution)]/10',
+    desc: 'Pattern Inferred from 2+ published personal addresses on this domain',
+  },
+  T4_pattern_from_1: {
+    short: 'Tier 4 · Pattern (1)',
+    tone: 'border-[var(--ink-2)] text-[var(--ink-2)] bg-[var(--paper-2)]',
+    desc: 'Single Pattern Observed: fallback channel recommended',
+  },
+  T5_prior_guess: {
+    short: 'Unverified · Fallback',
+    tone: 'border-[var(--rule)] text-[var(--ink-2)] bg-[var(--paper-2)]',
+    desc: 'Catch-all or unverified domain — route through official fallback channel',
+  },
+};
+
+function inferEffectiveTier(ev = {}) {
+  if (ev.tier && TIER_CONFIG[ev.tier]) return ev.tier;
+  if (ev.outcome === 'confirmed') return 'T1_published_official';
+  if (ev.outcome === 'handshake_accepted') return 'T2_handshake_accepted';
+  if (ev.outcome === 'likely') return 'T4_pattern_from_1';
+  return 'T5_prior_guess';
+}
+
+export function TierBadge({ tier = 'T5_prior_guess', sure = false }) {
+  const cfg = TIER_CONFIG[tier] || TIER_CONFIG.T5_prior_guess;
+  return (
+    <span
+      className={`inline-flex items-center gap-1 border px-1.5 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider ${cfg.tone}`}
+      title={cfg.desc}
+    >
+      {cfg.short}
+      {sure && <span className="font-bold">· SURE</span>}
+    </span>
+  );
+}
+
+export function EmailProofPanel({ emailEvidence, domain }) {
+  const ev = emailEvidence || {};
+  const effectiveTier = inferEffectiveTier(ev);
+  const catchAllLabel =
+    ev.isCatchAll === true ? 'Yes (Accept-All)' : ev.isCatchAll === false ? 'No' : 'Unknown';
+  const verifiedDate = ev.verifiedAt || ev.checkedAt;
+  const fallback = ev.fallbackChannel;
+
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <TierBadge tier={effectiveTier} sure={Boolean(ev.sure || effectiveTier === 'T1_published_official' || effectiveTier === 'T2_handshake_accepted')} />
+        <ProofStamp outcome={ev.outcome || 'unknown'} />
+      </div>
+
+      <div className="border border-[var(--rule)] bg-[var(--paper-2)]/50 p-3 font-mono text-xs space-y-1.5">
+        <div className="flex justify-between gap-2">
+          <span className="text-[var(--ink-2)]">Primary:</span>
+          <strong className="text-[var(--ink)]">{ev.maskedEmail || `—@${domain}`}</strong>
+        </div>
+        <div className="flex justify-between gap-2">
+          <span className="text-[var(--ink-2)]">Provider:</span>
+          <span>{ev.mxProvider || 'Unknown'}</span>
+        </div>
+        <div className="flex justify-between gap-2">
+          <span className="text-[var(--ink-2)]">Catch-all:</span>
+          <span>{catchAllLabel}</span>
+        </div>
+        <div className="flex justify-between gap-2">
+          <span className="text-[var(--ink-2)]">Pattern:</span>
+          <span className="truncate max-w-[200px]" title={ev.patternSource || ev.bestPattern || ''}>
+            {ev.bestPattern || 'first'} · {ev.patternSource || 'Dataset prior'}
+          </span>
+        </div>
+        <div className="flex justify-between gap-2">
+          <span className="text-[var(--ink-2)]">Auth:</span>
+          <span>
+            SPF {ev.hasSpf ? '✓' : '—'} · DMARC {ev.hasDmarc ? '✓' : '—'}
+          </span>
+        </div>
+        <div className="flex justify-between gap-2">
+          <span className="text-[var(--ink-2)]">Verified:</span>
+          <span>{verifiedDate ? String(verifiedDate).slice(0, 10) : 'Not checked'}</span>
+        </div>
+      </div>
+
+      {fallback && (
+        <div className="border border-[var(--rule)] bg-[var(--paper)] p-2.5 text-xs space-y-1">
+          <div className="font-mono text-[10px] uppercase tracking-wider text-[var(--ink-2)]">
+            {ev.sure || ev.tier === 'T3_pattern_from_2plus' ? 'Alternate Channel' : 'Recommended Fallback Channel'}
+          </div>
+          <div className="font-medium text-[var(--ink)]">{fallback.label}</div>
+          {fallback.sourceUrl && (
+            <a
+              href={fallback.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 font-mono text-[10px] underline text-[var(--proof-red)]"
+            >
+              Source ↗
+            </a>
+          )}
+        </div>
+      )}
+
+      {ev.probeUnreliable && (
+        <p className="font-mono text-[10px] text-[var(--caution)]">
+          Note: Probe marked unreliable on {ev.mxProvider}; rejections map to Unknown.
+        </p>
+      )}
+      <p className="text-xs text-[var(--ink-2)]">{ev.reason || 'Not yet probed.'}</p>
+    </div>
+  );
+}
+
 const LADDER_RUNGS = [
   { id: 'confirmed_public', label: 'Confirmed Public', desc: 'Directly published on official page' },
   { id: 'pattern_inferred', label: 'Pattern Inferred', desc: 'Domain pattern from official employee email' },

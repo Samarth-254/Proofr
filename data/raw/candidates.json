@@ -1,6 +1,6 @@
 [
   {
-    "id": "markupwand",
+    "id": "markupwand.com",
     "name": "Markupwand",
     "domain": "markupwand.com",
     "website": "http://markupwand.com",
@@ -14,10 +14,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/markupwand",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "markupwand",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "clear",
+    "id": "clear.in",
     "name": "Clear",
     "domain": "clear.in",
     "website": "https://clear.in/",
@@ -31,10 +36,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/cleartax",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "clear",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "razorpay",
+    "id": "razorpay.com",
     "name": "Razorpay",
     "domain": "razorpay.com",
     "website": "https://razorpay.com",
@@ -48,10 +58,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/razorpay",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "razorpay",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "drip-capital",
+    "id": "dripcapital.com",
     "name": "Drip Capital",
     "domain": "dripcapital.com",
     "website": "http://dripcapital.com",
@@ -65,10 +80,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/drip-capital",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (MH, India)"
+    "rejectReason": "Outside target 6-city mix (MH, India)",
+    "legacyId": "drip-capital",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "redcarpetup",
+    "id": "redcarpetup.com",
     "name": "RedCarpetUp",
     "domain": "redcarpetup.com",
     "website": "http://redcarpetup.com",
@@ -82,10 +102,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/redcarpetup",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (timeout)"
+    "rejectReason": "Official website unreachable (timeout)",
+    "legacyId": "redcarpetup",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "golorry",
+    "id": "golorry.com",
     "name": "GoLorry",
     "domain": "golorry.com",
     "website": "http://www.golorry.com",
@@ -99,10 +124,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/golorry",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "golorry",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "kisan-network",
+    "id": "kisannetwork.com",
     "name": "Kisan Network",
     "domain": "kisannetwork.com",
     "website": "https://www.kisannetwork.com",
@@ -116,10 +146,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/kisan-network",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "kisan-network",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "sanitation-and-health-rights-in-india-shri",
+    "id": "sanrights.org",
     "name": "Sanitation and Health Rights in India (SHRI)",
     "domain": "sanrights.org",
     "website": "http://www.sanrights.org",
@@ -133,10 +168,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/sanitation-and-health-rights-in-india-shri",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (Boston, MA, USA; BR, India)"
+    "rejectReason": "Outside target 6-city mix (Boston, MA, USA; BR, India)",
+    "legacyId": "sanitation-and-health-rights-in-india-shri",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "meesho",
+    "id": "meesho.com",
     "name": "Meesho",
     "domain": "meesho.com",
     "website": "http://www.meesho.com",
@@ -150,10 +190,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/meesho",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "meesho",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "drivezy",
+    "id": "drivezy.com",
     "name": "Drivezy",
     "domain": "drivezy.com",
     "website": "http://www.drivezy.com",
@@ -167,10 +212,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/drivezy",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "drivezy",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "innov8",
+    "id": "innov8.work",
     "name": "Innov8",
     "domain": "innov8.work",
     "website": "http://www.innov8.work",
@@ -184,10 +234,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/innov8",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "innov8",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "scribe",
+    "id": "tryscribe.com",
     "name": "Scribe",
     "domain": "tryscribe.com",
     "website": "http://tryscribe.com/",
@@ -201,10 +256,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/scribe",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "scribe",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "bulk-mro-industrial-supply",
+    "id": "bulkmro.com",
     "name": "Bulk MRO Industrial Supply",
     "domain": "bulkmro.com",
     "website": "http://www.bulkmro.com",
@@ -218,10 +278,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/bulk-mro-industrial-supply",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "bulk-mro-industrial-supply",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "wifi-dabba-inc",
+    "id": "dabba.com",
     "name": "Wifi Dabba, Inc.",
     "domain": "dabba.com",
     "website": "https://dabba.com",
@@ -235,10 +300,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/wifi-dabba-inc",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "wifi-dabba-inc",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "playment",
+    "id": "playment.io",
     "name": "Playment",
     "domain": "playment.io",
     "website": "https://playment.io/",
@@ -252,10 +322,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/playment",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "playment",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "onefin",
+    "id": "onefin.in",
     "name": "OneFin",
     "domain": "onefin.in",
     "website": "https://www.onefin.in",
@@ -269,10 +344,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/onefin",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "onefin",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "dost-education",
+    "id": "dosteducation.com",
     "name": "Dost Education",
     "domain": "dosteducation.com",
     "website": "http://www.dosteducation.com/",
@@ -285,10 +365,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "dost-education",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "piggy",
+    "id": "piggy.co.in",
     "name": "Piggy",
     "domain": "piggy.co.in",
     "website": "https://piggy.co.in",
@@ -302,10 +387,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/piggy",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "piggy",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "lotuspay",
+    "id": "lotuspay.com",
     "name": "LotusPay",
     "domain": "lotuspay.com",
     "website": "http://www.lotuspay.com",
@@ -319,10 +409,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/lotuspay",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "lotuspay",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "fastpad",
+    "id": "fastpad.com",
     "name": "Fastpad",
     "domain": "fastpad.com",
     "website": "https://fastpad.com/",
@@ -336,10 +431,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/fastpad",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "fastpad",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "nextdrop",
+    "id": "thenextdrop.com",
     "name": "NextDrop",
     "domain": "thenextdrop.com",
     "website": "https://thenextdrop.com/",
@@ -353,10 +453,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/nextdrop",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "nextdrop",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "wheelstreet",
+    "id": "wheelstreet.com",
     "name": "WheelStreet",
     "domain": "wheelstreet.com",
     "website": "https://www.wheelstreet.com/",
@@ -370,10 +475,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/wheelstreet",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "wheelstreet",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "cashfree-payments",
+    "id": "cashfree.com",
     "name": "Cashfree Payments",
     "domain": "cashfree.com",
     "website": "https://www.cashfree.com/",
@@ -386,10 +496,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "cashfree-payments",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "groww",
+    "id": "groww.in",
     "name": "Groww",
     "domain": "groww.in",
     "website": "https://groww.in",
@@ -403,10 +518,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/groww",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "groww",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "algosurg-inc",
+    "id": "algosurg.ai",
     "name": "AlgoSurg Inc",
     "domain": "algosurg.ai",
     "website": "http://www.algosurg.ai",
@@ -420,10 +540,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/algosurg-inc",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (MH, India; Remote)"
+    "rejectReason": "Outside target 6-city mix (MH, India; Remote)",
+    "legacyId": "algosurg-inc",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "helloverify",
+    "id": "helloverify.ae",
     "name": "Helloverify",
     "domain": "helloverify.ae",
     "website": "https://www.helloverify.ae",
@@ -437,10 +562,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/helloverify",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "helloverify",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "ziffyhomes",
+    "id": "ziffyhomes.com",
     "name": "ZiffyHomes",
     "domain": "ziffyhomes.com",
     "website": "https://www.ziffyhomes.com/",
@@ -454,10 +584,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "ziffyhomes",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "khatabook",
+    "id": "khatabook.com",
     "name": "Khatabook",
     "domain": "khatabook.com",
     "website": "https://khatabook.com/",
@@ -471,10 +606,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/khatabook",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "khatabook",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "leena-ai",
+    "id": "leena.ai",
     "name": "Leena AI",
     "domain": "leena.ai",
     "website": "https://www.leena.ai",
@@ -488,10 +628,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/leena-ai",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "leena-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "okcredit",
+    "id": "okcredit.in",
     "name": "OkCredit",
     "domain": "okcredit.in",
     "website": "https://www.okcredit.in",
@@ -505,10 +650,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/okcredit",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "okcredit",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "swadesh",
+    "id": "swadesh.co",
     "name": "Swadesh",
     "domain": "swadesh.co",
     "website": "http://www.swadesh.co",
@@ -521,10 +671,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "swadesh",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "skill-lync",
+    "id": "skill-lync.com",
     "name": "Skill-lync",
     "domain": "skill-lync.com",
     "website": "http://skill-lync.com",
@@ -538,10 +693,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/skill-lync",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "skill-lync",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "mudrex",
+    "id": "mudrex.com",
     "name": "Mudrex",
     "domain": "mudrex.com",
     "website": "https://mudrex.com",
@@ -555,10 +715,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/mudrex",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "mudrex",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "seawise-capital",
+    "id": "seawisecapital.com",
     "name": "Seawise Capital",
     "domain": "seawisecapital.com",
     "website": "https://www.seawisecapital.com",
@@ -572,10 +737,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/seawise-capital",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "seawise-capital",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "acciojob",
+    "id": "acciojob.com",
     "name": "AccioJob",
     "domain": "acciojob.com",
     "website": "https://acciojob.com",
@@ -589,10 +759,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/acciojob",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "acciojob",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "edyst",
+    "id": "edyst.com",
     "name": "Edyst",
     "domain": "edyst.com",
     "website": "https://edyst.com",
@@ -606,10 +781,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/edyst",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "edyst",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "exly",
+    "id": "exlyapp.com",
     "name": "Exly",
     "domain": "exlyapp.com",
     "website": "https://exlyapp.com/",
@@ -623,10 +803,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/exly",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "exly",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "cityfurnish",
+    "id": "cityfurnish.com",
     "name": "Cityfurnish",
     "domain": "cityfurnish.com",
     "website": "https://cityfurnish.com/",
@@ -640,10 +825,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "cityfurnish",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "pulse-active-stations-network",
+    "id": "getpulse.in",
     "name": "Pulse Active Stations Network",
     "domain": "getpulse.in",
     "website": "http://www.getpulse.in/",
@@ -657,10 +847,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/pulse-active-stations-network",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "pulse-active-stations-network",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "dockup",
+    "id": "getdockup.com",
     "name": "Dockup",
     "domain": "getdockup.com",
     "website": "https://getdockup.com/",
@@ -674,10 +869,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/dockup",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "dockup",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "inito",
+    "id": "inito.com",
     "name": "Inito",
     "domain": "inito.com",
     "website": "https://www.inito.com/",
@@ -691,10 +891,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/inito",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "inito",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "taali-inc",
+    "id": "taalifoods.com",
     "name": "Taali Inc",
     "domain": "taalifoods.com",
     "website": "https://www.taalifoods.com/",
@@ -708,10 +913,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/taali-inc",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "taali-inc",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "nonu",
+    "id": "nonucare.com",
     "name": "Nonu",
     "domain": "nonucare.com",
     "website": "https://nonucare.com/",
@@ -725,10 +935,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/nonu",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "nonu",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "wingman",
+    "id": "trywingman.com",
     "name": "Wingman",
     "domain": "trywingman.com",
     "website": "https://www.trywingman.com",
@@ -742,10 +957,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/wingman",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "wingman",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "binks",
+    "id": "getbinks.com",
     "name": "Binks",
     "domain": "getbinks.com",
     "website": "https://getbinks.com/",
@@ -759,10 +979,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/binks",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "binks",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "lokal",
+    "id": "getlokalapp.com",
     "name": "Lokal",
     "domain": "getlokalapp.com",
     "website": "https://www.getlokalapp.com",
@@ -776,10 +1001,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/lokal",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "lokal",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "chaos-genius",
+    "id": "chaosgenius.io",
     "name": "Chaos Genius",
     "domain": "chaosgenius.io",
     "website": "http://www.chaosgenius.io",
@@ -793,10 +1023,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/chaos-genius",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "chaos-genius",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "docvita",
+    "id": "docvita.com",
     "name": "DocVita",
     "domain": "docvita.com",
     "website": "https://docvita.com",
@@ -809,10 +1044,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/docvita",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "docvita",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "helpnow",
+    "id": "gethelpnow.in",
     "name": "HelpNow",
     "domain": "gethelpnow.in",
     "website": "http://www.getHelpNow.in",
@@ -826,10 +1066,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/helpnow",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "helpnow",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "mypetrolpump",
+    "id": "mypetrolpump.com",
     "name": "MyPetrolPump",
     "domain": "mypetrolpump.com",
     "website": "https://mypetrolpump.com/",
@@ -843,10 +1088,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/mypetrolpump",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "mypetrolpump",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "vahan",
+    "id": "vahan.ai",
     "name": "Vahan",
     "domain": "vahan.ai",
     "website": "https://vahan.ai",
@@ -859,10 +1109,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/vahan",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "vahan",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "digi-prex",
+    "id": "digi-prex.com",
     "name": "Digi-Prex",
     "domain": "digi-prex.com",
     "website": "http://www.digi-prex.com/",
@@ -876,10 +1131,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/digi-prex",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "digi-prex",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "namaste-business",
+    "id": "mynamaste.in",
     "name": "Namaste Business",
     "domain": "mynamaste.in",
     "website": "https://mynamaste.in",
@@ -893,10 +1153,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/namaste-business",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "namaste-business",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "loop-health",
+    "id": "loophealth.com",
     "name": "Loop Health",
     "domain": "loophealth.com",
     "website": "http://www.loophealth.com",
@@ -910,10 +1175,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/loop-health",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (MH, India)"
+    "rejectReason": "Outside target 6-city mix (MH, India)",
+    "legacyId": "loop-health",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "fampay",
+    "id": "fampay.in",
     "name": "FamPay",
     "domain": "fampay.in",
     "website": "https://fampay.in",
@@ -927,10 +1197,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/fampay",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "fampay",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "kosh",
+    "id": "getkosh.com",
     "name": "Kosh",
     "domain": "getkosh.com",
     "website": "https://getkosh.com",
@@ -943,10 +1218,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/kosh",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "kosh",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "godutch",
+    "id": "godutchpay.in",
     "name": "goDutch",
     "domain": "godutchpay.in",
     "website": "https://godutchpay.in",
@@ -960,10 +1240,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/godutch",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "godutch",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "able",
+    "id": "ablejobs.co",
     "name": "Able",
     "domain": "ablejobs.co",
     "website": "https://ablejobs.co/",
@@ -977,10 +1262,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/able",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "able",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "pay-swifter",
+    "id": "payswifter.com",
     "name": "Pay Swifter",
     "domain": "payswifter.com",
     "website": "https://payswifter.com",
@@ -994,10 +1284,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/pay-swifter",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "pay-swifter",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "stayqrious",
+    "id": "stayqrious.com",
     "name": "StayQrious",
     "domain": "stayqrious.com",
     "website": "https://StayQrious.com",
@@ -1011,10 +1306,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/stayqrious",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "stayqrious",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "urbankisaan",
+    "id": "urbankisaan.com",
     "name": "UrbanKisaan",
     "domain": "urbankisaan.com",
     "website": "https://www.urbankisaan.com",
@@ -1028,10 +1328,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/urbankisaan",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "urbankisaan",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "farmtheory",
+    "id": "farmtheory.in",
     "name": "farmtheory",
     "domain": "farmtheory.in",
     "website": "http://farmtheory.in/",
@@ -1045,10 +1350,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/farmtheory",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "farmtheory",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "pillarplus",
+    "id": "pillarplus.com",
     "name": "PillarPlus",
     "domain": "pillarplus.com",
     "website": "https://pillarplus.com",
@@ -1062,10 +1372,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/pillarplus",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "pillarplus",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "sprintai",
+    "id": "getsprint.ai",
     "name": "SprintAI",
     "domain": "getsprint.ai",
     "website": "https://www.getsprint.ai/",
@@ -1079,10 +1394,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/sprintai",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "sprintai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "tagmango",
+    "id": "tagmango.com",
     "name": "TagMango",
     "domain": "tagmango.com",
     "website": "https://www.tagmango.com",
@@ -1096,10 +1416,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/tagmango",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (Kolkata, WB, India)"
+    "rejectReason": "Outside target 6-city mix (Kolkata, WB, India)",
+    "legacyId": "tagmango",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "morphle-labs",
+    "id": "morphlelabs.com",
     "name": "Morphle Labs",
     "domain": "morphlelabs.com",
     "website": "https://morphlelabs.com",
@@ -1113,10 +1438,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/morphle-labs",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "morphle-labs",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "zeo-route-planner",
+    "id": "zeorouteplanner.com",
     "name": "Zeo Route Planner",
     "domain": "zeorouteplanner.com",
     "website": "https://zeorouteplanner.com",
@@ -1130,10 +1460,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/zeo-route-planner",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (San Francisco, CA, USA; MH, India)"
+    "rejectReason": "Outside target 6-city mix (San Francisco, CA, USA; MH, India)",
+    "legacyId": "zeo-route-planner",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "hiration",
+    "id": "hiration.com",
     "name": "Hiration",
     "domain": "hiration.com",
     "website": "https://www.hiration.com/",
@@ -1146,10 +1481,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/hiration",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "hiration",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "thunderpod",
+    "id": "thunderpod.com",
     "name": "Thunderpod",
     "domain": "thunderpod.com",
     "website": "https://www.thunderpod.com/",
@@ -1163,10 +1503,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/thunderpod",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "thunderpod",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "anatomic",
+    "id": "askanatomic.com",
     "name": "Anatomic",
     "domain": "askanatomic.com",
     "website": "https://askanatomic.com",
@@ -1180,10 +1525,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/anatomic",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "anatomic",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "edurev",
+    "id": "edurev.in",
     "name": "EduRev",
     "domain": "edurev.in",
     "website": "http://edurev.in",
@@ -1197,10 +1547,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/edurev",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (Chandigarh, CH, India; CH, India)"
+    "rejectReason": "Outside target 6-city mix (Chandigarh, CH, India; CH, India)",
+    "legacyId": "edurev",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "spenny",
+    "id": "spennyapp.com",
     "name": "Spenny",
     "domain": "spennyapp.com",
     "website": "http://spennyapp.com",
@@ -1214,10 +1569,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/spenny",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "spenny",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "synapsica-healthcare",
+    "id": "synapsica.com",
     "name": "Synapsica Healthcare",
     "domain": "synapsica.com",
     "website": "https://synapsica.com/",
@@ -1231,10 +1591,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/synapsica-healthcare",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "synapsica-healthcare",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "easyplan",
+    "id": "easyplan.in",
     "name": "Easyplan",
     "domain": "easyplan.in",
     "website": "https://easyplan.in/",
@@ -1248,10 +1613,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/easyplan",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "easyplan",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "breathe-well-being",
+    "id": "breathewellbeing.in",
     "name": "Breathe Well-being",
     "domain": "breathewellbeing.in",
     "website": "http://www.breathewellbeing.in",
@@ -1265,10 +1635,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/breathe-well-being",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "breathe-well-being",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "jeevam-health",
+    "id": "jeevamhealth.com",
     "name": "Jeevam Health",
     "domain": "jeevamhealth.com",
     "website": "https://www.jeevamhealth.com/",
@@ -1282,10 +1657,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/jeevam-health",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "jeevam-health",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "volopay",
+    "id": "volopay.com",
     "name": "Volopay",
     "domain": "volopay.com",
     "website": "https://www.volopay.com/",
@@ -1299,10 +1679,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/volopay",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "volopay",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "explorex",
+    "id": "explorex.co",
     "name": "Explorex",
     "domain": "explorex.co",
     "website": "https://explorex.co",
@@ -1316,10 +1701,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/explorex",
     "sourceType": "yc-directory",
     "status": "shortlisted",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "explorex",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "farmako-healthcare",
+    "id": "farmako.ai",
     "name": "Farmako Healthcare",
     "domain": "farmako.ai",
     "website": "https://farmako.ai",
@@ -1332,10 +1722,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/farmako-healthcare",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "farmako-healthcare",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "cradle",
+    "id": "cradlefinance.com",
     "name": "Cradle",
     "domain": "cradlefinance.com",
     "website": "https://www.cradlefinance.com",
@@ -1349,10 +1744,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/cradle",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "cradle",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "statiq",
+    "id": "statiq.in",
     "name": "Statiq.",
     "domain": "statiq.in",
     "website": "https://statiq.in/",
@@ -1365,10 +1765,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/statiq",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "statiq",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "wareiq",
+    "id": "wareiq.com",
     "name": "WareIQ",
     "domain": "wareiq.com",
     "website": "https://www.wareiq.com/",
@@ -1382,10 +1787,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/wareiq",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "wareiq",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "decentro",
+    "id": "decentro.tech",
     "name": "Decentro",
     "domain": "decentro.tech",
     "website": "https://decentro.tech",
@@ -1399,10 +1809,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/decentro",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "decentro",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "orange-health-labs",
+    "id": "orangehealth.in",
     "name": "Orange Health Labs",
     "domain": "orangehealth.in",
     "website": "http://www.orangehealth.in",
@@ -1416,10 +1831,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/orange-health-labs",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "orange-health-labs",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "medpiper-technologies-inc",
+    "id": "medpiper.com",
     "name": "MedPiper Technologies, Inc",
     "domain": "medpiper.com",
     "website": "https://www.medpiper.com",
@@ -1433,10 +1853,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/medpiper-technologies-inc",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "medpiper-technologies-inc",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "zuddl",
+    "id": "zuddl.com",
     "name": "Zuddl",
     "domain": "zuddl.com",
     "website": "http://www.zuddl.com",
@@ -1450,10 +1875,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/zuddl",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (San Francisco, CA, USA; TS, India; Remote)"
+    "rejectReason": "Outside target 6-city mix (San Francisco, CA, USA; TS, India; Remote)",
+    "legacyId": "zuddl",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "rocketsdr",
+    "id": "rocketsdr.ai",
     "name": "RocketSDR",
     "domain": "rocketsdr.ai",
     "website": "https://rocketsdr.ai",
@@ -1467,10 +1897,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/rocketsdr",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "rocketsdr",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "pensil",
+    "id": "pensil.in",
     "name": "Pensil",
     "domain": "pensil.in",
     "website": "https://pensil.in",
@@ -1484,10 +1919,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/pensil",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "pensil",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "gromo",
+    "id": "gromo.in",
     "name": "GroMo",
     "domain": "gromo.in",
     "website": "https://www.gromo.in",
@@ -1500,10 +1940,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/gromo",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "gromo",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "joinsub",
+    "id": "joinsub.com",
     "name": "JoinSub",
     "domain": "joinsub.com",
     "website": "https://joinsub.com",
@@ -1517,10 +1962,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/joinsub",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "joinsub",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "flux-auto",
+    "id": "fluxauto.ai",
     "name": "Flux Auto",
     "domain": "fluxauto.ai",
     "website": "https://fluxauto.ai",
@@ -1534,10 +1984,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/flux-auto",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "flux-auto",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "krab",
+    "id": "krab.in",
     "name": "Krab",
     "domain": "krab.in",
     "website": "https://www.krab.in",
@@ -1551,10 +2006,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/krab",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "krab",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "weekday",
+    "id": "weekday.works",
     "name": "Weekday",
     "domain": "weekday.works",
     "website": "https://weekday.works",
@@ -1567,10 +2027,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/weekday",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "weekday",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "zepto",
+    "id": "zeptonow.com",
     "name": "Zepto",
     "domain": "zeptonow.com",
     "website": "https://www.zeptonow.com/",
@@ -1584,10 +2049,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/zepto",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (MH, India)"
+    "rejectReason": "Outside target 6-city mix (MH, India)",
+    "legacyId": "zepto",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "cashbook",
+    "id": "cashbook.in",
     "name": "CashBook",
     "domain": "cashbook.in",
     "website": "https://cashbook.in",
@@ -1601,10 +2071,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/cashbook",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "cashbook",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "yourquote",
+    "id": "yourquote.in",
     "name": "YourQuote",
     "domain": "yourquote.in",
     "website": "https://www.yourquote.in",
@@ -1618,10 +2093,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/yourquote",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "yourquote",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "functionup-fanplay",
+    "id": "functionup.org",
     "name": "FunctionUp (FanPlay)",
     "domain": "functionup.org",
     "website": "https://www.functionup.org/",
@@ -1635,10 +2115,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/functionup-fanplay",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "functionup-fanplay",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "bueno-finance",
+    "id": "buenofinanceinc.com",
     "name": "Bueno Finance",
     "domain": "buenofinanceinc.com",
     "website": "https://buenofinanceinc.com",
@@ -1652,10 +2137,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/bueno-finance",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "bueno-finance",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "bimaplan",
+    "id": "bimaplan.co",
     "name": "Bimaplan",
     "domain": "bimaplan.co",
     "website": "https://www.bimaplan.co",
@@ -1668,10 +2158,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/bimaplan",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "bimaplan",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "fifthtry",
+    "id": "fifthtry.com",
     "name": "FifthTry",
     "domain": "fifthtry.com",
     "website": "https://www.FifthTry.com",
@@ -1685,10 +2180,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/fifthtry",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "fifthtry",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "kodo",
+    "id": "kodo.com",
     "name": "Kodo",
     "domain": "kodo.com",
     "website": "https://www.kodo.com",
@@ -1702,10 +2202,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/kodo",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (MH, India)"
+    "rejectReason": "Outside target 6-city mix (MH, India)",
+    "legacyId": "kodo",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "gimbooks",
+    "id": "gimbooks.com",
     "name": "GimBooks",
     "domain": "gimbooks.com",
     "website": "https://gimbooks.com/",
@@ -1719,10 +2224,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/gimbooks",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (Raipur, CT, India)"
+    "rejectReason": "Outside target 6-city mix (Raipur, CT, India)",
+    "legacyId": "gimbooks",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "zingbus",
+    "id": "zingbus.com",
     "name": "zingbus",
     "domain": "zingbus.com",
     "website": "https://www.zingbus.com/",
@@ -1736,10 +2246,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/zingbus",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "zingbus",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "verak",
+    "id": "verak.in",
     "name": "Verak",
     "domain": "verak.in",
     "website": "http://verak.in",
@@ -1753,10 +2268,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/verak",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "verak",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "invoid",
+    "id": "invoid.co",
     "name": "Invoid",
     "domain": "invoid.co",
     "website": "https://www.invoid.co/",
@@ -1770,10 +2290,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/invoid",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "invoid",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "veera-health",
+    "id": "veerahealth.com",
     "name": "Veera Health",
     "domain": "veerahealth.com",
     "website": "https://www.veerahealth.com",
@@ -1787,10 +2312,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/veera-health",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (MH, India)"
+    "rejectReason": "Outside target 6-city mix (MH, India)",
+    "legacyId": "veera-health",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "codingal",
+    "id": "codingal.com",
     "name": "Codingal",
     "domain": "codingal.com",
     "website": "https://www.codingal.com/?utm_source=yc",
@@ -1803,10 +2333,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/codingal",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "codingal",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "techbiz",
+    "id": "techbiz.app",
     "name": "TechBiz",
     "domain": "techbiz.app",
     "website": "https://www.techbiz.app",
@@ -1820,10 +2355,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/techbiz",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "techbiz",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "dyte",
+    "id": "dyte.io",
     "name": "Dyte",
     "domain": "dyte.io",
     "website": "https://dyte.io",
@@ -1837,10 +2377,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/dyte",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "dyte",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "tilt",
+    "id": "tilt.bike",
     "name": "Tilt",
     "domain": "tilt.bike",
     "website": "https://tilt.bike/",
@@ -1854,10 +2399,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/tilt-2",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "tilt",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "unschool",
+    "id": "unschool.in",
     "name": "Unschool",
     "domain": "unschool.in",
     "website": "https://www.unschool.in/",
@@ -1871,10 +2421,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/unschool",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "unschool",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "zoko",
+    "id": "zoko.io",
     "name": "ZOKO",
     "domain": "zoko.io",
     "website": "https://www.zoko.io/",
@@ -1888,10 +2443,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/zoko",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "zoko",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "aerotime",
+    "id": "aerotime.com",
     "name": "Aerotime",
     "domain": "aerotime.com",
     "website": "https://www.aerotime.com",
@@ -1905,10 +2465,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/aerotime",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "aerotime",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "reclaim-protocol",
+    "id": "reclaimprotocol.org",
     "name": "Reclaim Protocol",
     "domain": "reclaimprotocol.org",
     "website": "https://reclaimprotocol.org",
@@ -1922,10 +2487,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/reclaim-protocol",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "reclaim-protocol",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "redcliffe-lifetech",
+    "id": "redcliffelabs.com",
     "name": "Redcliffe Lifetech",
     "domain": "redcliffelabs.com",
     "website": "http://redcliffelabs.com",
@@ -1939,10 +2509,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/redcliffe-lifetech",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "redcliffe-lifetech",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "betterhalf",
+    "id": "betterhalf.ai",
     "name": "Betterhalf",
     "domain": "betterhalf.ai",
     "website": "https://betterhalf.ai",
@@ -1956,10 +2531,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/betterhalf",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "No public founder profiles listed on YC page"
+    "rejectReason": "No public founder profiles listed on YC page",
+    "legacyId": "betterhalf",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "zealth",
+    "id": "zealth-ai.com",
     "name": "Zealth",
     "domain": "zealth-ai.com",
     "website": "https://zealth-ai.com/",
@@ -1972,10 +2552,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/zealth",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "zealth",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "swadesi-way",
+    "id": "swadesiway.com",
     "name": "Swadesi Way",
     "domain": "swadesiway.com",
     "website": "https://swadesiway.com/",
@@ -1988,10 +2573,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/swadesi-way",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "swadesi-way",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "businessonbot",
+    "id": "businessonbot.com",
     "name": "BusinessOnBot",
     "domain": "businessonbot.com",
     "website": "https://www.businessonbot.com/",
@@ -2005,10 +2595,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/businessonbot",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "businessonbot",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "voosh",
+    "id": "voosh.ai",
     "name": "Voosh",
     "domain": "voosh.ai",
     "website": "https://voosh.ai/",
@@ -2022,10 +2617,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/voosh",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "voosh",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "marketfeed",
+    "id": "marketfeed.com",
     "name": "marketfeed",
     "domain": "marketfeed.com",
     "website": "https://marketfeed.com",
@@ -2039,10 +2639,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/marketfeed",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "marketfeed",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "karbon-card",
+    "id": "karboncard.com",
     "name": "Karbon Card",
     "domain": "karboncard.com",
     "website": "https://www.karboncard.com/",
@@ -2055,10 +2660,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/karbon-card",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "karbon-card",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "frontpage",
+    "id": "front.page",
     "name": "FrontPage",
     "domain": "front.page",
     "website": "https://front.page",
@@ -2071,10 +2681,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "frontpage",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "kalam-labs",
+    "id": "kalamlabs.in",
     "name": "Kalam Labs",
     "domain": "kalamlabs.in",
     "website": "http://www.kalamlabs.in",
@@ -2088,10 +2703,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/kalam-labs",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (India)"
+    "rejectReason": "Outside target 6-city mix (India)",
+    "legacyId": "kalam-labs",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "koshex",
+    "id": "koshex.com",
     "name": "Koshex",
     "domain": "koshex.com",
     "website": "https://www.koshex.com",
@@ -2104,10 +2724,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/koshex",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "koshex",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "akudo",
+    "id": "akudo.in",
     "name": "Akudo",
     "domain": "akudo.in",
     "website": "https://www.akudo.in/",
@@ -2121,10 +2746,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/akudo",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "akudo",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "coulomb-ai",
+    "id": "coulomb.ai",
     "name": "Coulomb AI",
     "domain": "coulomb.ai",
     "website": "https://coulomb.ai/",
@@ -2138,10 +2768,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
     "sourceType": "yc-directory",
     "status": "shortlisted",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "coulomb-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "propreturns",
+    "id": "propreturns.com",
     "name": "PropReturns",
     "domain": "propreturns.com",
     "website": "https://www.propreturns.com/",
@@ -2155,10 +2790,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/propreturns",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "propreturns",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "odwen",
+    "id": "odwen.co.in",
     "name": "ODWEN",
     "domain": "odwen.co.in",
     "website": "https://www.odwen.co.in",
@@ -2172,10 +2812,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/odwen",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "odwen",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "salarybook",
+    "id": "salarybook.co.in",
     "name": "SalaryBook",
     "domain": "salarybook.co.in",
     "website": "https://salarybook.co.in/",
@@ -2189,10 +2834,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/salarybook",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "salarybook",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "rivia-ai",
+    "id": "rivia.ai",
     "name": "Rivia.AI",
     "domain": "rivia.ai",
     "website": "https://rivia.ai",
@@ -2206,10 +2856,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/rivia-ai",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "rivia-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "nino-foods",
+    "id": "eatnino.com",
     "name": "Nino Foods",
     "domain": "eatnino.com",
     "website": "https://eatnino.com/",
@@ -2223,10 +2878,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/nino-foods",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "nino-foods",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "advantage-club",
+    "id": "advantageclub.co",
     "name": "Advantage Club",
     "domain": "advantageclub.co",
     "website": "https://www.advantageclub.co",
@@ -2240,10 +2900,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/advantage-club",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "advantage-club",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "swipe",
+    "id": "getswipe.in",
     "name": "Swipe",
     "domain": "getswipe.in",
     "website": "https://getswipe.in",
@@ -2257,10 +2922,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/swipe-2",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "swipe",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "algouniversity",
+    "id": "algouniversity.com",
     "name": "AlgoUniversity",
     "domain": "algouniversity.com",
     "website": "http://algouniversity.com/",
@@ -2274,10 +2944,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
     "sourceType": "yc-directory",
     "status": "shortlisted",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "algouniversity",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "neodocs",
+    "id": "neodocs.in",
     "name": "Neodocs",
     "domain": "neodocs.in",
     "website": "https://www.neodocs.in",
@@ -2291,10 +2966,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/neodocs",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (MH, India)"
+    "rejectReason": "Outside target 6-city mix (MH, India)",
+    "legacyId": "neodocs",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "appx",
+    "id": "appx.co.in",
     "name": "AppX",
     "domain": "appx.co.in",
     "website": "https://appx.co.in",
@@ -2308,10 +2988,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/appx",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "appx",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "ivy-homes",
+    "id": "ivy.homes",
     "name": "Ivy Homes",
     "domain": "ivy.homes",
     "website": "https://ivy.homes",
@@ -2324,10 +3009,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/ivy-homes",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "ivy-homes",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "salarybox",
+    "id": "salarybox.in",
     "name": "SalaryBox",
     "domain": "salarybox.in",
     "website": "https://salarybox.in/",
@@ -2341,10 +3031,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/salarybox",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "salarybox",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "enerjazz",
+    "id": "enerjazz.tech",
     "name": "Enerjazz",
     "domain": "enerjazz.tech",
     "website": "https://www.enerjazz.tech/",
@@ -2357,10 +3052,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/enerjazz",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "enerjazz",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "spark-studio",
+    "id": "sparkstudio.co",
     "name": "Spark Studio",
     "domain": "sparkstudio.co",
     "website": "https://sparkstudio.co",
@@ -2374,10 +3074,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
     "sourceType": "yc-directory",
     "status": "shortlisted",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "spark-studio",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "writesonic",
+    "id": "writesonic.com",
     "name": "Writesonic",
     "domain": "writesonic.com",
     "website": "https://writesonic.com/",
@@ -2391,10 +3096,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/writesonic",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "writesonic",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "infer",
+    "id": "infer.so",
     "name": "Infer",
     "domain": "infer.so",
     "website": "https://www.infer.so/",
@@ -2408,10 +3118,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/infer",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "infer",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "stownest",
+    "id": "stownest.com",
     "name": "Stownest",
     "domain": "stownest.com",
     "website": "https://stownest.com",
@@ -2425,10 +3140,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/stownest",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "stownest",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "novatr",
+    "id": "novatr.com",
     "name": "Novatr",
     "domain": "novatr.com",
     "website": "https://www.novatr.com",
@@ -2442,10 +3162,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/novatr",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "novatr",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "apollo",
+    "id": "apollofirst.xyz",
     "name": "Apollo",
     "domain": "apollofirst.xyz",
     "website": "https://www.apollofirst.xyz/",
@@ -2459,10 +3184,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/apollo-3",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "apollo",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "inferedge",
+    "id": "inferedge.com",
     "name": "InferEdge",
     "domain": "inferedge.com",
     "website": "https://www.inferedge.com",
@@ -2476,10 +3206,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/inferedge",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (MH, India)"
+    "rejectReason": "Outside target 6-city mix (MH, India)",
+    "legacyId": "inferedge",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "mysivi",
+    "id": "mysivi.ai",
     "name": "MySivi",
     "domain": "mysivi.ai",
     "website": "https://www.mysivi.ai/",
@@ -2493,10 +3228,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/mysivi",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "mysivi",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "fieldproxy",
+    "id": "fieldproxy.ai",
     "name": "Fieldproxy",
     "domain": "fieldproxy.ai",
     "website": "http://fieldproxy.ai/",
@@ -2510,10 +3250,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
     "sourceType": "yc-directory",
     "status": "shortlisted",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "fieldproxy",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "rehook-ai",
+    "id": "rehook.ai",
     "name": "Rehook.ai",
     "domain": "rehook.ai",
     "website": "https://rehook.ai/",
@@ -2527,10 +3272,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/rehook-ai",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "rehook-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "rdash",
+    "id": "rdash.io",
     "name": "RDash",
     "domain": "rdash.io",
     "website": "https://www.rdash.io",
@@ -2544,10 +3294,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/rdash",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "rdash",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "castled-io",
+    "id": "castled.io",
     "name": "Castled.io",
     "domain": "castled.io",
     "website": "https://castled.io/",
@@ -2561,10 +3316,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/castled-io",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "castled-io",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "national-finance-olympiad",
+    "id": "nationalfinanceolympiad.com",
     "name": "National Finance Olympiad",
     "domain": "nationalfinanceolympiad.com",
     "website": "https://www.nationalfinanceolympiad.com",
@@ -2578,10 +3338,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/national-finance-olympiad",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "national-finance-olympiad",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "redbrick-ai",
+    "id": "redbrickai.com",
     "name": "RedBrick AI",
     "domain": "redbrickai.com",
     "website": "https://redbrickai.com",
@@ -2595,10 +3360,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/redbrick-ai",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (Claymont, DE, USA; MH, India)"
+    "rejectReason": "Outside target 6-city mix (Claymont, DE, USA; MH, India)",
+    "legacyId": "redbrick-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "bharatx",
+    "id": "bharatx.tech",
     "name": "BharatX",
     "domain": "bharatx.tech",
     "website": "https://bharatx.tech/",
@@ -2612,12 +3382,17 @@
     "sourceUrl": "https://www.ycombinator.com/companies/bharatx",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "bharatx",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "recordbook",
+    "id": "google.com",
     "name": "RecordBook",
-    "domain": "play.google.com",
+    "domain": "google.com",
     "website": "https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp",
     "sector": "B2B SaaS",
     "city": "Bengaluru",
@@ -2628,10 +3403,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/recordbook",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "recordbook",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "salt",
+    "id": "salt.pe",
     "name": "SALT",
     "domain": "salt.pe",
     "website": "https://salt.pe",
@@ -2645,10 +3425,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/salt",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "salt",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "imt-care",
+    "id": "imt.care",
     "name": "IMT Care",
     "domain": "imt.care",
     "website": "https://www.imt.care",
@@ -2662,10 +3447,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/imt-care",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (MH, India)"
+    "rejectReason": "Outside target 6-city mix (MH, India)",
+    "legacyId": "imt-care",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "spadeworks",
+    "id": "spadeworks.co",
     "name": "SpadeWorks",
     "domain": "spadeworks.co",
     "website": "https://www.spadeworks.co",
@@ -2679,10 +3469,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/spadeworks",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "spadeworks",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "kaagaz",
+    "id": "kaagaz.app",
     "name": "Kaagaz",
     "domain": "kaagaz.app",
     "website": "https://kaagaz.app",
@@ -2696,10 +3491,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/kaagaz",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "kaagaz",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "paycrunch",
+    "id": "paycrunch.in",
     "name": "PayCrunch",
     "domain": "paycrunch.in",
     "website": "https://paycrunch.in",
@@ -2713,10 +3513,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/paycrunch",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "paycrunch",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "blitzllama",
+    "id": "blitzllama.com",
     "name": "Blitzllama",
     "domain": "blitzllama.com",
     "website": "https://www.blitzllama.com/",
@@ -2730,10 +3535,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/blitzllama",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "blitzllama",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "antwalk",
+    "id": "antwalk.com",
     "name": "AntWalk",
     "domain": "antwalk.com",
     "website": "https://www.antwalk.com/",
@@ -2747,10 +3557,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/antwalk",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "antwalk",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "savein",
+    "id": "savein.money",
     "name": "SaveIN",
     "domain": "savein.money",
     "website": "https://www.savein.money/",
@@ -2764,10 +3579,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/savein",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "savein",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "material-depot",
+    "id": "materialdepot.com",
     "name": "Material Depot",
     "domain": "materialdepot.com",
     "website": "https://materialdepot.com",
@@ -2781,10 +3601,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
     "sourceType": "yc-directory",
     "status": "shortlisted",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "material-depot",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "fello",
+    "id": "fello.in",
     "name": "Fello",
     "domain": "fello.in",
     "website": "https://fello.in",
@@ -2798,10 +3623,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/fello",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "fello",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "avairsense",
+    "id": "avairsense.com",
     "name": "AvairSense",
     "domain": "avairsense.com",
     "website": "https://www.avairsense.com/",
@@ -2815,10 +3645,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/avairsense",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "avairsense",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "better-opinions",
+    "id": "betteropinions.in",
     "name": "Better Opinions",
     "domain": "betteropinions.in",
     "website": "https://betteropinions.in/",
@@ -2832,10 +3667,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/better-opinions",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Official website unreachable (fetch failed)"
+    "rejectReason": "Official website unreachable (fetch failed)",
+    "legacyId": "better-opinions",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "gosats",
+    "id": "gosats.io",
     "name": "GoSats",
     "domain": "gosats.io",
     "website": "https://gosats.io",
@@ -2849,10 +3689,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/gosats",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "gosats",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "clinikally",
+    "id": "clinikally.com",
     "name": "Clinikally",
     "domain": "clinikally.com",
     "website": "https://www.clinikally.com/",
@@ -2865,10 +3710,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "clinikally",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "coupl",
+    "id": "coupl.money",
     "name": "Coupl",
     "domain": "coupl.money",
     "website": "https://coupl.money/",
@@ -2881,10 +3731,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/coupl",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "coupl",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "integration-labs",
+    "id": "integrationlabs.co",
     "name": "Integration Labs",
     "domain": "integrationlabs.co",
     "website": "https://www.integrationlabs.co",
@@ -2898,10 +3753,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/integration-labs",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "integration-labs",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "craze",
+    "id": "craze.ai",
     "name": "Craze",
     "domain": "craze.ai",
     "website": "https://www.craze.ai/?utm_source=yc",
@@ -2914,10 +3774,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/craze",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "craze",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "ethosx",
+    "id": "ethosx.finance",
     "name": "EthosX",
     "domain": "ethosx.finance",
     "website": "https://www.ethosx.finance/",
@@ -2930,10 +3795,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "ethosx",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "raven",
+    "id": "startraven.com",
     "name": "Raven",
     "domain": "startraven.com",
     "website": "https://startraven.com",
@@ -2947,10 +3817,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/raven",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "raven",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "gullak-money",
+    "id": "gullak.money",
     "name": "Gullak Money",
     "domain": "gullak.money",
     "website": "https://gullak.money",
@@ -2964,10 +3839,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/gullak-money",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "gullak-money",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "slidely-ai",
+    "id": "slidely.ai",
     "name": "Slidely AI",
     "domain": "slidely.ai",
     "website": "https://slidely.ai/",
@@ -2980,10 +3860,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "slidely-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "100x",
+    "id": "100x.bot",
     "name": "100x",
     "domain": "100x.bot",
     "website": "https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122",
@@ -2996,10 +3881,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/100x",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "100x",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "peoplebox-ai",
+    "id": "peoplebox.ai",
     "name": "Peoplebox.ai",
     "domain": "peoplebox.ai",
     "website": "https://www.peoplebox.ai",
@@ -3012,10 +3902,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "peoplebox-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "maya-labs",
+    "id": "mayalabs.io",
     "name": "Maya Labs",
     "domain": "mayalabs.io",
     "website": "https://mayalabs.io",
@@ -3029,10 +3924,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/maya-labs",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "maya-labs",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "compup",
+    "id": "compup.io",
     "name": "CompUp",
     "domain": "compup.io",
     "website": "https://www.compup.io",
@@ -3046,10 +3946,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/compup",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "compup",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "primevault",
+    "id": "primevault.com",
     "name": "PrimeVault",
     "domain": "primevault.com",
     "website": "https://www.primevault.com",
@@ -3063,10 +3968,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/primevault",
     "sourceType": "yc-directory",
     "status": "shortlisted",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "primevault",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "algotest",
+    "id": "algotest.in",
     "name": "AlgoTest",
     "domain": "algotest.in",
     "website": "https://algotest.in",
@@ -3079,10 +3989,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/algotest",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "algotest",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "flatx",
+    "id": "flatx.co",
     "name": "FlatX",
     "domain": "flatx.co",
     "website": "https://www.flatx.co/",
@@ -3096,10 +4011,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/flatx",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "flatx",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "landeed",
+    "id": "landeed.com",
     "name": "Landeed",
     "domain": "landeed.com",
     "website": "https://www.landeed.com/",
@@ -3113,10 +4033,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/landeed",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "landeed",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "cone",
+    "id": "getcone.io",
     "name": "Cone",
     "domain": "getcone.io",
     "website": "https://www.getcone.io",
@@ -3130,10 +4055,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/cone",
     "sourceType": "yc-directory",
     "status": "shortlisted",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "cone",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "drdroid",
+    "id": "drdroid.io",
     "name": "DrDroid",
     "domain": "drdroid.io",
     "website": "https://drdroid.io/",
@@ -3146,10 +4076,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "drdroid",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "floworks",
+    "id": "floworks.ai",
     "name": "Floworks",
     "domain": "floworks.ai",
     "website": "https://floworks.ai/",
@@ -3162,10 +4097,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/floworks",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "floworks",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "shortloop",
+    "id": "shortloop.dev",
     "name": "ShortLoop",
     "domain": "shortloop.dev",
     "website": "https://shortloop.dev/",
@@ -3179,10 +4119,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/shortloop",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "shortloop",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "clickpe",
+    "id": "clickpe.ai",
     "name": "ClickPe",
     "domain": "clickpe.ai",
     "website": "https://clickpe.ai/",
@@ -3196,10 +4141,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/clickpe",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Outside target 6-city mix (Surat, GJ, India)"
+    "rejectReason": "Outside target 6-city mix (Surat, GJ, India)",
+    "legacyId": "clickpe",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "superkalam",
+    "id": "superkalam.com",
     "name": "SuperKalam",
     "domain": "superkalam.com",
     "website": "https://superkalam.com",
@@ -3212,10 +4162,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "superkalam",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "clueso",
+    "id": "clueso.io",
     "name": "Clueso",
     "domain": "clueso.io",
     "website": "https://clueso.io",
@@ -3228,10 +4183,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/clueso",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "clueso",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "retape",
+    "id": "retape.ai",
     "name": "Retape",
     "domain": "retape.ai",
     "website": "https://www.retape.ai/",
@@ -3245,10 +4205,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/retape",
     "sourceType": "yc-directory",
     "status": "shortlisted",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "retape",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "superapi",
+    "id": "trysuperapi.com",
     "name": "SuperAPI",
     "domain": "trysuperapi.com",
     "website": "https://trysuperapi.com",
@@ -3262,10 +4227,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/superapi",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "superapi",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "codeparrot-ai",
+    "id": "codeparrot.ai",
     "name": "CodeParrot AI",
     "domain": "codeparrot.ai",
     "website": "https://codeparrot.ai/",
@@ -3279,10 +4249,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/codeparrot-ai",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "codeparrot-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "core",
+    "id": "getcore.me",
     "name": "CORE",
     "domain": "getcore.me",
     "website": "https://getcore.me",
@@ -3295,10 +4270,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/heysol",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "core",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "yenmo",
+    "id": "yenmo.in",
     "name": "Yenmo",
     "domain": "yenmo.in",
     "website": "https://yenmo.in/",
@@ -3311,10 +4291,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "yenmo",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "chequpi",
+    "id": "cheq.money",
     "name": "CheqUPI",
     "domain": "cheq.money",
     "website": "https://www.cheq.money",
@@ -3328,10 +4313,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/chequpi",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company acquired; no longer independent founder-led startup"
+    "rejectReason": "Company acquired; no longer independent founder-led startup",
+    "legacyId": "chequpi",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "toolify",
+    "id": "toolify.sh",
     "name": "Toolify",
     "domain": "toolify.sh",
     "website": "https://toolify.sh",
@@ -3345,10 +4335,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/toolify",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Company marked Inactive in YC directory"
+    "rejectReason": "Company marked Inactive in YC directory",
+    "legacyId": "toolify",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "infinity",
+    "id": "infinityapp.in",
     "name": "Infinity",
     "domain": "infinityapp.in",
     "website": "https://www.infinityapp.in/",
@@ -3361,10 +4356,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/infinity",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "infinity",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "solari-ai",
+    "id": "usesolari.ai",
     "name": "Solari AI",
     "domain": "usesolari.ai",
     "website": "https://www.usesolari.ai/",
@@ -3377,10 +4377,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "solari-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "xpay",
+    "id": "xpaycheckout.com",
     "name": "xPay",
     "domain": "xpaycheckout.com",
     "website": "https://www.xpaycheckout.com/",
@@ -3394,10 +4399,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/xpay",
     "sourceType": "yc-directory",
     "status": "shortlisted",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "xpay",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "paasa",
+    "id": "paasa.com",
     "name": "Paasa",
     "domain": "paasa.com",
     "website": "https://paasa.com",
@@ -3411,10 +4421,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/paasa",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Lower verification signal than top-75 curated cohort"
+    "rejectReason": "Lower verification signal than top-75 curated cohort",
+    "legacyId": "paasa",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "surebright",
+    "id": "surebright.com",
     "name": "SureBright",
     "domain": "surebright.com",
     "website": "https://surebright.com/",
@@ -3427,10 +4442,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/surebright",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "surebright",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "rowboat-labs",
+    "id": "rowboatlabs.com",
     "name": "Rowboat Labs",
     "domain": "rowboatlabs.com",
     "website": "https://www.rowboatlabs.com",
@@ -3443,10 +4463,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "rowboat-labs",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "optifye-ai",
+    "id": "optifye.ai",
     "name": "Optifye.ai",
     "domain": "optifye.ai",
     "website": "https://www.optifye.ai",
@@ -3460,10 +4485,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/optifye-ai",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "optifye-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "frekil",
+    "id": "frekil.com",
     "name": "Frekil",
     "domain": "frekil.com",
     "website": "https://www.frekil.com",
@@ -3476,10 +4506,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/frekil",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "frekil",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "bolna-ai",
+    "id": "bolna.ai",
     "name": "Bolna AI",
     "domain": "bolna.ai",
     "website": "https://bolna.ai",
@@ -3492,10 +4527,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "bolna-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "redapto",
+    "id": "redapto.com",
     "name": "Redapto",
     "domain": "redapto.com",
     "website": "https://www.redapto.com/",
@@ -3508,10 +4548,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/redapto",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "redapto",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "efficient-computation-inc",
+    "id": "ecomp.so",
     "name": "Efficient Computation Inc.",
     "domain": "ecomp.so",
     "website": "https://ecomp.so/",
@@ -3525,10 +4570,15 @@
     "sourceUrl": "https://www.ycombinator.com/companies/efficient-computation-inc",
     "sourceType": "yc-directory",
     "status": "rejected",
-    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)"
+    "rejectReason": "Insufficient structured founder background (<50% founders with education/pastCompanies)",
+    "legacyId": "efficient-computation-inc",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "ramain",
+    "id": "ramain.ai",
     "name": "RamAIn",
     "domain": "ramain.ai",
     "website": "https://ramain.ai",
@@ -3541,10 +4591,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/ramain",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "ramain",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "cardboard",
+    "id": "cardboard.ai",
     "name": "Cardboard",
     "domain": "cardboard.ai",
     "website": "https://cardboard.ai",
@@ -3557,10 +4612,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "cardboard",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "ressl-ai",
+    "id": "ressl.ai",
     "name": "Ressl AI",
     "domain": "ressl.ai",
     "website": "https://ressl.ai",
@@ -3573,10 +4633,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "ressl-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "lab0",
+    "id": "lab0.ai",
     "name": "Lab0",
     "domain": "lab0.ai",
     "website": "https://lab0.ai",
@@ -3589,10 +4654,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/lab0",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "lab0",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "result",
+    "id": "result.dev",
     "name": "Result",
     "domain": "result.dev",
     "website": "https://result.dev/",
@@ -3605,10 +4675,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/result",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "result",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "waybill",
+    "id": "waybill.to",
     "name": "Waybill",
     "domain": "waybill.to",
     "website": "https://www.waybill.to/",
@@ -3621,10 +4696,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/waybill",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "waybill",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "adalat-ai",
+    "id": "adalat.ai",
     "name": "Adalat AI",
     "domain": "adalat.ai",
     "website": "https://adalat.ai/",
@@ -3637,10 +4717,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "adalat-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "kailash-labs",
+    "id": "kailashlabs.com",
     "name": "Kailash Labs",
     "domain": "kailashlabs.com",
     "website": "https://www.kailashlabs.com/",
@@ -3653,10 +4738,15 @@
     "isHiring": false,
     "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
     "sourceType": "yc-directory",
-    "status": "shortlisted"
+    "status": "shortlisted",
+    "legacyId": "kailash-labs",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "sarvam-ai",
+    "id": "sarvam.ai",
     "name": "Sarvam AI",
     "domain": "sarvam.ai",
     "website": "https://www.sarvam.ai",
@@ -3669,10 +4759,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.peakxv.com/companies/sarvam-ai/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "sarvam-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "composio",
+    "id": "composio.dev",
     "name": "Composio",
     "domain": "composio.dev",
     "website": "https://composio.dev",
@@ -3685,10 +4780,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.elevationcapital.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "composio",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "portkey",
+    "id": "portkey.ai",
     "name": "Portkey",
     "domain": "portkey.ai",
     "website": "https://portkey.ai",
@@ -3701,10 +4801,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.lightspeedindia.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "portkey",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "truefoundry",
+    "id": "truefoundry.com",
     "name": "TrueFoundry",
     "domain": "truefoundry.com",
     "website": "https://www.truefoundry.com",
@@ -3717,10 +4822,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.peakxv.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "truefoundry",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "appsmith",
+    "id": "appsmith.com",
     "name": "Appsmith",
     "domain": "appsmith.com",
     "website": "https://www.appsmith.com",
@@ -3733,10 +4843,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.accel.com/companies/appsmith",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "appsmith",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "hasura",
+    "id": "hasura.io",
     "name": "Hasura",
     "domain": "hasura.io",
     "website": "https://hasura.io",
@@ -3749,10 +4864,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.lightspeedindia.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "hasura",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "postman",
+    "id": "postman.com",
     "name": "Postman",
     "domain": "postman.com",
     "website": "https://www.postman.com",
@@ -3765,10 +4885,15 @@
     "isHiring": true,
     "sourceUrl": "https://nexusvp.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "postman",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "browserstack",
+    "id": "browserstack.com",
     "name": "BrowserStack",
     "domain": "browserstack.com",
     "website": "https://www.browserstack.com",
@@ -3781,10 +4906,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.accel.com/companies/browserstack",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "browserstack",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "lambdatest",
+    "id": "lambdatest.com",
     "name": "LambdaTest",
     "domain": "lambdatest.com",
     "website": "https://www.lambdatest.com",
@@ -3797,10 +4927,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.peakxv.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "lambdatest",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "sprinto",
+    "id": "sprinto.com",
     "name": "Sprinto",
     "domain": "sprinto.com",
     "website": "https://sprinto.com",
@@ -3813,10 +4948,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.accel.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "sprinto",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "scrut-automation",
+    "id": "scrut.io",
     "name": "Scrut Automation",
     "domain": "scrut.io",
     "website": "https://www.scrut.io",
@@ -3829,10 +4969,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.lightspeedindia.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "scrut-automation",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "setu",
+    "id": "setu.co",
     "name": "Setu",
     "domain": "setu.co",
     "website": "https://setu.co",
@@ -3845,10 +4990,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.peakxv.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "setu",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "juspay",
+    "id": "juspay.in",
     "name": "Juspay",
     "domain": "juspay.in",
     "website": "https://juspay.in",
@@ -3861,10 +5011,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.accel.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "juspay",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "smallcase",
+    "id": "smallcase.com",
     "name": "Smallcase",
     "domain": "smallcase.com",
     "website": "https://www.smallcase.com",
@@ -3877,10 +5032,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.peakxv.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "smallcase",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "zerodha",
+    "id": "zerodha.com",
     "name": "Zerodha",
     "domain": "zerodha.com",
     "website": "https://zerodha.com",
@@ -3893,10 +5053,15 @@
     "isHiring": true,
     "sourceUrl": "https://zerodha.com/about/",
     "sourceType": "bootstrapped",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "zerodha",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "frappe",
+    "id": "frappe.io",
     "name": "Frappe",
     "domain": "frappe.io",
     "website": "https://frappe.io",
@@ -3909,10 +5074,15 @@
     "isHiring": true,
     "sourceUrl": "https://frappe.io/about",
     "sourceType": "bootstrapped",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "frappe",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "zoho",
+    "id": "zoho.com",
     "name": "Zoho",
     "domain": "zoho.com",
     "website": "https://www.zoho.com",
@@ -3925,10 +5095,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.zoho.com/aboutus.html",
     "sourceType": "bootstrapped",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "zoho",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "chargebee",
+    "id": "chargebee.com",
     "name": "Chargebee",
     "domain": "chargebee.com",
     "website": "https://www.chargebee.com",
@@ -3941,10 +5116,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.accel.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "chargebee",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "darwinbox",
+    "id": "darwinbox.com",
     "name": "Darwinbox",
     "domain": "darwinbox.com",
     "website": "https://darwinbox.com",
@@ -3957,10 +5137,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.peakxv.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "darwinbox",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "keka",
+    "id": "keka.com",
     "name": "Keka",
     "domain": "keka.com",
     "website": "https://www.keka.com",
@@ -3973,10 +5158,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.keka.com/about-us",
     "sourceType": "bootstrapped",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "keka",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "unstop",
+    "id": "unstop.com",
     "name": "Unstop",
     "domain": "unstop.com",
     "website": "https://unstop.com",
@@ -3989,10 +5179,15 @@
     "isHiring": true,
     "sourceUrl": "https://unstop.com/about",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "unstop",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "topmate",
+    "id": "topmate.io",
     "name": "Topmate",
     "domain": "topmate.io",
     "website": "https://topmate.io",
@@ -4005,10 +5200,15 @@
     "isHiring": true,
     "sourceUrl": "https://topmate.io/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "topmate",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "ultrahuman",
+    "id": "ultrahuman.com",
     "name": "Ultrahuman",
     "domain": "ultrahuman.com",
     "website": "https://www.ultrahuman.com",
@@ -4021,10 +5221,15 @@
     "isHiring": true,
     "sourceUrl": "https://blume.vc/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "ultrahuman",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "exponent-energy",
+    "id": "exponent.energy",
     "name": "Exponent Energy",
     "domain": "exponent.energy",
     "website": "https://www.exponent.energy",
@@ -4037,10 +5242,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.lightspeedindia.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "exponent-energy",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "ather-energy",
+    "id": "atherenergy.com",
     "name": "Ather Energy",
     "domain": "atherenergy.com",
     "website": "https://www.atherenergy.com",
@@ -4053,10 +5263,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.atherenergy.com/about",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "ather-energy",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "euler-motors",
+    "id": "eulermotors.com",
     "name": "Euler Motors",
     "domain": "eulermotors.com",
     "website": "https://www.eulermotors.com",
@@ -4069,10 +5284,15 @@
     "isHiring": true,
     "sourceUrl": "https://blume.vc/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "euler-motors",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "plum",
+    "id": "plumhq.com",
     "name": "Plum",
     "domain": "plumhq.com",
     "website": "https://www.plumhq.com",
@@ -4085,10 +5305,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.peakxv.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "plum",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "idfy",
+    "id": "idfy.com",
     "name": "IDfy",
     "domain": "idfy.com",
     "website": "https://www.idfy.com",
@@ -4101,10 +5326,15 @@
     "isHiring": true,
     "sourceUrl": "https://blume.vc/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "idfy",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "turtlemint",
+    "id": "turtlemint.com",
     "name": "Turtlemint",
     "domain": "turtlemint.com",
     "website": "https://www.turtlemint.com",
@@ -4117,10 +5347,15 @@
     "isHiring": true,
     "sourceUrl": "https://blume.vc/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "turtlemint",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "neysa",
+    "id": "neysa.ai",
     "name": "Neysa",
     "domain": "neysa.ai",
     "website": "https://neysa.ai",
@@ -4133,12 +5368,17 @@
     "isHiring": true,
     "sourceUrl": "https://nexusvp.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "neysa",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "krutrim",
+    "id": "olakrutrim.com",
     "name": "Krutrim",
-    "domain": "chat.olakrutrim.com",
+    "domain": "olakrutrim.com",
     "website": "https://chat.olakrutrim.com",
     "sector": "AI",
     "city": "Bengaluru",
@@ -4149,10 +5389,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.olakrutrim.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "krutrim",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "soket-ai",
+    "id": "soket.ai",
     "name": "Soket AI",
     "domain": "soket.ai",
     "website": "https://soket.ai",
@@ -4165,10 +5410,15 @@
     "isHiring": true,
     "sourceUrl": "https://soket.ai/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "soket-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "gnani-ai",
+    "id": "gnani.ai",
     "name": "Gnani.ai",
     "domain": "gnani.ai",
     "website": "https://www.gnani.ai",
@@ -4181,10 +5431,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.gnani.ai/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "gnani-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "superops",
+    "id": "superops.com",
     "name": "SuperOps",
     "domain": "superops.com",
     "website": "https://superops.com",
@@ -4197,10 +5452,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.addition.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "superops",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "atomicwork",
+    "id": "atomicwork.com",
     "name": "Atomicwork",
     "domain": "atomicwork.com",
     "website": "https://www.atomicwork.com",
@@ -4213,10 +5473,15 @@
     "isHiring": true,
     "sourceUrl": "https://blume.vc/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "atomicwork",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "rocketlane",
+    "id": "rocketlane.com",
     "name": "Rocketlane",
     "domain": "rocketlane.com",
     "website": "https://www.rocketlane.com",
@@ -4229,10 +5494,15 @@
     "isHiring": true,
     "sourceUrl": "https://nexusvp.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "rocketlane",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "facilio",
+    "id": "facilio.com",
     "name": "Facilio",
     "domain": "facilio.com",
     "website": "https://facilio.com",
@@ -4245,10 +5515,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.accel.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "facilio",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "icertis",
+    "id": "icertis.com",
     "name": "Icertis",
     "domain": "icertis.com",
     "website": "https://www.icertis.com",
@@ -4261,10 +5536,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.icertis.com/company/about/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "icertis",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "druva",
+    "id": "druva.com",
     "name": "Druva",
     "domain": "druva.com",
     "website": "https://www.druva.com",
@@ -4277,10 +5557,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.peakxv.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "druva",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "highradius",
+    "id": "highradius.com",
     "name": "HighRadius",
     "domain": "highradius.com",
     "website": "https://www.highradius.com",
@@ -4293,10 +5578,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.highradius.com/about/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "highradius",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "kore-ai",
+    "id": "kore.ai",
     "name": "Kore.ai",
     "domain": "kore.ai",
     "website": "https://kore.ai",
@@ -4309,10 +5599,15 @@
     "isHiring": true,
     "sourceUrl": "https://kore.ai/company/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "kore-ai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "pixel",
+    "id": "pixxel.space",
     "name": "Pixel",
     "domain": "pixxel.space",
     "website": "https://www.pixxel.space",
@@ -4325,10 +5620,15 @@
     "isHiring": true,
     "sourceUrl": "https://blume.vc/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "pixel",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "blue-tokai",
+    "id": "bluetokaicoffee.com",
     "name": "Blue Tokai",
     "domain": "bluetokaicoffee.com",
     "website": "https://bluetokaicoffee.com",
@@ -4341,10 +5641,15 @@
     "isHiring": true,
     "sourceUrl": "https://bluetokaicoffee.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "blue-tokai",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "physicswallah",
+    "id": "pw.live",
     "name": "PhysicsWallah",
     "domain": "pw.live",
     "website": "https://www.pw.live",
@@ -4357,10 +5662,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.pw.live/about-us",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "physicswallah",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "scaler",
+    "id": "scaler.com",
     "name": "Scaler",
     "domain": "scaler.com",
     "website": "https://www.scaler.com",
@@ -4373,10 +5683,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.peakxv.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "scaler",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "testsigma",
+    "id": "testsigma.com",
     "name": "Testsigma",
     "domain": "testsigma.com",
     "website": "https://testsigma.com",
@@ -4389,10 +5704,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.accel.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "testsigma",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "finbox",
+    "id": "finbox.in",
     "name": "FinBox",
     "domain": "finbox.in",
     "website": "https://finbox.in",
@@ -4405,10 +5725,15 @@
     "isHiring": true,
     "sourceUrl": "https://finbox.in/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "finbox",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "m2p-fintech",
+    "id": "m2pfintech.com",
     "name": "M2P Fintech",
     "domain": "m2pfintech.com",
     "website": "https://m2pfintech.com",
@@ -4421,10 +5746,15 @@
     "isHiring": true,
     "sourceUrl": "https://m2pfintech.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "m2p-fintech",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "agnikul-cosmos",
+    "id": "agnikul.in",
     "name": "Agnikul Cosmos",
     "domain": "agnikul.in",
     "website": "https://agnikul.in",
@@ -4437,10 +5767,15 @@
     "isHiring": true,
     "sourceUrl": "https://agnikul.in/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "agnikul-cosmos",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "skyroot-aerospace",
+    "id": "skyroot.in",
     "name": "Skyroot Aerospace",
     "domain": "skyroot.in",
     "website": "https://skyroot.in",
@@ -4453,10 +5788,15 @@
     "isHiring": true,
     "sourceUrl": "https://skyroot.in/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "skyroot-aerospace",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "amagi",
+    "id": "amagi.com",
     "name": "Amagi",
     "domain": "amagi.com",
     "website": "https://www.amagi.com",
@@ -4469,10 +5809,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.accel.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "amagi",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "perfios",
+    "id": "perfios.com",
     "name": "Perfios",
     "domain": "perfios.com",
     "website": "https://www.perfios.com",
@@ -4485,10 +5830,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.perfios.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "perfios",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "wingify",
+    "id": "wingify.com",
     "name": "Wingify",
     "domain": "wingify.com",
     "website": "https://wingify.com",
@@ -4501,10 +5851,15 @@
     "isHiring": true,
     "sourceUrl": "https://wingify.com/about/",
     "sourceType": "bootstrapped",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "wingify",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "kayako",
+    "id": "kayako.com",
     "name": "Kayako",
     "domain": "kayako.com",
     "website": "https://kayako.com",
@@ -4517,10 +5872,15 @@
     "isHiring": true,
     "sourceUrl": "https://kayako.com/",
     "sourceType": "bootstrapped",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "kayako",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "moengage",
+    "id": "moengage.com",
     "name": "MoEngage",
     "domain": "moengage.com",
     "website": "https://www.moengage.com",
@@ -4533,10 +5893,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.moengage.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "moengage",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "webengage",
+    "id": "webengage.com",
     "name": "WebEngage",
     "domain": "webengage.com",
     "website": "https://webengage.com",
@@ -4549,10 +5914,15 @@
     "isHiring": true,
     "sourceUrl": "https://webengage.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "webengage",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "clevertap",
+    "id": "clevertap.com",
     "name": "CleverTap",
     "domain": "clevertap.com",
     "website": "https://clevertap.com",
@@ -4565,10 +5935,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.peakxv.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "clevertap",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "gupshup",
+    "id": "gupshup.io",
     "name": "Gupshup",
     "domain": "gupshup.io",
     "website": "https://www.gupshup.io",
@@ -4581,10 +5956,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.gupshup.io/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "gupshup",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "mindtickle",
+    "id": "mindtickle.com",
     "name": "Mindtickle",
     "domain": "mindtickle.com",
     "website": "https://www.mindtickle.com",
@@ -4597,10 +5977,15 @@
     "isHiring": true,
     "sourceUrl": "https://www.accel.com/",
     "sourceType": "vc-portfolio",
-    "status": "pool"
+    "status": "pool",
+    "legacyId": "mindtickle",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "pubmatic",
+    "id": "pubmatic.com",
     "name": "PubMatic",
     "domain": "pubmatic.com",
     "website": "https://pubmatic.com",
@@ -4614,10 +5999,15 @@
     "sourceUrl": "https://pubmatic.com/",
     "sourceType": "vc-portfolio",
     "status": "rejected",
-    "rejectReason": "Publicly traded mature enterprise (founded 2006, NASDAQ: PUBM)"
+    "rejectReason": "Publicly traded mature enterprise (founded 2006, NASDAQ: PUBM)",
+    "legacyId": "pubmatic",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   },
   {
-    "id": "ivalua-india",
+    "id": "ivalua.com",
     "name": "Ivalua India",
     "domain": "ivalua.com",
     "website": "https://www.ivalua.com",
@@ -4631,6 +6021,11 @@
     "sourceUrl": "https://www.ivalua.com/",
     "sourceType": "vc-portfolio",
     "status": "rejected",
-    "rejectReason": "Multinational subsidiary, not an Indian founder-led startup"
+    "rejectReason": "Multinational subsidiary, not an Indian founder-led startup",
+    "legacyId": "ivalua-india",
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7"
   }
 ]

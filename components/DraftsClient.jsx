@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { Check, Copy, Eye, Pencil, RefreshCw, Send, Sparkles, Clock } from 'lucide-react';
+import { Check, Copy, Eye, Loader2, Pencil, RefreshCw, Send, Sparkles, Clock } from 'lucide-react';
 import { lintDraft, stripFootnotes, TONES } from '@/lib/services/composer';
 import { Chip, EmptyState, FootnoteMarker, MarginNote, ProofStamp, SectionHeader } from './ui/ManuscriptPrimitives';
 
@@ -49,28 +49,40 @@ export default function DraftsClient({
   initialFounderId,
 }) {
   const [drafts, setDrafts] = useState(initialDrafts);
+  const fMap = useMemo(() => new Map(founders.map((f) => [f.id, f])), [founders]);
+  const sMap = useMemo(() => new Map(startups.map((s) => [s.id, s])), [startups]);
+  const legacyFMap = useMemo(() => {
+    const m = new Map();
+    const slug = (v) => String(v || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    for (const f of founders) {
+      const s = sMap.get(f.startupId);
+      if (s) m.set(`${slug(s.name)}-${slug(f.name)}`, f);
+    }
+    return m;
+  }, [founders, sMap]);
+
+  const resolveFounder = (id) => fMap.get(id) || legacyFMap.get(id) || null;
+
   const [selectedId, setSelectedId] = useState(() => {
     if (initialFounderId) {
-      const match = initialDrafts.find((d) => d.founderId === initialFounderId);
+      const resolved = resolveFounder(initialFounderId)?.id || initialFounderId;
+      const match = initialDrafts.find((d) => d.founderId === resolved || d.founderId === initialFounderId);
       if (match) return match.id;
     }
     return initialDrafts[0]?.id || null;
   });
   const [activeNote, setActiveNote] = useState(1);
   const [editMode, setEditMode] = useState(false);
-  const [busy, setBusy] = useState(false);
+  const [busyAction, setBusyAction] = useState(null);
   const [sendResult, setSendResult] = useState(null);
   const [toast, setToast] = useState(null);
-
-  const fMap = useMemo(() => new Map(founders.map((f) => [f.id, f])), [founders]);
-  const sMap = useMemo(() => new Map(startups.map((s) => [s.id, s])), [startups]);
 
   const activeDraft = useMemo(
     () => drafts.find((d) => d.id === selectedId) || drafts[0] || null,
     [drafts, selectedId]
   );
 
-  const activeFounder = activeDraft ? fMap.get(activeDraft.founderId) : null;
+  const activeFounder = activeDraft ? resolveFounder(activeDraft.founderId) : null;
   const activeStartup = activeFounder ? sMap.get(activeFounder.startupId) : null;
   const activeEvidence = activeFounder ? evidenceMap[activeFounder.id] : null;
 
@@ -80,7 +92,7 @@ export default function DraftsClient({
   }, [activeDraft]);
 
   async function generateTopFive() {
-    setBusy(true);
+    setBusyAction('top5');
     setToast(null);
     try {
       const topIds = founders.slice(0, 5).map((f) => f.id);
@@ -96,7 +108,7 @@ export default function DraftsClient({
         setToast({ type: 'ok', msg: `Generated ${d.created.length} footnoted drafts.` });
       }
     } finally {
-      setBusy(false);
+      setBusyAction(null);
     }
   }
 
@@ -107,9 +119,9 @@ export default function DraftsClient({
     );
   }
 
-  async function regenerateTone(tone) {
+  async function regenerateTone(tone, mode = 'tone') {
     if (!activeDraft || !activeFounder) return;
-    setBusy(true);
+    setBusyAction(`${mode}:${tone}`);
     try {
       const res = await fetch('/api/drafts', {
         method: 'POST',
@@ -130,13 +142,13 @@ export default function DraftsClient({
         setToast({ type: 'ok', msg: `Drafted in ${tone} tone.` });
       }
     } finally {
-      setBusy(false);
+      setBusyAction(null);
     }
   }
 
   async function saveDraft(statusOverride) {
     if (!activeDraft) return;
-    setBusy(true);
+    setBusyAction(statusOverride || 'save');
     try {
       const res = await fetch('/api/drafts', {
         method: 'POST',
@@ -155,16 +167,16 @@ export default function DraftsClient({
       const d = await res.json();
       if (res.ok) {
         setDrafts(d.drafts);
-        setToast({ type: 'ok', msg: statusOverride === 'approved' ? 'Draft approved.' : 'Draft saved.' });
+        setToast({ type: 'ok', msg: statusOverride === 'approved' ? 'Draft approved.' : statusOverride === 'scheduled_sim' ? 'Simulated send scheduled.' : 'Draft saved.' });
       }
     } finally {
-      setBusy(false);
+      setBusyAction(null);
     }
   }
 
   async function handleTestSend() {
     if (!activeDraft) return;
-    setBusy(true);
+    setBusyAction('send');
     setSendResult(null);
     setToast(null);
     try {
@@ -193,7 +205,7 @@ export default function DraftsClient({
         });
       }
     } finally {
-      setBusy(false);
+      setBusyAction(null);
     }
   }
 
@@ -208,11 +220,11 @@ export default function DraftsClient({
           <button
             type="button"
             onClick={generateTopFive}
-            disabled={busy}
+            disabled={Boolean(busyAction)}
             className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3.5 py-2 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-50"
           >
-            <Sparkles className="h-3.5 w-3.5" strokeWidth={1.5} />
-            Bulk Generate (Top 5)
+            {busyAction === 'top5' ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <Sparkles className="h-3.5 w-3.5" strokeWidth={1.5} />}
+            {busyAction === 'top5' ? 'Generating…' : 'Bulk Generate (Top 5)'}
           </button>
         }
       />
@@ -248,7 +260,7 @@ export default function DraftsClient({
             </div>
             <ul className="divide-y divide-[var(--rule)]">
               {drafts.map((d) => {
-                const f = fMap.get(d.founderId);
+                const f = resolveFounder(d.founderId);
                 const s = f ? sMap.get(f.startupId) : null;
                 const active = d.id === activeDraft?.id;
                 return (
@@ -297,6 +309,27 @@ export default function DraftsClient({
                   <ProofStamp outcome={activeEvidence?.outcome || 'unknown'} />
                 </div>
 
+                {(activeDraft.channelMode === 'fallback_channel' ||
+                  activeEvidence?.tier === 'T4_pattern_from_1' ||
+                  activeEvidence?.tier === 'T5_prior_guess') && (
+                  <div className="border border-[var(--caution)]/50 bg-[var(--caution)]/10 px-3 py-2 text-xs text-[var(--ink)] flex flex-wrap items-center justify-between gap-2">
+                    <span>
+                      <strong>Routed via fallback channel (~60w):</strong>{' '}
+                      {activeEvidence?.fallbackChannel?.label || 'Public company channel'} (mailbox unverified).
+                    </span>
+                    {activeEvidence?.fallbackChannel?.sourceUrl && (
+                      <a
+                        href={activeEvidence.fallbackChannel.sourceUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-mono text-[10px] underline text-[var(--proof-red)]"
+                      >
+                        Open Channel ↗
+                      </a>
+                    )}
+                  </div>
+                )}
+
                 {/* Tone Switcher */}
                 <div className="flex flex-wrap items-center gap-1.5">
                   <span className="font-mono text-[10px] uppercase text-[var(--ink-2)] mr-1">Tone:</span>
@@ -304,22 +337,26 @@ export default function DraftsClient({
                     <button
                       key={t}
                       type="button"
-                      onClick={() => regenerateTone(t)}
-                      className={`border px-2.5 py-1 font-mono text-[11px] capitalize ${
+                      disabled={Boolean(busyAction)}
+                      onClick={() => regenerateTone(t, 'tone')}
+                      className={`inline-flex items-center gap-1 border px-2.5 py-1 font-mono text-[11px] capitalize disabled:opacity-50 ${
                         activeDraft.tone === t
                           ? 'border-[var(--ink)] bg-[var(--ink)] text-[var(--paper)]'
-                          : 'border-[var(--rule)] bg-[var(--paper-2)] text-[var(--ink-2)]'
+                          : 'border-[var(--rule)] bg-[var(--paper-2)] text-[var(--ink-2)] hover:border-[var(--ink)]'
                       }`}
                     >
+                      {busyAction === `tone:${t}` && <Loader2 className="h-3 w-3 animate-spin" strokeWidth={1.75} />}
                       {t}
                     </button>
                   ))}
                   <button
                     type="button"
-                    onClick={() => regenerateTone(activeDraft.tone)}
-                    className="ml-auto inline-flex items-center gap-1 font-mono text-[11px] text-[var(--ink-2)] hover:text-[var(--ink)]"
+                    disabled={Boolean(busyAction)}
+                    onClick={() => regenerateTone(activeDraft.tone, 'reset')}
+                    className="ml-auto inline-flex items-center gap-1 font-mono text-[11px] text-[var(--ink-2)] hover:text-[var(--ink)] disabled:opacity-50"
                   >
-                    <RefreshCw className="h-3 w-3" strokeWidth={1.5} /> Reset
+                    {busyAction?.startsWith('reset:') ? <Loader2 className="h-3 w-3 animate-spin" strokeWidth={1.75} /> : <RefreshCw className="h-3 w-3" strokeWidth={1.5} />}
+                    {busyAction?.startsWith('reset:') ? 'Resetting…' : 'Reset'}
                   </button>
                 </div>
 
@@ -398,29 +435,31 @@ export default function DraftsClient({
                 <div className="flex flex-wrap items-center gap-2 pt-1">
                   <button
                     type="button"
-                    disabled={busy}
+                    disabled={Boolean(busyAction)}
                     onClick={() => saveDraft('approved')}
-                    className="inline-flex items-center gap-1.5 border border-[var(--rule)] bg-[var(--paper-2)] px-3 py-2 font-mono text-xs hover:border-[var(--ink)]"
+                    className="inline-flex items-center gap-1.5 border border-[var(--rule)] bg-[var(--paper-2)] px-3 py-2 font-mono text-xs hover:border-[var(--ink)] disabled:opacity-50"
                   >
-                    <Check className="h-3.5 w-3.5" strokeWidth={1.5} /> Approve
+                    {busyAction === 'approved' ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <Check className="h-3.5 w-3.5" strokeWidth={1.5} />}
+                    {busyAction === 'approved' ? 'Approving…' : 'Approve'}
                   </button>
                   <button
                     type="button"
-                    disabled={busy}
+                    disabled={Boolean(busyAction)}
                     onClick={handleTestSend}
                     className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3.5 py-2 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-50"
                   >
-                    <Send className="h-3.5 w-3.5" strokeWidth={1.5} />
-                    {sendMode === 'brevo' ? 'Send Test to Owner' : 'Dry-Run Test Send'}
+                    {busyAction === 'send' ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <Send className="h-3.5 w-3.5" strokeWidth={1.5} />}
+                    {busyAction === 'send' ? 'Sending…' : sendMode === 'brevo' ? 'Send Test to Owner' : 'Dry-Run Test Send'}
                   </button>
                   <button
                     type="button"
-                    disabled={busy}
+                    disabled={Boolean(busyAction)}
                     onClick={() => saveDraft('scheduled_sim')}
-                    className="inline-flex items-center gap-1 border border-[var(--rule)] px-2.5 py-2 font-mono text-[11px] text-[var(--ink-2)] hover:text-[var(--ink)]"
+                    className="inline-flex items-center gap-1 border border-[var(--rule)] px-2.5 py-2 font-mono text-[11px] text-[var(--ink-2)] hover:text-[var(--ink)] hover:border-[var(--ink)] disabled:opacity-50"
                     title="Simulated scheduling only; Footnote never auto-sends to founders"
                   >
-                    <Clock className="h-3 w-3" strokeWidth={1.5} /> Schedule send (simulated)
+                    {busyAction === 'scheduled_sim' ? <Loader2 className="h-3 w-3 animate-spin" strokeWidth={1.75} /> : <Clock className="h-3 w-3" strokeWidth={1.5} />}
+                    {busyAction === 'scheduled_sim' ? 'Scheduling…' : 'Schedule send (simulated)'}
                   </button>
                 </div>
 

@@ -2,19 +2,19 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { Send, Clock, X } from 'lucide-react';
+import { Send, Clock, Loader2, X } from 'lucide-react';
 import { Chip, EmptyState, SectionHeader } from './ui/ManuscriptPrimitives';
 
 export default function FollowupsClient({ initialFollowups, founders, startups }) {
   const [items, setItems] = useState(initialFollowups);
-  const [busyId, setBusyId] = useState(null);
+  const [busyAction, setBusyAction] = useState(null);
   const [toast, setToast] = useState(null);
 
   const fMap = new Map(founders.map((f) => [f.id, f]));
   const sMap = new Map(startups.map((s) => [s.id, s]));
 
-  async function updateItem(id, patch) {
-    setBusyId(id);
+  async function updateItem(id, patch, actionKey = null) {
+    if (actionKey) setBusyAction(actionKey);
     try {
       const res = await fetch('/api/followups', {
         method: 'POST',
@@ -24,12 +24,12 @@ export default function FollowupsClient({ initialFollowups, founders, startups }
       const d = await res.json();
       if (d.followups) setItems(d.followups);
     } finally {
-      setBusyId(null);
+      if (actionKey) setBusyAction(null);
     }
   }
 
   async function sendTestFollowup(item) {
-    setBusyId(item.id);
+    setBusyAction(`${item.id}:send`);
     setToast(null);
     try {
       const res = await fetch('/api/send-test', {
@@ -52,7 +52,7 @@ export default function FollowupsClient({ initialFollowups, founders, startups }
         });
       }
     } finally {
-      setBusyId(null);
+      setBusyAction(null);
     }
   }
 
@@ -118,27 +118,30 @@ export default function FollowupsClient({ initialFollowups, founders, startups }
                 <div className="flex flex-wrap items-center gap-2">
                   <button
                     type="button"
-                    disabled={busyId === item.id}
+                    disabled={busyAction?.startsWith(`${item.id}:`)}
                     onClick={() => sendTestFollowup(item)}
-                    className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3 py-1.5 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)]"
+                    className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3 py-1.5 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-50"
                   >
-                    <Send className="h-3.5 w-3.5" strokeWidth={1.5} /> Test Send
+                    {busyAction === `${item.id}:send` ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <Send className="h-3.5 w-3.5" strokeWidth={1.5} />}
+                    {busyAction === `${item.id}:send` ? 'Sending…' : 'Test Send'}
                   </button>
                   <button
                     type="button"
-                    disabled={busyId === item.id}
-                    onClick={() => updateItem(item.id, { status: 'snoozed' })}
-                    className="inline-flex items-center gap-1 border border-[var(--rule)] px-3 py-1.5 font-mono text-xs"
+                    disabled={busyAction?.startsWith(`${item.id}:`)}
+                    onClick={() => updateItem(item.id, { status: 'snoozed' }, `${item.id}:snooze`)}
+                    className="inline-flex items-center gap-1 border border-[var(--rule)] px-3 py-1.5 font-mono text-xs hover:border-[var(--ink)] disabled:opacity-50"
                   >
-                    <Clock className="h-3.5 w-3.5" strokeWidth={1.5} /> Snooze
+                    {busyAction === `${item.id}:snooze` ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <Clock className="h-3.5 w-3.5" strokeWidth={1.5} />}
+                    {busyAction === `${item.id}:snooze` ? 'Snoozing…' : 'Snooze'}
                   </button>
                   <button
                     type="button"
-                    disabled={busyId === item.id}
-                    onClick={() => updateItem(item.id, { status: 'dismissed' })}
-                    className="inline-flex items-center gap-1 border border-[var(--rule)] px-3 py-1.5 font-mono text-xs text-[var(--ink-2)]"
+                    disabled={busyAction?.startsWith(`${item.id}:`)}
+                    onClick={() => updateItem(item.id, { status: 'dismissed' }, `${item.id}:dismiss`)}
+                    className="inline-flex items-center gap-1 border border-[var(--rule)] px-3 py-1.5 font-mono text-xs text-[var(--ink-2)] hover:border-[var(--proof-red)] hover:text-[var(--proof-red)] disabled:opacity-50"
                   >
-                    <X className="h-3.5 w-3.5" strokeWidth={1.5} /> Dismiss
+                    {busyAction === `${item.id}:dismiss` ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <X className="h-3.5 w-3.5" strokeWidth={1.5} />}
+                    {busyAction === `${item.id}:dismiss` ? 'Dismissing…' : 'Dismiss'}
                   </button>
                 </div>
               </div>

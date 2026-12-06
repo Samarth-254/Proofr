@@ -32,9 +32,8 @@ function SvgBarChart({ items, accent = 'var(--ink)' }) {
 
 export default async function AnalyticsPage() {
   const ctx = await getPageContext();
-  const [startups, evidenceMap, pipeline, drafts] = await Promise.all([
+  const [startups, pipeline, drafts] = await Promise.all([
     ctx.repo.getStartups(),
-    ctx.repo.getEmailEvidenceMap(),
     ctx.workspace ? ctx.repo.getPipeline(ctx.workspace.id) : [],
     ctx.workspace ? ctx.repo.getDrafts(ctx.workspace.id) : [],
   ]);
@@ -51,11 +50,6 @@ export default async function AnalyticsPage() {
   for (const s of startups) {
     sectorCounts[s.sector] = (sectorCounts[s.sector] || 0) + 1;
     cityCounts[s.city] = (cityCounts[s.city] || 0) + 1;
-  }
-
-  const outcomeCounts = {};
-  for (const e of Object.values(evidenceMap)) {
-    outcomeCounts[e.outcome] = (outcomeCounts[e.outcome] || 0) + 1;
   }
 
   const contactedOrBeyond = pipeline.filter((p) =>
@@ -127,16 +121,13 @@ export default async function AnalyticsPage() {
 
         <section className="border border-[var(--rule)] bg-[var(--paper)] p-5 space-y-4">
           <h2 className="font-mono text-xs uppercase tracking-widest text-[var(--ink-2)]">
-            Email Evidence Outcome Mix ({Object.keys(evidenceMap).length} Founders)
+            Dataset City Mix ({startups.length} Startups)
           </h2>
           <SvgBarChart
-            items={Object.entries(outcomeCounts)
+            items={Object.entries(cityCounts)
               .sort((a, b) => b[1] - a[1])
-              .map(([label, value]) => ({
-                label,
-                value,
-                color: label === 'confirmed' || label === 'likely' ? 'var(--verified)' : label === 'rejected' ? 'var(--proof-red)' : 'var(--caution)',
-              }))}
+              .map(([label, value]) => ({ label, value }))}
+            accent="var(--verified)"
           />
         </section>
       </div>

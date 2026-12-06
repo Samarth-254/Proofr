@@ -1,19 +1,29 @@
 [
   {
-    "id": "adalat-ai-utkarsh-saxena",
-    "startupId": "adalat-ai",
+    "id": "adalat.ai:utkarsh-saxena",
+    "startupId": "adalat.ai",
     "name": "Utkarsh Saxena",
     "role": "Founder/CEO",
     "education": [
       {
         "text": "Harvard",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Oxford",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -22,7 +32,12 @@
       {
         "text": "CEO of Adalat AI — AI infrastructure for India’s courts, live in 25% of India’s courtrooms in 11 states,…",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -39,25 +54,40 @@
       "careersUrl": "https://www.ycombinator.com/companies/adalat-ai/jobs",
       "xHandle": "@utkarsh__saxena?s=11",
       "xUrl": "https://x.com/utkarsh__saxena?s=11"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "adalat-ai-arghya-bhattacharya",
-    "startupId": "adalat-ai",
+    "id": "adalat.ai:arghya-bhattacharya",
+    "startupId": "adalat.ai",
     "name": "Arghya Bhattacharya",
     "role": "Founder/CTO",
     "education": [
       {
         "text": "IIIT Hyderabad",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Notion",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -65,7 +95,12 @@
       {
         "text": "CTO and co-founder of Adalat AI, building AI infrastructure for India’s courts, live in 25% of courtrooms across 11 states.",
         "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -82,25 +117,40 @@
       "careersUrl": "https://www.ycombinator.com/companies/adalat-ai/jobs",
       "xHandle": "@orgho12",
       "xUrl": "https://x.com/orgho12"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ramain-shourya-vir-jain",
-    "startupId": "ramain",
+    "id": "ramain.ai:shourya-vir-jain",
+    "startupId": "ramain.ai",
     "name": "Shourya Vir Jain",
     "role": "Founder/CEO",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "McKinsey",
         "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -108,7 +158,12 @@
       {
         "text": "Building the world's fastest computer-use agents for enterprise work 🍜 - EE @ IIT Delhi - FIDE Chess Rating…",
         "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -125,30 +180,50 @@
       "careersUrl": "https://www.ycombinator.com/companies/ramain/jobs",
       "xHandle": "@SveeVJ",
       "xUrl": "https://x.com/SveeVJ"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ramain-vansh-ramani",
-    "startupId": "ramain",
+    "id": "ramain.ai:vansh-ramani",
+    "startupId": "ramain.ai",
     "name": "Vansh Ramani",
     "role": "Founder/CTO",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "CMU",
         "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Meta",
         "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -156,7 +231,12 @@
       {
         "text": "Building the world's fastest computer-use agents for enterprise work 🍜 - CS @ IIT Delhi - AI researcher at…",
         "sourceUrl": "https://www.ycombinator.com/companies/ramain",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -173,25 +253,40 @@
       "careersUrl": "https://www.ycombinator.com/companies/ramain/jobs",
       "xHandle": "@vansh_ramani",
       "xUrl": "https://x.com/vansh_ramani"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "surebright-manish-chauhan",
-    "startupId": "surebright",
+    "id": "surebright.com:manish-chauhan",
+    "startupId": "surebright.com",
     "name": "Manish Chauhan",
     "role": "Founder/CEO",
     "education": [
       {
         "text": "INSEAD",
         "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Amazon",
         "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -199,7 +294,12 @@
       {
         "text": "Manish is the CEO and co-founder of SureBright.",
         "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -221,11 +321,16 @@
     "contactChannels": {
       "officialContactUrl": "https://surebright.com/",
       "careersUrl": "https://www.ycombinator.com/companies/surebright/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "surebright-sanket-munjal",
-    "startupId": "surebright",
+    "id": "surebright.com:sanket-munjal",
+    "startupId": "surebright.com",
     "name": "Sanket Munjal",
     "role": "Founder",
     "education": [],
@@ -233,7 +338,12 @@
       {
         "text": "Samsung",
         "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -241,7 +351,12 @@
       {
         "text": "CTO & Co-Founder @ SureBright.",
         "sourceUrl": "https://www.ycombinator.com/companies/surebright",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -263,18 +378,28 @@
     "contactChannels": {
       "officialContactUrl": "https://surebright.com/",
       "careersUrl": "https://www.ycombinator.com/companies/surebright/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "algotest-raghav-malik",
-    "startupId": "algotest",
+    "id": "algotest.in:raghav-malik",
+    "startupId": "algotest.in",
     "name": "Raghav Malik",
     "role": "Founder",
     "education": [
       {
         "text": "Columbia University",
         "sourceUrl": "https://www.ycombinator.com/companies/algotest",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -283,7 +408,12 @@
       {
         "text": "Raghav (CEO) started his career as an options market-maker in New York.",
         "sourceUrl": "https://www.ycombinator.com/companies/algotest",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -307,30 +437,50 @@
       "careersUrl": "https://www.ycombinator.com/companies/algotest/jobs",
       "xHandle": "@rogue_hft",
       "xUrl": "https://twitter.com/rogue_hft"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "clinikally-arjun-soin",
-    "startupId": "clinikally",
+    "id": "clinikally.com:arjun-soin",
+    "startupId": "clinikally.com",
     "name": "Arjun Soin",
     "role": "Founder",
     "education": [
       {
         "text": "Stanford",
         "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Microsoft",
         "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Amazon",
         "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -338,7 +488,12 @@
       {
         "text": "Previously, Arjun worked in Data Engineering & AI Research at Amazon, Microsoft Healthcare & Curai Health.",
         "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -362,18 +517,28 @@
       "careersUrl": "https://www.ycombinator.com/companies/clinikally/jobs",
       "xHandle": "@arjunssoin",
       "xUrl": "https://twitter.com/arjunssoin"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "gromo-ankit-khandelwal",
-    "startupId": "gromo",
+    "id": "gromo.in:ankit-khandelwal",
+    "startupId": "gromo.in",
     "name": "Ankit Khandelwal",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/gromo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -382,7 +547,12 @@
       {
         "text": "Ankit is the Founder and CEO of GroMo.",
         "sourceUrl": "https://www.ycombinator.com/companies/gromo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -404,11 +574,16 @@
     "contactChannels": {
       "officialContactUrl": "https://www.gromo.in",
       "careersUrl": "https://www.ycombinator.com/companies/gromo/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "gromo-darpan-khurana",
-    "startupId": "gromo",
+    "id": "gromo.in:darpan-khurana",
+    "startupId": "gromo.in",
     "name": "Darpan Khurana",
     "role": "Founder",
     "education": [],
@@ -416,12 +591,22 @@
       {
         "text": "Oracle",
         "sourceUrl": "https://www.ycombinator.com/companies/gromo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Snapdeal",
         "sourceUrl": "https://www.ycombinator.com/companies/gromo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -429,7 +614,12 @@
       {
         "text": "Darpan is a co-founder at GroMo.",
         "sourceUrl": "https://www.ycombinator.com/companies/gromo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -453,11 +643,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/gromo/jobs",
       "xHandle": "@me_DKhurana",
       "xUrl": "https://twitter.com/me_DKhurana"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ressl-ai-arushi-gandhi",
-    "startupId": "ressl-ai",
+    "id": "ressl.ai:arushi-gandhi",
+    "startupId": "ressl.ai",
     "name": "Arushi Gandhi",
     "role": "Founder/CEO",
     "education": [],
@@ -465,12 +660,22 @@
       {
         "text": "Google",
         "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "MSFT",
         "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -478,7 +683,12 @@
       {
         "text": "Co-founder at Ressl AI | prev-Google Scholar | ex-MSFT",
         "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -501,18 +711,28 @@
       "officialContactUrl": "https://ressl.ai",
       "xHandle": "@arushi_ressl",
       "xUrl": "https://x.com/arushi_ressl"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ressl-ai-abhishek-e",
-    "startupId": "ressl-ai",
+    "id": "ressl.ai:abhishek-e",
+    "startupId": "ressl.ai",
     "name": "Abhishek E",
     "role": "Founder/CTO",
     "education": [
       {
         "text": "IIT Bombay",
         "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -538,30 +758,50 @@
       "officialContactUrl": "https://ressl.ai",
       "xHandle": "@AbhishekEswaran",
       "xUrl": "https://x.com/AbhishekEswaran"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "frekil-nikhil-tiwari",
-    "startupId": "frekil",
+    "id": "frekil.com:nikhil-tiwari",
+    "startupId": "frekil.com",
     "name": "Nikhil Tiwari",
     "role": "Founder/CEO",
     "education": [
       {
         "text": "IIT Bombay",
         "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Amazon",
         "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Stripe",
         "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -569,7 +809,12 @@
       {
         "text": "Co-founder & CEO at Frekil | IIT Bombay graduate | Prev SWE @ Stripe, Amazon, Marsh&McLennan | Semester Exchange…",
         "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -590,25 +835,40 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://www.frekil.com"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "frekil-shivesh-gupta",
-    "startupId": "frekil",
+    "id": "frekil.com:shivesh-gupta",
+    "startupId": "frekil.com",
     "name": "Shivesh Gupta",
     "role": "Founder/CTO",
     "education": [
       {
         "text": "IIT Bombay",
         "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Sony",
         "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -616,7 +876,12 @@
       {
         "text": "I’m the co-founder and CTO at Frekil, building AI-powered workflows to generate automated real world evidence of drug performance.",
         "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -637,11 +902,16 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://www.frekil.com"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "yenmo-ashutosh-purohit",
-    "startupId": "yenmo",
+    "id": "yenmo.in:ashutosh-purohit",
+    "startupId": "yenmo.in",
     "name": "Ashutosh Purohit",
     "role": "Founder",
     "education": [],
@@ -649,7 +919,12 @@
       {
         "text": "Swiggy",
         "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -657,7 +932,12 @@
       {
         "text": "Passionate about providing the best financial solutions for Indians!",
         "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -680,11 +960,16 @@
       "officialContactUrl": "https://yenmo.in/",
       "xHandle": "@ashutoshpuro97",
       "xUrl": "https://twitter.com/ashutoshpuro97"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "yenmo-aryan-agarwal",
-    "startupId": "yenmo",
+    "id": "yenmo.in:aryan-agarwal",
+    "startupId": "yenmo.in",
     "name": "Aryan Agarwal",
     "role": "Founder",
     "education": [],
@@ -692,7 +977,12 @@
       {
         "text": "BrowserStack",
         "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -700,7 +990,12 @@
       {
         "text": "Finance and Tech enthusiast working towards empowering Indians with new and innovative credit solutions.",
         "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -723,11 +1018,16 @@
       "officialContactUrl": "https://yenmo.in/",
       "xHandle": "@AryanAg15",
       "xUrl": "https://twitter.com/AryanAg15"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "core-manik-aggarwal",
-    "startupId": "core",
+    "id": "getcore.me:manik-aggarwal",
+    "startupId": "getcore.me",
     "name": "Manik Aggarwal",
     "role": "Founder",
     "education": [],
@@ -735,12 +1035,22 @@
       {
         "text": "American Express",
         "sourceUrl": "https://www.ycombinator.com/companies/heysol",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Velocity",
         "sourceUrl": "https://www.ycombinator.com/companies/heysol",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -748,7 +1058,12 @@
       {
         "text": "Manik was a Senior Product Manager at Velocity.",
         "sourceUrl": "https://www.ycombinator.com/companies/heysol",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -769,11 +1084,16 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://getcore.me"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "core-manoj-koncha",
-    "startupId": "core",
+    "id": "getcore.me:manoj-koncha",
+    "startupId": "getcore.me",
     "name": "Manoj Koncha",
     "role": "Founder",
     "education": [],
@@ -781,7 +1101,12 @@
       {
         "text": "Velocity",
         "sourceUrl": "https://www.ycombinator.com/companies/heysol",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -789,7 +1114,12 @@
       {
         "text": "Manoj is an Engineering Leader with 7+ years of experience, successfully led data engineering and backend teams at Velocity…",
         "sourceUrl": "https://www.ycombinator.com/companies/heysol",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -810,25 +1140,40 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://getcore.me"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "drdroid-siddarth-jain",
-    "startupId": "drdroid",
+    "id": "drdroid.io:siddarth-jain",
+    "startupId": "drdroid.io",
     "name": "Siddarth Jain",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Accel",
         "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -836,7 +1181,12 @@
       {
         "text": "Co-Founder & CEO at Doctor Droid.",
         "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -852,11 +1202,16 @@
       "officialContactUrl": "https://drdroid.io/",
       "xHandle": "@TheBengaluruGuy",
       "xUrl": "https://twitter.com/TheBengaluruGuy"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "drdroid-dipesh-mittal",
-    "startupId": "drdroid",
+    "id": "drdroid.io:dipesh-mittal",
+    "startupId": "drdroid.io",
     "name": "Dipesh Mittal",
     "role": "Founder",
     "education": [],
@@ -864,7 +1219,12 @@
       {
         "text": "PayPal",
         "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -872,7 +1232,12 @@
       {
         "text": "Founder and architect of Doctor Droid, building on 10 years in software engineering across logistics (Shadowfax), healthcare (Labstreet) and…",
         "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -888,25 +1253,40 @@
       "officialContactUrl": "https://drdroid.io/",
       "xHandle": "@dipmetal",
       "xUrl": "https://twitter.com/dipmetal"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "coupl-kushagra-manglik",
-    "startupId": "coupl",
+    "id": "coupl.money:kushagra-manglik",
+    "startupId": "coupl.money",
     "name": "Kushagra Manglik",
     "role": "Founder/CEO",
     "education": [
       {
         "text": "IIT Kanpur",
         "sourceUrl": "https://www.ycombinator.com/companies/coupl",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "IBM",
         "sourceUrl": "https://www.ycombinator.com/companies/coupl",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -914,7 +1294,12 @@
       {
         "text": "Kushagra is the Co-Founder and CEO of Coupl.",
         "sourceUrl": "https://www.ycombinator.com/companies/coupl",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -935,18 +1320,28 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://coupl.money/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "craze-kabir-nagral",
-    "startupId": "craze",
+    "id": "craze.ai:kabir-nagral",
+    "startupId": "craze.ai",
     "name": "Kabir Nagral",
     "role": "Founder",
     "education": [
       {
         "text": "Harvard",
         "sourceUrl": "https://www.ycombinator.com/companies/craze",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -955,7 +1350,12 @@
       {
         "text": "Co-founder and CEO of Craze.",
         "sourceUrl": "https://www.ycombinator.com/companies/craze",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -979,18 +1379,28 @@
       "careersUrl": "https://jobs.ashbyhq.com/craze",
       "xHandle": "@kabirnagral",
       "xUrl": "https://twitter.com/kabirnagral"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "craze-deepit-patil",
-    "startupId": "craze",
+    "id": "craze.ai:deepit-patil",
+    "startupId": "craze.ai",
     "name": "Deepit Patil",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/craze",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -999,7 +1409,12 @@
       {
         "text": "Deepit Patil is the founder and CTO of Craze.",
         "sourceUrl": "https://www.ycombinator.com/companies/craze",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1023,30 +1438,50 @@
       "careersUrl": "https://jobs.ashbyhq.com/craze",
       "xHandle": "@deepit_patil",
       "xUrl": "https://twitter.com/deepit_patil"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "slidely-ai-apoorve-singhal",
-    "startupId": "slidely-ai",
+    "id": "slidely.ai:apoorve-singhal",
+    "startupId": "slidely.ai",
     "name": "Apoorve Singhal",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Kharagpur",
         "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Stanford",
         "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Adobe",
         "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -1054,7 +1489,12 @@
       {
         "text": "Apoorve is the co-founder and CEO of Slidely AI.",
         "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1077,11 +1517,16 @@
       "officialContactUrl": "https://slidely.ai/",
       "xHandle": "@sapoorve",
       "xUrl": "https://x.com/sapoorve"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "slidely-ai-nikhil-shah",
-    "startupId": "slidely-ai",
+    "id": "slidely.ai:nikhil-shah",
+    "startupId": "slidely.ai",
     "name": "Nikhil Shah",
     "role": "Founder",
     "education": [],
@@ -1089,7 +1534,12 @@
       {
         "text": "Amazon",
         "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -1097,7 +1547,12 @@
       {
         "text": "Nikhil Shah is the co-founder and CTO of Tersho.",
         "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1120,18 +1575,28 @@
       "officialContactUrl": "https://slidely.ai/",
       "xHandle": "@iamshnik",
       "xUrl": "https://twitter.com/iamshnik"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "peoplebox-ai-abhinav-chugh",
-    "startupId": "peoplebox-ai",
+    "id": "peoplebox.ai:abhinav-chugh",
+    "startupId": "peoplebox.ai",
     "name": "Abhinav Chugh",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -1139,14 +1604,24 @@
       {
         "text": "Previously co-founded VideoCrisp in Dublin - a cloud-based video creation platform recognised",
         "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "bioFacts": [
       {
         "text": "Abhinav is Co-Founder & CEO at Peoplebox.",
         "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1162,18 +1637,28 @@
       "officialContactUrl": "https://www.peoplebox.ai",
       "xHandle": "@abhichugh",
       "xUrl": "https://twitter.com/abhichugh"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "peoplebox-ai-alagu-m",
-    "startupId": "peoplebox-ai",
+    "id": "peoplebox.ai:alagu-m",
+    "startupId": "peoplebox.ai",
     "name": "Alagu M",
     "role": "Founder",
     "education": [
       {
         "text": "NIT Trichy",
         "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -1181,14 +1666,24 @@
       {
         "text": "Previously co-founded Askmile, India's popular online relationship counseling platform, and Markupwand (YCS22)",
         "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "bioFacts": [
       {
         "text": "Alagu is Co-Founder at Peoplebox.",
         "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1204,11 +1699,16 @@
       "officialContactUrl": "https://www.peoplebox.ai",
       "xHandle": "@alagu",
       "xUrl": "https://www.twitter.com/alagu"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "hiration-anish-raj-sikka",
-    "startupId": "hiration",
+    "id": "hiration.com:anish-raj-sikka",
+    "startupId": "hiration.com",
     "name": "Anish Raj Sikka",
     "role": "Founder",
     "education": [],
@@ -1216,7 +1716,12 @@
       {
         "text": "BCG",
         "sourceUrl": "https://www.ycombinator.com/companies/hiration",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -1224,7 +1729,12 @@
       {
         "text": "I went to IIT D & IIM C for their B.",
         "sourceUrl": "https://www.ycombinator.com/companies/hiration",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1247,11 +1757,16 @@
       "officialContactUrl": "https://www.hiration.com/",
       "xHandle": "@anishsikka",
       "xUrl": "https://twitter.com/anishsikka"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "karbon-card-pei-fu-hsieh",
-    "startupId": "karbon-card",
+    "id": "karboncard.com:pei-fu-hsieh",
+    "startupId": "karboncard.com",
     "name": "Pei-fu Hsieh",
     "role": "Founder",
     "education": [],
@@ -1259,7 +1774,12 @@
       {
         "text": "McKinsey",
         "sourceUrl": "https://www.ycombinator.com/companies/karbon-card",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -1267,7 +1787,12 @@
       {
         "text": "Pei-fu has over ten years of experience in PE/VC with Kleiner Perkins and 01VC.",
         "sourceUrl": "https://www.ycombinator.com/companies/karbon-card",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1288,11 +1813,16 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://www.karboncard.com/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "weekday-amit-singh",
-    "startupId": "weekday",
+    "id": "weekday.works:amit-singh",
+    "startupId": "weekday.works",
     "name": "Amit Singh",
     "role": "Founder",
     "education": [],
@@ -1302,7 +1832,12 @@
       {
         "text": "Building Weekday - an AI recruiter that runs outbound campaigns to find top talent.",
         "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1326,11 +1861,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/weekday/jobs",
       "xHandle": "@iamitsy",
       "xUrl": "https://twitter.com/iamitsy"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "weekday-chetan-dalal",
-    "startupId": "weekday",
+    "id": "weekday.works:chetan-dalal",
+    "startupId": "weekday.works",
     "name": "Chetan Dalal",
     "role": "Founder",
     "education": [],
@@ -1338,29 +1878,54 @@
       {
         "text": "Google",
         "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Goldman Sachs",
         "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "ShareChat",
         "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Nexus Venture Partners",
         "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [
       {
         "text": "Previously founded Memer (exited to ShareChat)",
         "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "bioFacts": [],
@@ -1385,11 +1950,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/weekday/jobs",
       "xHandle": "@chetan_dalal",
       "xUrl": "https://twitter.com/chetan_dalal"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "weekday-anubhav-malik",
-    "startupId": "weekday",
+    "id": "weekday.works:anubhav-malik",
+    "startupId": "weekday.works",
     "name": "Anubhav Malik",
     "role": "Founder",
     "education": [],
@@ -1397,7 +1967,12 @@
       {
         "text": "ShareChat",
         "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -1405,7 +1980,12 @@
       {
         "text": "Co-founder at Weekday (W21) building the best AI-powered candidate discovery engine Previously built tech at Unacademy, ShareChat and Memer (acq.",
         "sourceUrl": "https://www.ycombinator.com/companies/weekday",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1427,30 +2007,50 @@
     "contactChannels": {
       "officialContactUrl": "https://weekday.works",
       "careersUrl": "https://www.ycombinator.com/companies/weekday/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "cardboard-saksham-aggarwal",
-    "startupId": "cardboard",
+    "id": "cardboard.ai:saksham-aggarwal",
+    "startupId": "cardboard.ai",
     "name": "Saksham Aggarwal",
     "role": "Founder/CEO",
     "education": [
       {
         "text": "BITS Pilani",
         "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Sequoia",
         "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Coinbase",
         "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -1458,7 +2058,12 @@
       {
         "text": "Saksham Aggarwal is the founder of Cardboard (W26).",
         "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1475,11 +2080,16 @@
       "careersUrl": "https://jobs.ashbyhq.com/cardboard",
       "xHandle": "@sxmawl",
       "xUrl": "https://x.com/sxmawl"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "cardboard-ishan-sharma",
-    "startupId": "cardboard",
+    "id": "cardboard.ai:ishan-sharma",
+    "startupId": "cardboard.ai",
     "name": "Ishan Sharma",
     "role": "Founder/CTO",
     "education": [],
@@ -1489,7 +2099,12 @@
       {
         "text": "Ishan Sharma is the founder of Cardboard (W26).",
         "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1506,11 +2121,16 @@
       "careersUrl": "https://jobs.ashbyhq.com/cardboard",
       "xHandle": "@ishandeveloper",
       "xUrl": "https://x.com/ishandeveloper"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "lab0-onkar-borade",
-    "startupId": "lab0",
+    "id": "lab0.ai:onkar-borade",
+    "startupId": "lab0.ai",
     "name": "Onkar Borade",
     "role": "Founder/CEO",
     "education": [],
@@ -1520,7 +2140,12 @@
       {
         "text": "Lab0 | IITB CSE | Rebuilding the services industry through a Productized Approach",
         "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1537,18 +2162,28 @@
       "careersUrl": "https://www.ycombinator.com/companies/lab0/jobs",
       "xHandle": "@onkar_borade_10",
       "xUrl": "https://x.com/onkar_borade_10"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "lab0-lakshya-gupta",
-    "startupId": "lab0",
+    "id": "lab0.ai:lakshya-gupta",
+    "startupId": "lab0.ai",
     "name": "Lakshya Gupta",
     "role": "Founder/CTO",
     "education": [
       {
         "text": "IIT Bombay",
         "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -1557,7 +2192,12 @@
       {
         "text": "Co-founder & CTO at Lab0 (YC P26), building the agent harness for ERP implementations.",
         "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1574,18 +2214,28 @@
       "careersUrl": "https://www.ycombinator.com/companies/lab0/jobs",
       "xHandle": "@tokenaware",
       "xUrl": "https://x.com/tokenaware"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "lab0-sujay-srivastava",
-    "startupId": "lab0",
+    "id": "lab0.ai:sujay-srivastava",
+    "startupId": "lab0.ai",
     "name": "Sujay Srivastava",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Madras",
         "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -1594,7 +2244,12 @@
       {
         "text": "Striving towards 0-day Enterprise software Implementation with Lab0 (YC P26) IIT Madras Quantum Computing grad",
         "sourceUrl": "https://www.ycombinator.com/companies/lab0",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1611,11 +2266,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/lab0/jobs",
       "xHandle": "@SujaySriv",
       "xUrl": "https://x.com/SujaySriv"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "clueso-akash-anand",
-    "startupId": "clueso",
+    "id": "clueso.io:akash-anand",
+    "startupId": "clueso.io",
     "name": "Akash Anand",
     "role": "Founder",
     "education": [],
@@ -1625,7 +2285,12 @@
       {
         "text": "Co-founder & CEO at Clueso.",
         "sourceUrl": "https://www.ycombinator.com/companies/clueso",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1656,18 +2321,28 @@
       "careersUrl": "https://jobs.ashbyhq.com/clueso",
       "xHandle": "@realAkashAnand",
       "xUrl": "https://twitter.com/realAkashAnand"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "clueso-neel-balar",
-    "startupId": "clueso",
+    "id": "clueso.io:neel-balar",
+    "startupId": "clueso.io",
     "name": "Neel Balar",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Madras",
         "sourceUrl": "https://www.ycombinator.com/companies/clueso",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -1676,7 +2351,12 @@
       {
         "text": "Neel is Neel, CBO at Clueso.",
         "sourceUrl": "https://www.ycombinator.com/companies/clueso",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1707,25 +2387,40 @@
       "careersUrl": "https://jobs.ashbyhq.com/clueso",
       "xHandle": "@BalarNeel",
       "xUrl": "https://twitter.com/BalarNeel"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "clueso-prajwal-prakash",
-    "startupId": "clueso",
+    "id": "clueso.io:prajwal-prakash",
+    "startupId": "clueso.io",
     "name": "Prajwal Prakash",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Madras",
         "sourceUrl": "https://www.ycombinator.com/companies/clueso",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Adobe",
         "sourceUrl": "https://www.ycombinator.com/companies/clueso",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -1733,7 +2428,12 @@
       {
         "text": "Prajwal is Prajwal, co-founder at CTO at Clueso.",
         "sourceUrl": "https://www.ycombinator.com/companies/clueso",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1762,11 +2462,16 @@
     "contactChannels": {
       "officialContactUrl": "https://clueso.io",
       "careersUrl": "https://jobs.ashbyhq.com/clueso"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "bolna-ai-maitreya-wagh",
-    "startupId": "bolna-ai",
+    "id": "bolna.ai:maitreya-wagh",
+    "startupId": "bolna.ai",
     "name": "Maitreya Wagh",
     "role": "Founder/CEO",
     "education": [],
@@ -1776,7 +2481,12 @@
       {
         "text": "Engineer turned Consultant turned AI Founder.",
         "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1807,11 +2517,16 @@
       "careersUrl": "https://jobs.ashbyhq.com/bolna",
       "xHandle": "@maitreya_wagh",
       "xUrl": "https://x.com/maitreya_wagh"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "bolna-ai-prateek-sachan",
-    "startupId": "bolna-ai",
+    "id": "bolna.ai:prateek-sachan",
+    "startupId": "bolna.ai",
     "name": "Prateek Sachan",
     "role": "Founder/CTO",
     "education": [],
@@ -1819,27 +2534,52 @@
       {
         "text": "Atlassian",
         "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Zomato",
         "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "BrowserStack",
         "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Tata 1mg",
         "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "1mg",
         "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -1847,7 +2587,12 @@
       {
         "text": "Building the Voice API infrastructure platform for India.",
         "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -1878,11 +2623,16 @@
       "careersUrl": "https://jobs.ashbyhq.com/bolna",
       "xHandle": "@xan_ps",
       "xUrl": "https://x.com/xan_ps"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "cashfree-payments-akash-sinha",
-    "startupId": "cashfree-payments",
+    "id": "cashfree.com:akash-sinha",
+    "startupId": "cashfree.com",
     "name": "Akash Sinha",
     "role": "Founder",
     "education": [],
@@ -1890,7 +2640,12 @@
       {
         "text": "Cashfree",
         "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -1914,11 +2669,16 @@
     "contactChannels": {
       "officialContactUrl": "https://www.cashfree.com/",
       "careersUrl": "https://www.ycombinator.com/companies/cashfree-payments/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "cashfree-payments-reeju-datta",
-    "startupId": "cashfree-payments",
+    "id": "cashfree.com:reeju-datta",
+    "startupId": "cashfree.com",
     "name": "Reeju Datta",
     "role": "Founder",
     "education": [],
@@ -1944,11 +2704,16 @@
     "contactChannels": {
       "officialContactUrl": "https://www.cashfree.com/",
       "careersUrl": "https://www.ycombinator.com/companies/cashfree-payments/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "waybill-rishi-laddha",
-    "startupId": "waybill",
+    "id": "waybill.to:rishi-laddha",
+    "startupId": "waybill.to",
     "name": "Rishi Laddha",
     "role": "Founder/CEO",
     "education": [],
@@ -1956,7 +2721,12 @@
       {
         "text": "Zomato",
         "sourceUrl": "https://www.ycombinator.com/companies/waybill",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -1972,11 +2742,16 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://www.waybill.to/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "waybill-tushar-goyal",
-    "startupId": "waybill",
+    "id": "waybill.to:tushar-goyal",
+    "startupId": "waybill.to",
     "name": "Tushar Goyal",
     "role": "Founder/CTO",
     "education": [],
@@ -1996,18 +2771,28 @@
       "officialContactUrl": "https://www.waybill.to/",
       "xHandle": "@thetushargoyal",
       "xUrl": "https://x.com/thetushargoyal"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "result-aaryan-kushwah",
-    "startupId": "result",
+    "id": "result.dev:aaryan-kushwah",
+    "startupId": "result.dev",
     "name": "Aaryan Kushwah",
     "role": "Founder/CEO",
     "education": [
       {
         "text": "Georgia Tech",
         "sourceUrl": "https://www.ycombinator.com/companies/result",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -2016,7 +2801,12 @@
       {
         "text": "18, CEO @ Result (P26).",
         "sourceUrl": "https://www.ycombinator.com/companies/result",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2032,11 +2822,16 @@
       "officialContactUrl": "https://result.dev/",
       "xHandle": "@kushwah_aaryan",
       "xUrl": "https://x.com/kushwah_aaryan"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "result-savio-martin",
-    "startupId": "result",
+    "id": "result.dev:savio-martin",
+    "startupId": "result.dev",
     "name": "Savio Martin",
     "role": "Founder/CTO",
     "education": [],
@@ -2046,7 +2841,12 @@
       {
         "text": "19, Co-founder & CTO, Result.",
         "sourceUrl": "https://www.ycombinator.com/companies/result",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2062,11 +2862,16 @@
       "officialContactUrl": "https://result.dev/",
       "xHandle": "@saviomartin7",
       "xUrl": "https://x.com/saviomartin7"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "rowboat-labs-arjun-maheswaran",
-    "startupId": "rowboat-labs",
+    "id": "rowboatlabs.com:arjun-maheswaran",
+    "startupId": "rowboatlabs.com",
     "name": "Arjun Maheswaran",
     "role": "Founder/CEO",
     "education": [],
@@ -2074,19 +2879,34 @@
       {
         "text": "Twitter",
         "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Coinbase",
         "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [
       {
         "text": "Previously co-founded Agara AI (acquired by Coinbase)",
         "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "bioFacts": [],
@@ -2103,11 +2923,16 @@
       "officialContactUrl": "https://www.rowboatlabs.com",
       "xHandle": "@segmenta",
       "xUrl": "https://twitter.com/segmenta"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "rowboat-labs-ramnique-singh",
-    "startupId": "rowboat-labs",
+    "id": "rowboatlabs.com:ramnique-singh",
+    "startupId": "rowboatlabs.com",
     "name": "Ramnique Singh",
     "role": "Founder",
     "education": [],
@@ -2125,11 +2950,16 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://www.rowboatlabs.com"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "floworks-sarthak-shrivastava",
-    "startupId": "floworks",
+    "id": "floworks.ai:sarthak-shrivastava",
+    "startupId": "floworks.ai",
     "name": "Sarthak Shrivastava",
     "role": "Founder",
     "education": [],
@@ -2139,7 +2969,12 @@
       {
         "text": "An 2X entrepreneur and problem solver with experience in the e-commerce, logistics, and financial services industries of India, Singapore,…",
         "sourceUrl": "https://www.ycombinator.com/companies/floworks",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2155,25 +2990,40 @@
       "officialContactUrl": "https://floworks.ai/",
       "xHandle": "@sarthaks92",
       "xUrl": "https://twitter.com/sarthaks92"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "floworks-sudipta-biswas",
-    "startupId": "floworks",
+    "id": "floworks.ai:sudipta-biswas",
+    "startupId": "floworks.ai",
     "name": "Sudipta Biswas",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Kgp",
         "sourceUrl": "https://www.ycombinator.com/companies/floworks",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Goldman Sachs",
         "sourceUrl": "https://www.ycombinator.com/companies/floworks",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2181,7 +3031,12 @@
       {
         "text": "Sudipta is a startup junkie, who loves to build stuffs.",
         "sourceUrl": "https://www.ycombinator.com/companies/floworks",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2195,11 +3050,16 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://floworks.ai/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "100x-shardul-lavekar",
-    "startupId": "100x",
+    "id": "100x.bot:shardul-lavekar",
+    "startupId": "100x.bot",
     "name": "Shardul Lavekar",
     "role": "Founder",
     "education": [],
@@ -2207,7 +3067,12 @@
       {
         "text": "Airtel",
         "sourceUrl": "https://www.ycombinator.com/companies/100x",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2215,7 +3080,12 @@
       {
         "text": "Shardul Lavekar is the founder of 100x.Bot, a no-code platform for AI automation.",
         "sourceUrl": "https://www.ycombinator.com/companies/100x",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2238,11 +3108,16 @@
       "officialContactUrl": "https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122",
       "xHandle": "@shardullavekar",
       "xUrl": "https://twitter.com/shardullavekar"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "100x-parth-mudgal",
-    "startupId": "100x",
+    "id": "100x.bot:parth-mudgal",
+    "startupId": "100x.bot",
     "name": "Parth Mudgal",
     "role": "Founder",
     "education": [],
@@ -2252,7 +3127,12 @@
       {
         "text": "Co-Founder of 100x, a Y Combinator-backed company creating AI-powered browser automation tools that help professionals save hours of manual…",
         "sourceUrl": "https://www.ycombinator.com/companies/100x",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2275,11 +3155,16 @@
       "officialContactUrl": "https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122",
       "xHandle": "@phparth",
       "xUrl": "https://twitter.com/phparth"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "cone-jahangir-mohammed",
-    "startupId": "cone",
+    "id": "getcone.io:jahangir-mohammed",
+    "startupId": "getcone.io",
     "name": "Jahangir Mohammed",
     "role": "Founder",
     "education": [],
@@ -2289,7 +3174,12 @@
       {
         "text": "Jahangir is the co-founder of Cone.",
         "sourceUrl": "https://www.ycombinator.com/companies/cone",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2310,18 +3200,28 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://www.getcone.io"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "cone-bharath-kumar-reddy",
-    "startupId": "cone",
+    "id": "getcone.io:bharath-kumar-reddy",
+    "startupId": "getcone.io",
     "name": "Bharath Kumar Reddy",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Madras",
         "sourceUrl": "https://www.ycombinator.com/companies/cone",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -2330,7 +3230,12 @@
       {
         "text": "Bharath is the co-founder of Cone.",
         "sourceUrl": "https://www.ycombinator.com/companies/cone",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2353,18 +3258,28 @@
       "officialContactUrl": "https://www.getcone.io",
       "xHandle": "@sunnylbk",
       "xUrl": "https://twitter.com/sunnylbk"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "fieldproxy-swaroop-vijayakumar",
-    "startupId": "fieldproxy",
+    "id": "fieldproxy.ai:swaroop-vijayakumar",
+    "startupId": "fieldproxy.ai",
     "name": "Swaroop Vijayakumar",
     "role": "Founder",
     "education": [
       {
         "text": "IIM Kozhikode",
         "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -2373,7 +3288,12 @@
       {
         "text": "2x enterpreneur, love solving problems for customers, IIM Kozhikode",
         "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2396,11 +3316,16 @@
       "officialContactUrl": "http://fieldproxy.ai/",
       "xHandle": "@swaroop_vij",
       "xUrl": "https://twitter.com/swaroop_vij"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "fieldproxy-balakrishna-balasubramanian",
-    "startupId": "fieldproxy",
+    "id": "fieldproxy.ai:balakrishna-balasubramanian",
+    "startupId": "fieldproxy.ai",
     "name": "Balakrishna Balasubramanian",
     "role": "Founder",
     "education": [],
@@ -2410,7 +3335,12 @@
       {
         "text": "Worked across a variety of roles in software development, as expected of a tech co-founder.",
         "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2431,11 +3361,16 @@
     ],
     "contactChannels": {
       "officialContactUrl": "http://fieldproxy.ai/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "koshex-akash-agrawal",
-    "startupId": "koshex",
+    "id": "koshex.com:akash-agrawal",
+    "startupId": "koshex.com",
     "name": "Akash Agrawal",
     "role": "Founder",
     "education": [],
@@ -2443,7 +3378,12 @@
       {
         "text": "Ola",
         "sourceUrl": "https://www.ycombinator.com/companies/koshex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2451,7 +3391,12 @@
       {
         "text": "Ola, Capital Float, Rothschild & UBS Investment Bank",
         "sourceUrl": "https://www.ycombinator.com/companies/koshex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2474,11 +3419,16 @@
       "officialContactUrl": "https://www.koshex.com",
       "xHandle": "@aka1291",
       "xUrl": "https://twitter.com/aka1291"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "koshex-komal-kumar-gupta",
-    "startupId": "koshex",
+    "id": "koshex.com:komal-kumar-gupta",
+    "startupId": "koshex.com",
     "name": "Komal Kumar Gupta",
     "role": "Founder",
     "education": [],
@@ -2488,7 +3438,12 @@
       {
         "text": "Interest: Mathematics, Binary, Data, Non-Fictions & Philosophy.",
         "sourceUrl": "https://www.ycombinator.com/companies/koshex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2511,11 +3466,16 @@
       "officialContactUrl": "https://www.koshex.com",
       "xHandle": "@ImkomalKGupta",
       "xUrl": "https://twitter.com/ImkomalKGupta"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "spark-studio-anushree-goenka",
-    "startupId": "spark-studio",
+    "id": "sparkstudio.co:anushree-goenka",
+    "startupId": "sparkstudio.co",
     "name": "Anushree Goenka",
     "role": "Founder",
     "education": [],
@@ -2523,7 +3483,12 @@
       {
         "text": "Swiggy",
         "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2531,7 +3496,12 @@
       {
         "text": "CoFounder and CEO, Spark Studio.",
         "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2554,11 +3524,16 @@
       "officialContactUrl": "https://sparkstudio.co",
       "xHandle": "@goenkaanushree",
       "xUrl": "https://twitter.com/goenkaanushree"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "spark-studio-namita-goel",
-    "startupId": "spark-studio",
+    "id": "sparkstudio.co:namita-goel",
+    "startupId": "sparkstudio.co",
     "name": "Namita Goel",
     "role": "Founder",
     "education": [],
@@ -2568,7 +3543,12 @@
       {
         "text": "Namita is 12+ yrs of work experience, with a decade of it in education and ed-tech.",
         "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2591,25 +3571,40 @@
       "officialContactUrl": "https://sparkstudio.co",
       "xHandle": "@Namita_Goel",
       "xUrl": "https://twitter.com/Namita_Goel"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "spark-studio-kaustubh-khade",
-    "startupId": "spark-studio",
+    "id": "sparkstudio.co:kaustubh-khade",
+    "startupId": "sparkstudio.co",
     "name": "Kaustubh Khade",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "AVP",
         "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2634,11 +3629,16 @@
       "officialContactUrl": "https://sparkstudio.co",
       "xHandle": "@kaustubhkhade",
       "xUrl": "https://twitter.com/kaustubhkhade"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "spark-studio-jyothika-sahajanandan",
-    "startupId": "spark-studio",
+    "id": "sparkstudio.co:jyothika-sahajanandan",
+    "startupId": "sparkstudio.co",
     "name": "Jyothika Sahajanandan",
     "role": "Founder",
     "education": [],
@@ -2648,7 +3648,12 @@
       {
         "text": "Jyothika is a software engineer with 10 years of experience building products at companies like Zynga, Housing and BYJU'S.",
         "sourceUrl": "https://www.ycombinator.com/companies/spark-studio",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2669,11 +3674,16 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://sparkstudio.co"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "statiq-akshit-bansal",
-    "startupId": "statiq",
+    "id": "statiq.in:akshit-bansal",
+    "startupId": "statiq.in",
     "name": "Akshit Bansal",
     "role": "Founder",
     "education": [],
@@ -2683,7 +3693,12 @@
       {
         "text": "Akshit is an Electrical engineer by education , conservationist by heart.",
         "sourceUrl": "https://www.ycombinator.com/companies/statiq",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2704,11 +3719,16 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://statiq.in/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "statiq-raghav-arora",
-    "startupId": "statiq",
+    "id": "statiq.in:raghav-arora",
+    "startupId": "statiq.in",
     "name": "Raghav Arora",
     "role": "Founder",
     "education": [],
@@ -2716,7 +3736,12 @@
       {
         "text": "Wipro",
         "sourceUrl": "https://www.ycombinator.com/companies/statiq",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2724,7 +3749,12 @@
       {
         "text": "Raghav is been a data scientist with Wipro before being the CTO of Statiq.",
         "sourceUrl": "https://www.ycombinator.com/companies/statiq",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [
@@ -2745,18 +3775,28 @@
     ],
     "contactChannels": {
       "officialContactUrl": "https://statiq.in/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "enerjazz-ravi-bharihoke",
-    "startupId": "enerjazz",
+    "id": "enerjazz.tech:ravi-bharihoke",
+    "startupId": "enerjazz.tech",
     "name": "Ravi Bharihoke",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Kharagpur",
         "sourceUrl": "https://www.ycombinator.com/companies/enerjazz",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -2765,25 +3805,40 @@
       {
         "text": "While working as an analyst covering renewable energy developments at Shell, Ravi came to the conclusion that anything that…",
         "sourceUrl": "https://www.ycombinator.com/companies/enerjazz",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://www.enerjazz.tech/",
       "careersUrl": "https://www.ycombinator.com/companies/enerjazz/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "frontpage-avijit-sharma",
-    "startupId": "frontpage",
+    "id": "front.page:avijit-sharma",
+    "startupId": "front.page",
     "name": "Avijit Sharma",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -2793,18 +3848,28 @@
     "contactChannels": {
       "officialContactUrl": "https://front.page",
       "careersUrl": "https://www.ycombinator.com/companies/frontpage/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "codingal-vivek-prakash",
-    "startupId": "codingal",
+    "id": "codingal.com:vivek-prakash",
+    "startupId": "codingal.com",
     "name": "Vivek Prakash",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Roorkee",
         "sourceUrl": "https://www.ycombinator.com/companies/codingal",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -2816,11 +3881,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/codingal/jobs",
       "xHandle": "@vivekprakash",
       "xUrl": "https://twitter.com/vivekprakash"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "codingal-satyam-baranwal",
-    "startupId": "codingal",
+    "id": "codingal.com:satyam-baranwal",
+    "startupId": "codingal.com",
     "name": "Satyam Baranwal",
     "role": "Founder",
     "education": [],
@@ -2828,7 +3898,12 @@
       {
         "text": "Reliance",
         "sourceUrl": "https://www.ycombinator.com/companies/codingal",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2836,7 +3911,12 @@
       {
         "text": "Satyam has a professional exp.",
         "sourceUrl": "https://www.ycombinator.com/companies/codingal",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -2845,11 +3925,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/codingal/jobs",
       "xHandle": "@satyambaranwal",
       "xUrl": "https://twitter.com/satyambaranwal"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "swadesh-prateek-swain",
-    "startupId": "swadesh",
+    "id": "swadesh.co:prateek-swain",
+    "startupId": "swadesh.co",
     "name": "Prateek Swain",
     "role": "Founder",
     "education": [],
@@ -2857,17 +3942,32 @@
       {
         "text": "Microsoft",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Reactive Robotics",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Westbridge Capital",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2875,7 +3975,12 @@
       {
         "text": "Building the US Bank for the Indian diaspora at Swadesh.",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -2884,11 +3989,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/swadesh/jobs",
       "xHandle": "@prateekswain22",
       "xUrl": "https://twitter.com/prateekswain22"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "infinity-sourav-choraria",
-    "startupId": "infinity",
+    "id": "infinityapp.in:sourav-choraria",
+    "startupId": "infinityapp.in",
     "name": "Sourav Choraria",
     "role": "Founder/CEO",
     "education": [],
@@ -2896,17 +4006,32 @@
       {
         "text": "Paytm",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Paytm Money",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "India's largest wealth management platform",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2914,18 +4039,28 @@
       {
         "text": "Sourav is the founder & CEO of Infinity, a business banking platform for cross-border SMBs.",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://www.infinityapp.in/",
       "careersUrl": "https://www.ycombinator.com/companies/infinity/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "infinity-sidharth-choraria",
-    "startupId": "infinity",
+    "id": "infinityapp.in:sidharth-choraria",
+    "startupId": "infinityapp.in",
     "name": "Sidharth Choraria",
     "role": "Founder/CTO",
     "education": [],
@@ -2933,17 +4068,32 @@
       {
         "text": "Google",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Amazon",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Paytm",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2951,7 +4101,12 @@
       {
         "text": "Was previously an Amazon engineer and PM working on Appstore.",
         "sourceUrl": "https://www.ycombinator.com/companies/infinity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -2960,11 +4115,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/infinity/jobs",
       "xHandle": "@sidharth9932",
       "xUrl": "https://twitter.com/sidharth9932"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "vahan-madhav-krishna",
-    "startupId": "vahan",
+    "id": "vahan.ai:madhav-krishna",
+    "startupId": "vahan.ai",
     "name": "Madhav Krishna",
     "role": "Founder",
     "education": [],
@@ -2972,7 +4132,12 @@
       {
         "text": "Airtel",
         "sourceUrl": "https://www.ycombinator.com/companies/vahan",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -2980,25 +4145,40 @@
       {
         "text": "With a background in AI and Machine Learning, Madhav is passionate about using technology to create large scale impact.",
         "sourceUrl": "https://www.ycombinator.com/companies/vahan",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://vahan.ai",
       "careersUrl": "https://www.ycombinator.com/companies/vahan/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "kailash-labs-shubham-sharma",
-    "startupId": "kailash-labs",
+    "id": "kailashlabs.com:shubham-sharma",
+    "startupId": "kailashlabs.com",
     "name": "shubham sharma",
     "role": "Founder/CEO",
     "education": [
       {
         "text": "IIT Bombay",
         "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3009,11 +4189,16 @@
       "officialContactUrl": "https://www.kailashlabs.com/",
       "xHandle": "@happyypablo?s=11",
       "xUrl": "https://x.com/happyypablo?s=11"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "redapto-anirudh-pupneja",
-    "startupId": "redapto",
+    "id": "redapto.com:anirudh-pupneja",
+    "startupId": "redapto.com",
     "name": "Anirudh Pupneja",
     "role": "Founder/CTO",
     "education": [],
@@ -3021,7 +4206,12 @@
       {
         "text": "Coinbase",
         "sourceUrl": "https://www.ycombinator.com/companies/redapto",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3029,7 +4219,12 @@
       {
         "text": "CEO @ Redapto (YC F25).",
         "sourceUrl": "https://www.ycombinator.com/companies/redapto",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3037,11 +4232,16 @@
       "officialContactUrl": "https://www.redapto.com/",
       "xHandle": "@AnirudhPupneja",
       "xUrl": "https://x.com/AnirudhPupneja"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "solari-ai-sahil-sinha",
-    "startupId": "solari-ai",
+    "id": "usesolari.ai:sahil-sinha",
+    "startupId": "usesolari.ai",
     "name": "Sahil Sinha",
     "role": "Founder/CEO",
     "education": [],
@@ -3049,7 +4249,12 @@
       {
         "text": "Intuit",
         "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3057,7 +4262,12 @@
       {
         "text": "Grew up between India and the UK.",
         "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3065,30 +4275,50 @@
       "officialContactUrl": "https://www.usesolari.ai/",
       "xHandle": "@Sahils2nd",
       "xUrl": "https://x.com/Sahils2nd"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ethosx-deepanshu",
-    "startupId": "ethosx",
+    "id": "ethosx.finance:deepanshu-",
+    "startupId": "ethosx.finance",
     "name": "Deepanshu .",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Kharagpur",
         "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "IIM Calcutta",
         "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "JP Morgan",
         "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3096,7 +4326,12 @@
       {
         "text": "Deepanshu is Co-founder and CEO of EthosX.",
         "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3104,18 +4339,28 @@
       "officialContactUrl": "https://www.ethosx.finance/",
       "xHandle": "@deepanshuiitkgp",
       "xUrl": "https://twitter.com/deepanshuiitkgp"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ethosx-smit-patoliya",
-    "startupId": "ethosx",
+    "id": "ethosx.finance:smit-patoliya",
+    "startupId": "ethosx.finance",
     "name": "Smit Patoliya",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Madras",
         "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3126,18 +4371,28 @@
       "officialContactUrl": "https://www.ethosx.finance/",
       "xHandle": "@Smit_Patoliya",
       "xUrl": "https://twitter.com/Smit_Patoliya"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "recordbook-abhishek-choudhary",
-    "startupId": "recordbook",
+    "id": "google.com:abhishek-choudhary",
+    "startupId": "google.com",
     "name": "Abhishek Choudhary",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Kanpur",
         "sourceUrl": "https://www.ycombinator.com/companies/recordbook",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3146,7 +4401,12 @@
       {
         "text": "Building for SMBs in emerging markets, Passionate about SaaS & Marketplaces.",
         "sourceUrl": "https://www.ycombinator.com/companies/recordbook",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3154,18 +4414,28 @@
       "officialContactUrl": "https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp",
       "xHandle": "@abhikuiitk",
       "xUrl": "https://twitter.com/abhikuiitk"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "docvita-anmol-arora",
-    "startupId": "docvita",
+    "id": "docvita.com:anmol-arora",
+    "startupId": "docvita.com",
     "name": "Anmol Arora",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Indore",
         "sourceUrl": "https://www.ycombinator.com/companies/docvita",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3174,7 +4444,12 @@
       {
         "text": "Anmol is currently CEO at DocVita, a telehealth platform to consult doctors & therapists on Zoom, Meet, WhatsApp.",
         "sourceUrl": "https://www.ycombinator.com/companies/docvita",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3182,18 +4457,28 @@
       "officialContactUrl": "https://docvita.com",
       "xHandle": "@anmolarora6699",
       "xUrl": "https://twitter.com/anmolarora6699"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "docvita-vikram-patel",
-    "startupId": "docvita",
+    "id": "docvita.com:vikram-patel",
+    "startupId": "docvita.com",
     "name": "Vikram Patel",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Indore",
         "sourceUrl": "https://www.ycombinator.com/companies/docvita",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3202,7 +4487,12 @@
       {
         "text": "Vikram is currently CTO at DocVita, a telehealth platform to consult doctors & therapists on Zoom, Meet, WhatsApp.",
         "sourceUrl": "https://www.ycombinator.com/companies/docvita",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3210,11 +4500,16 @@
       "officialContactUrl": "https://docvita.com",
       "xHandle": "@vikramdpatel95",
       "xUrl": "https://twitter.com/vikramdpatel95"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "ivy-homes-pritam-thakur",
-    "startupId": "ivy-homes",
+    "id": "ivy.homes:pritam-thakur",
+    "startupId": "ivy.homes",
     "name": "Pritam Thakur",
     "role": "Founder",
     "education": [],
@@ -3222,7 +4517,12 @@
       {
         "text": "ShareChat",
         "sourceUrl": "https://www.ycombinator.com/companies/ivy-homes",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3230,24 +4530,39 @@
       {
         "text": "Prior to Ivy Homes, I was the Director of Content Operations at ShareChat.",
         "sourceUrl": "https://www.ycombinator.com/companies/ivy-homes",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://ivy.homes"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "zealth-monika-mehta",
-    "startupId": "zealth",
+    "id": "zealth-ai.com:monika-mehta",
+    "startupId": "zealth-ai.com",
     "name": "Monika Mehta",
     "role": "Founder",
     "education": [
       {
         "text": "NUS",
         "sourceUrl": "https://www.ycombinator.com/companies/zealth",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3256,18 +4571,28 @@
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://zealth-ai.com/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "zealth-dheeraj-mundhra",
-    "startupId": "zealth",
+    "id": "zealth-ai.com:dheeraj-mundhra",
+    "startupId": "zealth-ai.com",
     "name": "Dheeraj Mundhra",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Kharagpur",
         "sourceUrl": "https://www.ycombinator.com/companies/zealth",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3276,29 +4601,49 @@
       {
         "text": "Building Zealth - Software for remote monitoring of cancer patients.",
         "sourceUrl": "https://www.ycombinator.com/companies/zealth",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://zealth-ai.com/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "bimaplan-vikul-goyal",
-    "startupId": "bimaplan",
+    "id": "bimaplan.co:vikul-goyal",
+    "startupId": "bimaplan.co",
     "name": "Vikul Goyal",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Guwahati",
         "sourceUrl": "https://www.ycombinator.com/companies/bimaplan",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Harvard",
         "sourceUrl": "https://www.ycombinator.com/companies/bimaplan",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3307,7 +4652,12 @@
       {
         "text": "Vikul is the founder of Bimaplan which is building an affordable insurance platform for the next billion Indians.",
         "sourceUrl": "https://www.ycombinator.com/companies/bimaplan",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3315,18 +4665,28 @@
       "officialContactUrl": "https://www.bimaplan.co",
       "xHandle": "@GoyalVikul",
       "xUrl": "https://twitter.com/GoyalVikul"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "swadesi-way-shubham-bansal",
-    "startupId": "swadesi-way",
+    "id": "swadesiway.com:shubham-bansal",
+    "startupId": "swadesiway.com",
     "name": "Shubham Bansal",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesi-way",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3335,24 +4695,39 @@
       {
         "text": "Co-founder at Leap Club, IIT Delhi & EPFL alumni",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesi-way",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://swadesiway.com/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "swadesi-way-divish-gupta",
-    "startupId": "swadesi-way",
+    "id": "swadesiway.com:divish-gupta",
+    "startupId": "swadesiway.com",
     "name": "Divish Gupta",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/swadesi-way",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3361,18 +4736,28 @@
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://swadesiway.com/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "farmako-healthcare-aman-bhandula",
-    "startupId": "farmako-healthcare",
+    "id": "farmako.ai:aman-bhandula",
+    "startupId": "farmako.ai",
     "name": "Aman Bhandula",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Roorkee",
         "sourceUrl": "https://www.ycombinator.com/companies/farmako-healthcare",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3381,7 +4766,12 @@
       {
         "text": "Aman is the founder & CEO of Farmako.",
         "sourceUrl": "https://www.ycombinator.com/companies/farmako-healthcare",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3389,25 +4779,40 @@
       "officialContactUrl": "https://farmako.ai",
       "xHandle": "@AmanBhandula2",
       "xUrl": "https://twitter.com/AmanBhandula2"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "kosh-sahil-bansal",
-    "startupId": "kosh",
+    "id": "getkosh.com:sahil-bansal",
+    "startupId": "getkosh.com",
     "name": "Sahil Bansal",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/kosh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Goldman Sachs",
         "sourceUrl": "https://www.ycombinator.com/companies/kosh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3415,30 +4820,50 @@
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://getkosh.com"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "kosh-aayush-goel",
-    "startupId": "kosh",
+    "id": "getkosh.com:aayush-goel",
+    "startupId": "getkosh.com",
     "name": "Aayush Goel",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Delhi",
         "sourceUrl": "https://www.ycombinator.com/companies/kosh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Goldman Sachs",
         "sourceUrl": "https://www.ycombinator.com/companies/kosh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Goldman",
         "sourceUrl": "https://www.ycombinator.com/companies/kosh",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3446,36 +4871,61 @@
       {
         "text": "Trying to scale myself as a leader as Kosh scales.",
         "sourceUrl": "https://www.ycombinator.com/companies/kosh",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://getkosh.com"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "dost-education-sneha-sheth",
-    "startupId": "dost-education",
+    "id": "dosteducation.com:sneha-sheth",
+    "startupId": "dosteducation.com",
     "name": "Sneha Sheth",
     "role": "Founder/CEO",
     "education": [
       {
         "text": "UC Berkeley",
         "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Berkeley",
         "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Goldman Sachs",
         "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3483,7 +4933,12 @@
       {
         "text": "Sneha is passionate about using entrepreneurship to solve educational inequality in the world.",
         "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3491,35 +4946,60 @@
       "officialContactUrl": "http://www.dosteducation.com/",
       "xHandle": "@snehaksheth",
       "xUrl": "https://twitter.com/snehaksheth"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "dost-education-sindhuja-jeyabal",
-    "startupId": "dost-education",
+    "id": "dosteducation.com:sindhuja-jeyabal",
+    "startupId": "dosteducation.com",
     "name": "Sindhuja Jeyabal",
     "role": "Founder",
     "education": [
       {
         "text": "UC Berkeley",
         "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Berkeley",
         "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Adobe",
         "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Samsung",
         "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3527,7 +5007,12 @@
       {
         "text": "Sindhuja has expertise building digital learning experiences and is passionate about making quality education accessible to everyone.",
         "sourceUrl": "https://www.ycombinator.com/companies/dost-education",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3535,11 +5020,16 @@
       "officialContactUrl": "http://www.dosteducation.com/",
       "xHandle": "@sindhujajeyabal",
       "xUrl": "https://twitter.com/sindhujajeyabal"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "superkalam-vimal-singh-rathore",
-    "startupId": "superkalam",
+    "id": "superkalam.com:vimal-singh-rathore",
+    "startupId": "superkalam.com",
     "name": "Vimal Singh Rathore",
     "role": "Founder",
     "education": [],
@@ -3549,7 +5039,12 @@
       {
         "text": "Founder & CEO, SuperKalam, previously bootstrapped coursavy to a multi-million exit, founding team member & growth leader at unacademy,",
         "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3558,11 +5053,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/superkalam/jobs",
       "xHandle": "@vimal8rathore",
       "xUrl": "https://twitter.com/vimal8rathore"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "superkalam-aseem-gupta",
-    "startupId": "superkalam",
+    "id": "superkalam.com:aseem-gupta",
+    "startupId": "superkalam.com",
     "name": "Aseem Gupta",
     "role": "Founder/CTO",
     "education": [],
@@ -3570,7 +5070,12 @@
       {
         "text": "Razorpay",
         "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3578,7 +5083,12 @@
       {
         "text": "Founder & CTO at SuperKalam, previously in early engineering team at razorpay, have built consumer products grossing $3B+ in…",
         "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3587,11 +5097,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/superkalam/jobs",
       "xHandle": "@aseemgupta_",
       "xUrl": "https://twitter.com/aseemgupta_"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "material-depot-manish-reddy",
-    "startupId": "material-depot",
+    "id": "materialdepot.com:manish-reddy",
+    "startupId": "materialdepot.com",
     "name": "Manish Reddy",
     "role": "Founder",
     "education": [],
@@ -3599,22 +5114,42 @@
       {
         "text": "BCG",
         "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Boston Consulting Group",
         "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Boston Consulting Group  in India",
         "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "USA for 3",
         "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3622,7 +5157,12 @@
       {
         "text": "Manish earlier worked in Boston Consulting Group (BCG) in India and USA for 3.5 years.",
         "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3631,11 +5171,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/material-depot/jobs",
       "xHandle": "@manish_gmr",
       "xUrl": "https://twitter.com/manish_gmr"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "material-depot-sarthak-agrawal",
-    "startupId": "material-depot",
+    "id": "materialdepot.com:sarthak-agrawal",
+    "startupId": "materialdepot.com",
     "name": "Sarthak Agrawal",
     "role": "Founder",
     "education": [],
@@ -3648,11 +5193,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/material-depot/jobs",
       "xHandle": "@Sarthakagwl",
       "xUrl": "https://twitter.com/Sarthakagwl"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "coulomb-ai-khushboo-shrivastava",
-    "startupId": "coulomb-ai",
+    "id": "coulomb.ai:khushboo-shrivastava",
+    "startupId": "coulomb.ai",
     "name": "Khushboo Shrivastava",
     "role": "Founder",
     "education": [],
@@ -3662,7 +5212,12 @@
       {
         "text": "Khushboo is currently the CEO of Coulomb AI.",
         "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3671,18 +5226,28 @@
       "careersUrl": "https://www.ycombinator.com/companies/coulomb-ai/jobs",
       "xHandle": "@Khushbo76511839",
       "xUrl": "https://twitter.com/Khushbo76511839"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "coulomb-ai-santanu-mondal",
-    "startupId": "coulomb-ai",
+    "id": "coulomb.ai:santanu-mondal",
+    "startupId": "coulomb.ai",
     "name": "Santanu Mondal",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Bombay",
         "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [],
@@ -3691,18 +5256,28 @@
       {
         "text": "Santanu is the Co Founder and CTO of Coulomb.",
         "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://coulomb.ai/",
       "careersUrl": "https://www.ycombinator.com/companies/coulomb-ai/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "algouniversity-manas-kumar-verma",
-    "startupId": "algouniversity",
+    "id": "algouniversity.com:manas-kumar-verma",
+    "startupId": "algouniversity.com",
     "name": "Manas Kumar Verma",
     "role": "Founder",
     "education": [],
@@ -3713,11 +5288,16 @@
     "contactChannels": {
       "officialContactUrl": "http://algouniversity.com/",
       "careersUrl": "https://www.ycombinator.com/companies/algouniversity/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "algouniversity-swapnil-daga",
-    "startupId": "algouniversity",
+    "id": "algouniversity.com:swapnil-daga",
+    "startupId": "algouniversity.com",
     "name": "Swapnil Daga",
     "role": "Founder",
     "education": [],
@@ -3725,17 +5305,32 @@
       {
         "text": "Google",
         "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Microsoft",
         "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Apple",
         "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3743,7 +5338,12 @@
       {
         "text": "Co-Founder at AlgoUniversity (S21) I previously worked as an SRE intern at Google, and as an SWE at Apple…",
         "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3752,30 +5352,50 @@
       "careersUrl": "https://www.ycombinator.com/companies/algouniversity/jobs",
       "xHandle": "@iamstg?lang=en",
       "xUrl": "https://twitter.com/iamstg?lang=en"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "retape-sahil-singla",
-    "startupId": "retape",
+    "id": "retape.ai:sahil-singla",
+    "startupId": "retape.ai",
     "name": "Sahil Singla",
     "role": "Founder",
     "education": [
       {
         "text": "BITS Pilani",
         "sourceUrl": "https://www.ycombinator.com/companies/retape",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Apple",
         "sourceUrl": "https://www.ycombinator.com/companies/retape",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "Salesforce",
         "sourceUrl": "https://www.ycombinator.com/companies/retape",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3783,36 +5403,61 @@
       {
         "text": "Ex-Apple, Salesforce | BITS Pilani 2020 CS grad",
         "sourceUrl": "https://www.ycombinator.com/companies/retape",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://www.retape.ai/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "retape-ankit-goyal",
-    "startupId": "retape",
+    "id": "retape.ai:ankit-goyal",
+    "startupId": "retape.ai",
     "name": "Ankit Goyal",
     "role": "Founder",
     "education": [
       {
         "text": "IIT Bombay",
         "sourceUrl": "https://www.ycombinator.com/companies/retape",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "pastCompanies": [
       {
         "text": "Quadeye",
         "sourceUrl": "https://www.ycombinator.com/companies/retape",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       },
       {
         "text": "HFT firm Quadeye",
         "sourceUrl": "https://www.ycombinator.com/companies/retape",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3820,17 +5465,27 @@
       {
         "text": "IIT Bombay 2020 CSE graduate, previously worked at HFT firm Quadeye.",
         "sourceUrl": "https://www.ycombinator.com/companies/retape",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://www.retape.ai/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "retape-shubham-rana",
-    "startupId": "retape",
+    "id": "retape.ai:shubham-rana",
+    "startupId": "retape.ai",
     "name": "Shubham Rana",
     "role": "Founder",
     "education": [],
@@ -3840,11 +5495,16 @@
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://www.retape.ai/"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "xpay-aniket-gupta",
-    "startupId": "xpay",
+    "id": "xpaycheckout.com:aniket-gupta",
+    "startupId": "xpaycheckout.com",
     "name": "Aniket Gupta",
     "role": "Founder/CEO",
     "education": [],
@@ -3854,7 +5514,12 @@
       {
         "text": "Founder of xPay - An international payment acceptance solution.",
         "sourceUrl": "https://www.ycombinator.com/companies/xpay",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3863,11 +5528,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/xpay/jobs",
       "xHandle": "@theaniketg",
       "xUrl": "https://twitter.com/theaniketg"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "xpay-rakshit-bansal",
-    "startupId": "xpay",
+    "id": "xpaycheckout.com:rakshit-bansal",
+    "startupId": "xpaycheckout.com",
     "name": "Rakshit Bansal",
     "role": "Founder",
     "education": [],
@@ -3875,7 +5545,12 @@
       {
         "text": "Flipkart",
         "sourceUrl": "https://www.ycombinator.com/companies/xpay",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3883,18 +5558,28 @@
       {
         "text": "Founder of xPay - An international payment acceptance solution.",
         "sourceUrl": "https://www.ycombinator.com/companies/xpay",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
     "contactChannels": {
       "officialContactUrl": "https://www.xpaycheckout.com/",
       "careersUrl": "https://www.ycombinator.com/companies/xpay/jobs"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "primevault-prashant-upadhyay",
-    "startupId": "primevault",
+    "id": "primevault.com:prashant-upadhyay",
+    "startupId": "primevault.com",
     "name": "Prashant Upadhyay",
     "role": "Founder",
     "education": [],
@@ -3904,7 +5589,12 @@
       {
         "text": "Co-founder @ PrimeVault - turnkey technology platform for enterprises and financial institutions to launch and scale their digital assets…",
         "sourceUrl": "https://www.ycombinator.com/companies/primevault",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3913,11 +5603,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/primevault/jobs",
       "xHandle": "@prashantupd",
       "xUrl": "https://twitter.com/prashantupd"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "primevault-vivek-kumar",
-    "startupId": "primevault",
+    "id": "primevault.com:vivek-kumar",
+    "startupId": "primevault.com",
     "name": "Vivek Kumar",
     "role": "Founder",
     "education": [],
@@ -3925,7 +5620,12 @@
       {
         "text": "Rippling",
         "sourceUrl": "https://www.ycombinator.com/companies/primevault",
-        "confidence": "medium"
+        "confidence": "medium",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3933,7 +5633,12 @@
       {
         "text": "Co-founder @ PrimeVault, Former Tech lead at Rippling",
         "sourceUrl": "https://www.ycombinator.com/companies/primevault",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3942,11 +5647,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/primevault/jobs",
       "xHandle": "@vivek_kumar_15",
       "xUrl": "https://twitter.com/vivek_kumar_15"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "explorex-mainak-sarkar",
-    "startupId": "explorex",
+    "id": "explorex.co:mainak-sarkar",
+    "startupId": "explorex.co",
     "name": "Mainak Sarkar",
     "role": "Founder/CEO",
     "education": [],
@@ -3956,7 +5666,12 @@
       {
         "text": "Hardcore product guy with core focus on UX and Practicality.",
         "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3965,11 +5680,16 @@
       "careersUrl": "https://www.ycombinator.com/companies/explorex/jobs",
       "xHandle": "@mainak_explorex",
       "xUrl": "https://twitter.com/mainak_explorex"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   },
   {
-    "id": "explorex-pritam-khan",
-    "startupId": "explorex",
+    "id": "explorex.co:pritam-khan",
+    "startupId": "explorex.co",
     "name": "Pritam Khan",
     "role": "Founder",
     "education": [],
@@ -3977,7 +5697,12 @@
       {
         "text": "LinkedIn",
         "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "priorExits": [],
@@ -3985,7 +5710,12 @@
       {
         "text": "Tech enthusiast | Ex LinkedIn",
         "sourceUrl": "https://www.ycombinator.com/companies/explorex",
-        "confidence": "high"
+        "confidence": "high",
+        "firstSeenAt": "2026-12-06T20:47:32.332Z",
+        "lastSeenAt": "2026-12-06T20:47:32.332Z",
+        "verifiedAt": "2026-12-06T20:47:32.332Z",
+        "runId": "run_1796590052332_9e8cb7",
+        "status": "active"
       }
     ],
     "publicHooks": [],
@@ -3994,6 +5724,11 @@
       "careersUrl": "https://www.ycombinator.com/companies/explorex/jobs",
       "xHandle": "@PkSpidey",
       "xUrl": "https://twitter.com/PkSpidey"
-    }
+    },
+    "firstSeenAt": "2026-12-06T20:47:32.332Z",
+    "lastSeenAt": "2026-12-06T20:47:32.332Z",
+    "verifiedAt": "2026-12-06T20:47:32.332Z",
+    "runId": "run_1796590052332_9e8cb7",
+    "active": true
   }
 ]

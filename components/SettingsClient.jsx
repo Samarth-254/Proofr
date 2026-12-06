@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Download, Trash2, Check } from 'lucide-react';
+import { Download, Trash2, Check, Loader2 } from 'lucide-react';
 import { Chip, SectionHeader } from './ui/ManuscriptPrimitives';
 
 export default function SettingsClient({ initialProfile, sendMode, dbMode }) {
@@ -12,6 +12,7 @@ export default function SettingsClient({ initialProfile, sendMode, dbMode }) {
   const [signature, setSignature] = useState(initialProfile?.signature || '');
   const [toast, setToast] = useState(null);
   const [busy, setBusy] = useState(false);
+  const [resetting, setResetting] = useState(false);
 
   async function saveDefaults(e) {
     e.preventDefault();
@@ -41,9 +42,14 @@ export default function SettingsClient({ initialProfile, sendMode, dbMode }) {
 
   async function handleResetData() {
     if (!confirm('Reset your saved profile, lists, drafts, and outreach pipeline?')) return;
-    await fetch('/api/workspace', { method: 'DELETE' });
-    router.push('/profile');
-    router.refresh();
+    setResetting(true);
+    try {
+      await fetch('/api/workspace', { method: 'DELETE' });
+      router.push('/profile');
+      router.refresh();
+    } finally {
+      setResetting(false);
+    }
   }
 
   return (
@@ -119,10 +125,11 @@ export default function SettingsClient({ initialProfile, sendMode, dbMode }) {
         </div>
         <button
           type="submit"
-          disabled={busy}
-          className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-4 py-2 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)]"
+          disabled={busy || resetting}
+          className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-4 py-2 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-50"
         >
-          <Check className="h-3.5 w-3.5" strokeWidth={1.5} /> Save Defaults
+          {busy ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <Check className="h-3.5 w-3.5" strokeWidth={1.5} />}
+          {busy ? 'Saving…' : 'Save Defaults'}
         </button>
       </form>
 
@@ -135,10 +142,12 @@ export default function SettingsClient({ initialProfile, sendMode, dbMode }) {
         </a>
         <button
           type="button"
+          disabled={resetting || busy}
           onClick={handleResetData}
-          className="inline-flex items-center gap-1.5 border border-[var(--proof-red)] px-3.5 py-2 font-mono text-xs text-[var(--proof-red)] hover:bg-[var(--proof-red)] hover:text-[var(--paper)]"
+          className="inline-flex items-center gap-1.5 border border-[var(--proof-red)] px-3.5 py-2 font-mono text-xs text-[var(--proof-red)] hover:bg-[var(--proof-red)] hover:text-[var(--paper)] disabled:opacity-50"
         >
-          <Trash2 className="h-3.5 w-3.5" strokeWidth={1.5} /> Reset Account Data
+          {resetting ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <Trash2 className="h-3.5 w-3.5" strokeWidth={1.5} />}
+          {resetting ? 'Resetting…' : 'Reset Account Data'}
         </button>
       </section>
     </div>

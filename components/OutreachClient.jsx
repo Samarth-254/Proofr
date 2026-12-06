@@ -52,13 +52,13 @@ export default function OutreachClient({ initialPipeline, founders, startups }) 
             <button
               type="button"
               onClick={() => setView(view === 'board' ? 'table' : 'board')}
-              className="border border-[var(--rule)] bg-[var(--paper-2)] px-3 py-1.5 font-mono text-xs"
+              className="border border-[var(--rule)] bg-[var(--paper-2)] px-3 py-1.5 font-mono text-xs hover:border-[var(--ink)]"
             >
               View: {view === 'board' ? 'Board' : 'Table'}
             </button>
             <a
               href="/api/export?format=csv"
-              className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3 py-1.5 font-mono text-xs text-[var(--paper)]"
+              className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3 py-1.5 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)]"
             >
               <Download className="h-3.5 w-3.5" strokeWidth={1.5} /> Export CSV
             </a>

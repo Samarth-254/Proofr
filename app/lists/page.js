@@ -6,11 +6,12 @@ export const dynamic = 'force-dynamic';
 
 export default async function ListsPage() {
   const ctx = await getPageContext();
-  const [lists, founders, startups, evidenceMap] = await Promise.all([
+  const [lists, founders, startups, evidenceMap, profile] = await Promise.all([
     ctx.workspace ? ctx.repo.getLists(ctx.workspace.id) : [],
     ctx.repo.getFounders(),
     ctx.repo.getStartups(),
     ctx.repo.getEmailEvidenceMap(),
+    ctx.workspace ? ctx.repo.getProfile(ctx.workspace.id) : null,
   ]);
 
   return (
@@ -25,6 +26,7 @@ export default async function ListsPage() {
         founders={founders}
         startups={startups}
         evidenceMap={evidenceMap}
+        profile={profile}
       />
     </AppShell>
   );

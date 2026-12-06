@@ -42,10 +42,11 @@ export async function POST(req) {
       if (!parsed.success) {
         return NextResponse.json({ error: 'Invalid generate payload' }, { status: 400 });
       }
-      const [profile, startups, founders] = await Promise.all([
+      const [profile, startups, founders, evidenceMap] = await Promise.all([
         repo.getProfile(workspace.id),
         repo.getStartups(),
         repo.getFounders(),
+        repo.getEmailEvidenceMap(),
       ]);
       const startupMap = new Map(startups.map((s) => [s.id, s]));
       const founderMap = new Map(founders.map((f) => [f.id, f]));
@@ -58,7 +59,8 @@ export async function POST(req) {
         const startup = startupMap.get(founder.startupId);
         if (!startup) continue;
 
-        const composed = await composeDraft({ profile, startup, founder, tone });
+        const emailEvidence = evidenceMap[fId] || null;
+        const composed = await composeDraft({ profile, startup, founder, emailEvidence, tone });
         if (composed.insufficientFacts) continue;
         const saved = await repo.upsertDraft(workspace.id, {
           founderId: fId,

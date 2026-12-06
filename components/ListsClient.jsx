@@ -1,63 +1,85 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { FileText, Plus, Trash2, Download } from 'lucide-react';
+import { FileText, Loader2, Plus, Trash2, Download } from 'lucide-react';
+import { scoreFounderMatch } from '@/lib/services/matcher';
+import FounderDossierModal from './FounderDossierModal';
 import { EmptyState, ProofStamp, SectionHeader } from './ui/ManuscriptPrimitives';
 
-export default function ListsClient({ initialLists, founders, startups, evidenceMap }) {
+export default function ListsClient({ initialLists, founders, startups, evidenceMap, profile = null }) {
   const router = useRouter();
+  const inputRef = useRef(null);
   const [lists, setLists] = useState(initialLists);
   const [newName, setNewName] = useState('');
-  const [busy, setBusy] = useState(false);
+  const [busyAction, setBusyAction] = useState(null);
+  const [toast, setToast] = useState(null);
+  const [activeRow, setActiveRow] = useState(null);
 
-  const fMap = new Map(founders.map((f) => [f.id, f]));
-  const sMap = new Map(startups.map((s) => [s.id, s]));
+  const fMap = useMemo(() => new Map(founders.map((f) => [f.id, f])), [founders]);
+  const sMap = useMemo(() => new Map(startups.map((s) => [s.id, s])), [startups]);
 
   async function createList(e) {
     e.preventDefault();
-    if (!newName.trim()) return;
-    setBusy(true);
+    const trimmed = newName.trim();
+    if (!trimmed) {
+      setToast({ type: 'error', msg: 'Please enter a list name first.' });
+      inputRef.current?.focus();
+      return;
+    }
+    setToast(null);
+    setBusyAction('create');
     try {
       const res = await fetch('/api/lists', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ action: 'create', name: newName.trim() }),
+        body: JSON.stringify({ action: 'create', name: trimmed }),
       });
       const d = await res.json();
       if (d.list) {
         setLists((prev) => [...prev, d.list]);
         setNewName('');
+        setToast({ type: 'ok', msg: `Created list "${d.list.name}".` });
       }
     } finally {
-      setBusy(false);
+      setBusyAction(null);
     }
   }
 
   async function deleteList(listId) {
-    const res = await fetch('/api/lists', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'delete', listId }),
-    });
-    const d = await res.json();
-    if (d.lists) setLists(d.lists);
+    setBusyAction(`delete:${listId}`);
+    try {
+      const res = await fetch('/api/lists', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'delete', listId }),
+      });
+      const d = await res.json();
+      if (d.lists) setLists(d.lists);
+    } finally {
+      setBusyAction(null);
+    }
   }
 
   async function removeMember(listId, founderId) {
-    const res = await fetch('/api/lists', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'remove', listId, founderId }),
-    });
-    const d = await res.json();
-    if (d.lists) setLists(d.lists);
+    setBusyAction(`remove:${listId}:${founderId}`);
+    try {
+      const res = await fetch('/api/lists', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'remove', listId, founderId }),
+      });
+      const d = await res.json();
+      if (d.lists) setLists(d.lists);
+    } finally {
+      setBusyAction(null);
+    }
   }
 
-  async function generateForList(founderIds) {
+  async function generateForList(listId, founderIds) {
     if (founderIds.length === 0) return;
-    setBusy(true);
+    setBusyAction(`draft:${listId}`);
     try {
       const res = await fetch('/api/drafts', {
         method: 'POST',
@@ -66,8 +88,33 @@ export default function ListsClient({ initialLists, founders, startups, evidence
       });
       if (res.ok) router.push('/drafts');
     } finally {
-      setBusy(false);
+      setBusyAction(null);
     }
+  }
+
+  async function quickDraftOne(founderId) {
+    setBusyAction(`modal-draft:${founderId}`);
+    try {
+      const res = await fetch('/api/drafts', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'generate', founderIds: [founderId] }),
+      });
+      if (res.ok) router.push(`/drafts?founder=${encodeURIComponent(founderId)}`);
+    } finally {
+      setBusyAction(null);
+    }
+  }
+
+  function openFounderPopup(founder, startup, ev) {
+    const match = scoreFounderMatch(profile, startup, founder, ev);
+    setActiveRow({
+      founder,
+      startup,
+      emailEvidence: ev || null,
+      score: match.score,
+      reasons: match.reasons,
+    });
   }
 
   return (
@@ -76,7 +123,7 @@ export default function ListsClient({ initialLists, founders, startups, evidence
         eyebrow="05 / TARGET LISTS"
         title="Curated founder lists"
         italicWord="lists"
-        subtitle="Group shortlisted founders by thesis, city, or hiring status."
+        subtitle="Group shortlisted founders by thesis, city, or hiring status. Click any founder row to inspect their dossier."
         right={
           <a
             href="/api/export?format=json"
@@ -87,19 +134,36 @@ export default function ListsClient({ initialLists, founders, startups, evidence
         }
       />
 
+      {toast && (
+        <div
+          className={`border px-4 py-2 font-mono text-xs ${
+            toast.type === 'error'
+              ? 'border-[var(--proof-red)] bg-[var(--proof-red)]/10 text-[var(--proof-red)]'
+              : 'border-[var(--verified)] bg-[var(--verified)]/10 text-[var(--verified)]'
+          }`}
+        >
+          {toast.msg}
+        </div>
+      )}
+
       <form onSubmit={createList} className="flex flex-wrap gap-2">
         <input
+          ref={inputRef}
           value={newName}
-          onChange={(e) => setNewName(e.target.value)}
+          onChange={(e) => {
+            setNewName(e.target.value);
+            if (toast?.type === 'error') setToast(null);
+          }}
           placeholder="New list name (e.g. AI, Bengaluru, entry-level)…"
           className="flex-1 min-w-[240px] border border-[var(--rule)] bg-[var(--paper)] px-3 py-2 text-sm"
         />
         <button
           type="submit"
-          disabled={busy}
-          className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-4 py-2 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)]"
+          disabled={Boolean(busyAction)}
+          className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-4 py-2 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-50"
         >
-          <Plus className="h-3.5 w-3.5" strokeWidth={1.5} /> Create List
+          {busyAction === 'create' ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <Plus className="h-3.5 w-3.5" strokeWidth={1.5} />}
+          {busyAction === 'create' ? 'Creating…' : 'Create List'}
         </button>
       </form>
 
@@ -127,19 +191,21 @@ export default function ListsClient({ initialLists, founders, startups, evidence
                 <div className="flex items-center gap-2">
                   <button
                     type="button"
-                    disabled={busy || list.founderIds.length === 0}
-                    onClick={() => generateForList(list.founderIds)}
-                    className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3 py-1.5 font-mono text-xs text-[var(--paper)] disabled:opacity-40"
+                    disabled={Boolean(busyAction) || list.founderIds.length === 0}
+                    onClick={() => generateForList(list.id, list.founderIds)}
+                    className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3 py-1.5 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-40"
                   >
-                    <FileText className="h-3.5 w-3.5" strokeWidth={1.5} /> Draft All
+                    {busyAction === `draft:${list.id}` ? <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} /> : <FileText className="h-3.5 w-3.5" strokeWidth={1.5} />}
+                    {busyAction === `draft:${list.id}` ? 'Drafting…' : 'Draft All'}
                   </button>
                   <button
                     type="button"
+                    disabled={Boolean(busyAction)}
                     onClick={() => deleteList(list.id)}
-                    className="border border-[var(--rule)] p-1.5 text-[var(--ink-2)] hover:text-[var(--proof-red)]"
+                    className="border border-[var(--rule)] p-1.5 text-[var(--ink-2)] hover:text-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-40"
                     aria-label="Delete list"
                   >
-                    <Trash2 className="h-4 w-4" strokeWidth={1.5} />
+                    {busyAction === `delete:${list.id}` ? <Loader2 className="h-4 w-4 animate-spin" strokeWidth={1.75} /> : <Trash2 className="h-4 w-4" strokeWidth={1.5} />}
                   </button>
                 </div>
               </div>
@@ -156,21 +222,35 @@ export default function ListsClient({ initialLists, founders, startups, evidence
                     const ev = evidenceMap[fid];
                     if (!f || !s) return null;
                     return (
-                      <li key={fid} className="flex items-center justify-between gap-3 py-2.5 text-sm">
+                      <li
+                        key={fid}
+                        role="button"
+                        tabIndex={0}
+                        onClick={() => openFounderPopup(f, s, ev)}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            openFounderPopup(f, s, ev);
+                          }
+                        }}
+                        className="flex items-center justify-between gap-3 px-2 py-2.5 text-sm hover:bg-[var(--paper-2)]/50 cursor-pointer transition-colors"
+                      >
                         <div>
-                          <Link href={`/dossier/${f.id}`} className="font-semibold underline decoration-[var(--rule)]">
+                          <span className="font-semibold underline decoration-[var(--rule)]">
                             {f.name}
-                          </Link>{' '}
+                          </span>{' '}
                           <span className="text-[var(--ink-2)]">· {s.name} ({s.city})</span>
                         </div>
-                        <div className="flex items-center gap-3">
+                        <div className="flex items-center gap-3" onClick={(e) => e.stopPropagation()}>
                           <ProofStamp outcome={ev?.outcome || 'unknown'} />
                           <button
                             type="button"
+                            disabled={Boolean(busyAction)}
                             onClick={() => removeMember(list.id, fid)}
-                            className="font-mono text-[11px] text-[var(--ink-2)] hover:text-[var(--proof-red)]"
+                            className="inline-flex items-center gap-1 font-mono text-[11px] text-[var(--ink-2)] hover:text-[var(--proof-red)] disabled:opacity-40"
                           >
-                            Remove
+                            {busyAction === `remove:${list.id}:${fid}` && <Loader2 className="h-3 w-3 animate-spin" strokeWidth={1.75} />}
+                            {busyAction === `remove:${list.id}:${fid}` ? 'Removing…' : 'Remove'}
                           </button>
                         </div>
                       </li>
@@ -182,6 +262,13 @@ export default function ListsClient({ initialLists, founders, startups, evidence
           ))}
         </div>
       )}
+
+      <FounderDossierModal
+        row={activeRow}
+        onClose={() => setActiveRow(null)}
+        onGenerateDraft={quickDraftOne}
+        draftBusy={Boolean(activeRow && busyAction === `modal-draft:${activeRow.founder.id}`)}
+      />
     </div>
   );
 }

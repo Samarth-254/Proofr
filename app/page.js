@@ -151,9 +151,6 @@ export default async function LandingPage() {
             <Link href="/method" className="text-[var(--ink-2)] hover:text-[var(--ink)]">
               Method
             </Link>
-            <Link href="/data-room" className="hidden sm:inline text-[var(--ink-2)] hover:text-[var(--ink)]">
-              Data Room
-            </Link>
 
             {ctx.hasClerk ? (
               <Suspense fallback={null}>
@@ -375,8 +372,8 @@ export default async function LandingPage() {
                 Preview 6 of {startups.length} sourced <em className="italic text-[var(--proof-red)]">startups</em>
               </h2>
             </div>
-            <Link href="/data-room" className="font-mono text-xs underline hover:text-[var(--proof-red)]">
-              Inspect sourcing rules &amp; rejections →
+            <Link href="/method" className="font-mono text-xs underline hover:text-[var(--proof-red)]">
+              Inspect methodology &amp; tier calibration →
             </Link>
           </div>
 
@@ -476,7 +473,6 @@ export default async function LandingPage() {
           <span>Footnote — Outreach with receipts · 60 Startups · 110 Founders</span>
           <div className="flex items-center gap-4">
             <Link href="/method" className="hover:text-[var(--ink)]">Method</Link>
-            <Link href="/data-room" className="hover:text-[var(--ink)]">Data Room</Link>
             <Link href="/privacy" className="hover:text-[var(--ink)]">Privacy</Link>
             <Link href="/remove" className="hover:text-[var(--ink)]">Removal</Link>
           </div>

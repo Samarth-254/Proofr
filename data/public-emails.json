@@ -2,477 +2,1090 @@
   {
     "domain": "lab0.ai",
     "maskedEmail": "f***@lab0.ai",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://lab0.ai"
   },
   {
     "domain": "cardboard.ai",
     "maskedEmail": "h***@cardboard.ai",
+    "type": "personal",
     "patternHint": "first",
-    "roleOrContext": "Published team/employee email",
-    "sourceUrl": "https://cardboard.ai"
+    "pageType": "careers",
+    "roleOrContext": "Published team/employee email (careers)",
+    "sourceUrl": "https://www.cardboard.ai/careers"
   },
   {
     "domain": "superkalam.com",
     "maskedEmail": "a***@superkalam.com",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://superkalam.com"
   },
   {
     "domain": "superkalam.com",
     "maskedEmail": "h***@superkalam.com",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public hello contact",
-    "sourceUrl": "https://superkalam.com"
+    "pageType": "privacy",
+    "roleOrContext": "Public hello channel (privacy)",
+    "sourceUrl": "https://superkalam.com/privacy-policy"
   },
   {
     "domain": "algotest.in",
     "maskedEmail": "s***@algotest.in",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://algotest.in"
   },
   {
     "domain": "clinikally.com",
     "maskedEmail": "s***@clinikally.com",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public support contact",
-    "sourceUrl": "https://www.clinikally.com/"
+    "pageType": "contact",
+    "roleOrContext": "Public support channel (contact)",
+    "sourceUrl": "https://www.clinikally.com/pages/contact"
   },
   {
     "domain": "coulomb.ai",
     "maskedEmail": "i***@coulomb.ai",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public info contact",
     "sourceUrl": "https://coulomb.ai/"
   },
   {
     "domain": "infer.so",
     "maskedEmail": "v***@infer.so",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://www.infer.so/"
   },
   {
     "domain": "front.page",
     "maskedEmail": "c***@front.page",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public contact contact",
     "sourceUrl": "https://front.page"
   },
   {
     "domain": "codingal.com",
     "maskedEmail": "s***@codingal.com",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public support contact",
-    "sourceUrl": "https://www.codingal.com/?utm_source=yc"
+    "pageType": "press",
+    "roleOrContext": "Public support channel (press)",
+    "sourceUrl": "https://www.codingal.com/press/"
   },
   {
     "domain": "gromo.in",
     "maskedEmail": "c***@gromo.in",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public contact contact",
-    "sourceUrl": "https://www.gromo.in"
+    "pageType": "careers",
+    "roleOrContext": "Public contact channel (careers)",
+    "sourceUrl": "https://gromo.in/careers"
   },
   {
     "domain": "morphlelabs.com",
     "maskedEmail": "c***@morphlelabs.com",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public contact contact",
     "sourceUrl": "https://morphlelabs.com"
   },
   {
     "domain": "vahan.ai",
     "maskedEmail": "i***@vahan.ai",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public info contact",
-    "sourceUrl": "https://vahan.ai"
+    "pageType": "jobs",
+    "roleOrContext": "Public info channel (privacy)",
+    "personRole": "grievance officer",
+    "sourceUrl": "https://www.vahan.ai/jobs/",
+    "personName": "Madhav Krishna"
   },
   {
     "domain": "getbinks.com",
     "maskedEmail": "h***@getbinks.com",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public hello contact",
     "sourceUrl": "https://getbinks.com/"
   },
   {
     "domain": "inito.com",
     "maskedEmail": "h***@inito.com",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://www.inito.com/"
   },
   {
     "domain": "cityfurnish.com",
     "maskedEmail": "h***@cityfurnish.com",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public hello contact",
     "sourceUrl": "https://cityfurnish.com/"
   },
   {
     "domain": "swadesh.co",
     "maskedEmail": "h***@swadesh.co",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "http://www.swadesh.co"
   },
   {
     "domain": "leena.ai",
     "maskedEmail": "s***@leena.ai",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://www.leena.ai"
   },
   {
     "domain": "ziffyhomes.com",
     "maskedEmail": "c***@ziffyhomes.com",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public careers contact",
     "sourceUrl": "https://www.ziffyhomes.com/"
   },
   {
     "domain": "ziffyhomes.com",
     "maskedEmail": "p***@ziffyhomes.com",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public press contact",
     "sourceUrl": "https://www.ziffyhomes.com/"
   },
   {
     "domain": "ziffyhomes.com",
     "maskedEmail": "s***@ziffyhomes.com",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://www.ziffyhomes.com/"
   },
   {
     "domain": "ziffyhomes.com",
     "maskedEmail": "l***@ziffyhomes.com",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://www.ziffyhomes.com/"
   },
   {
     "domain": "groww.in",
     "maskedEmail": "s***@groww.in",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://groww.in"
   },
   {
     "domain": "cashfree.com",
     "maskedEmail": "c***@cashfree.com",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://www.cashfree.com/"
   },
   {
     "domain": "waybill.to",
     "maskedEmail": "h***@waybill.to",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public hello contact",
-    "sourceUrl": "https://www.waybill.to/"
+    "pageType": "privacy",
+    "roleOrContext": "Public hello channel (privacy)",
+    "sourceUrl": "https://waybill.to/privacy"
   },
   {
     "domain": "result.dev",
     "maskedEmail": "s***@result.dev",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public support contact",
-    "sourceUrl": "https://result.dev/"
+    "pageType": "privacy",
+    "roleOrContext": "Public support channel (privacy)",
+    "sourceUrl": "https://result.dev/privacy"
   },
   {
     "domain": "ressl.ai",
     "maskedEmail": "h***@ressl.ai",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public hello contact",
-    "sourceUrl": "https://ressl.ai"
+    "pageType": "privacy",
+    "roleOrContext": "Public hello channel (privacy)",
+    "sourceUrl": "https://ressl.ai/privacy"
   },
   {
     "domain": "ecomp.so",
     "maskedEmail": "s***@ecomp.so",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://ecomp.so/"
   },
   {
     "domain": "redapto.com",
     "maskedEmail": "h***@redapto.com",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public hello contact",
-    "sourceUrl": "https://www.redapto.com/"
+    "pageType": "careers",
+    "roleOrContext": "Public hello channel (careers)",
+    "sourceUrl": "https://redapto.com/careers"
   },
   {
     "domain": "frekil.com",
     "maskedEmail": "f***@frekil.com",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://www.frekil.com"
   },
   {
     "domain": "paasa.com",
     "maskedEmail": "s***@paasa.com",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://paasa.com"
   },
   {
     "domain": "yenmo.in",
     "maskedEmail": "s***@yenmo.in",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public support contact",
-    "sourceUrl": "https://yenmo.in/"
+    "pageType": "about",
+    "roleOrContext": "Public support channel (about)",
+    "sourceUrl": "https://yenmo.in/about"
   },
   {
     "domain": "floworks.ai",
     "maskedEmail": "b***@floworks.ai",
+    "type": "personal",
     "patternHint": "first",
-    "roleOrContext": "Published team/employee email",
-    "sourceUrl": "https://floworks.ai/"
+    "pageType": "contact",
+    "roleOrContext": "Published team/employee email (contact)",
+    "sourceUrl": "https://www.floworks.ai/contact"
   },
   {
     "domain": "clueso.io",
     "maskedEmail": "p***@clueso.io",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public privacy contact",
-    "sourceUrl": "https://clueso.io"
+    "pageType": "contact",
+    "roleOrContext": "Public privacy channel (contact)",
+    "sourceUrl": "https://www.clueso.io/contact"
   },
   {
     "domain": "retape.ai",
     "maskedEmail": "s***@retape.ai",
+    "type": "personal",
     "patternHint": "first",
-    "roleOrContext": "Published team/employee email",
-    "sourceUrl": "https://www.retape.ai/"
+    "pageType": "about",
+    "roleOrContext": "Published team/employee email (about)",
+    "sourceUrl": "https://retape.ai/about"
   },
   {
     "domain": "gullak.money",
     "maskedEmail": "s***@gullak.money",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://gullak.money"
   },
   {
     "domain": "coupl.money",
     "maskedEmail": "s***@coupl.money",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public support contact",
-    "sourceUrl": "https://coupl.money/"
+    "pageType": "privacy",
+    "roleOrContext": "Public support channel (privacy)",
+    "personName": "Coupl Software India",
+    "personRole": "Grievance Officer",
+    "sourceUrl": "https://coupl.money/privacy-policy"
   },
   {
     "domain": "slidely.ai",
     "maskedEmail": "s***@slidely.ai",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public support contact",
-    "sourceUrl": "https://slidely.ai/"
+    "pageType": "privacy",
+    "roleOrContext": "Public support channel (privacy)",
+    "sourceUrl": "https://slidely.ai/privacy"
   },
   {
     "domain": "flatx.co",
     "maskedEmail": "a***@flatx.co",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://www.flatx.co/"
   },
   {
     "domain": "mayalabs.io",
     "maskedEmail": "f***@mayalabs.io",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://mayalabs.io"
   },
   {
     "domain": "mayalabs.io",
     "maskedEmail": "h***@mayalabs.io",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://mayalabs.io"
   },
   {
     "domain": "getcone.io",
     "maskedEmail": "h***@getcone.io",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public hello contact",
-    "sourceUrl": "https://www.getcone.io"
+    "pageType": "blog",
+    "roleOrContext": "Public hello channel (blog)",
+    "sourceUrl": "https://getcone.io/blog/legal-writing-essential-tips-for-impressive-legal-documents"
   },
   {
     "domain": "fluxauto.ai",
     "maskedEmail": "c***@fluxauto.ai",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public contact contact",
     "sourceUrl": "https://fluxauto.ai"
   },
   {
     "domain": "fluxauto.ai",
     "maskedEmail": "s***@fluxauto.ai",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://fluxauto.ai"
   },
   {
     "domain": "salt.pe",
     "maskedEmail": "c***@salt.pe",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public contact contact",
     "sourceUrl": "https://salt.pe"
   },
   {
     "domain": "kaagaz.app",
     "maskedEmail": "h***@kaagaz.app",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public hello contact",
     "sourceUrl": "https://kaagaz.app"
   },
   {
     "domain": "docvita.com",
     "maskedEmail": "h***@docvita.com",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public hello contact",
     "sourceUrl": "https://docvita.com"
   },
   {
     "domain": "getswipe.in",
     "maskedEmail": "s***@getswipe.in",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://getswipe.in"
   },
   {
     "domain": "getswipe.in",
     "maskedEmail": "u***@getswipe.in",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://getswipe.in"
   },
   {
     "domain": "ivy.homes",
     "maskedEmail": "r***@ivy.homes",
+    "type": "personal",
     "patternHint": "first",
-    "roleOrContext": "Published team/employee email",
-    "sourceUrl": "https://ivy.homes"
+    "pageType": "about",
+    "roleOrContext": "Published team/employee email (about)",
+    "sourceUrl": "https://ivy.homes/about"
   },
   {
     "domain": "marketfeed.com",
     "maskedEmail": "s***@marketfeed.com",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://marketfeed.com"
   },
   {
     "domain": "karboncard.com",
     "maskedEmail": "s***@karboncard.com",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public sales contact",
-    "sourceUrl": "https://www.karboncard.com/"
+    "pageType": "about",
+    "roleOrContext": "Public support channel (about)",
+    "sourceUrl": "https://www.karboncard.com/about"
   },
   {
     "domain": "koshex.com",
     "maskedEmail": "k***@koshex.com",
+    "type": "personal",
     "patternHint": "first",
-    "roleOrContext": "Published team/employee email",
-    "sourceUrl": "https://www.koshex.com"
+    "pageType": "privacy",
+    "roleOrContext": "Published team/employee email (privacy)",
+    "sourceUrl": "https://koshex.com/privacy-policy"
   },
   {
     "domain": "sparkstudio.co",
     "maskedEmail": "h***@sparkstudio.co",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public hello contact",
-    "sourceUrl": "https://sparkstudio.co"
+    "pageType": "privacy",
+    "roleOrContext": "Public hello channel (privacy)",
+    "sourceUrl": "https://sparkstudio.co/privacy-policy/"
   },
   {
     "domain": "stownest.com",
     "maskedEmail": "c***@stownest.com",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public contact contact",
     "sourceUrl": "https://stownest.com"
   },
   {
     "domain": "unschool.in",
     "maskedEmail": "s***@unschool.in",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://www.unschool.in/"
   },
   {
     "domain": "tilt.bike",
     "maskedEmail": "s***@tilt.bike",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://tilt.bike/"
   },
   {
     "domain": "voosh.ai",
     "maskedEmail": "b***@voosh.ai",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://voosh.ai/"
   },
   {
     "domain": "zoko.io",
     "maskedEmail": "c***@zoko.io",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public contact contact",
     "sourceUrl": "https://www.zoko.io/"
   },
   {
     "domain": "zingbus.com",
     "maskedEmail": "c***@zingbus.com",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://www.zingbus.com/"
   },
   {
     "domain": "redcliffelabs.com",
     "maskedEmail": "c***@redcliffelabs.com",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "http://redcliffelabs.com"
   },
   {
     "domain": "farmako.ai",
     "maskedEmail": "h***@farmako.ai",
+    "type": "role",
     "patternHint": "generic",
-    "roleOrContext": "Public hello contact",
-    "sourceUrl": "https://farmako.ai"
+    "pageType": "privacy",
+    "roleOrContext": "Public hello channel (privacy)",
+    "sourceUrl": "https://farmako.ai/policy/"
   },
   {
     "domain": "decentro.tech",
     "maskedEmail": "h***@decentro.tech",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public hello contact",
     "sourceUrl": "https://decentro.tech"
   },
   {
     "domain": "decentro.tech",
     "maskedEmail": "p***@decentro.tech",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://decentro.tech"
   },
   {
     "domain": "decentro.tech",
     "maskedEmail": "s***@decentro.tech",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public support contact",
     "sourceUrl": "https://decentro.tech"
   },
   {
     "domain": "farmtheory.in",
     "maskedEmail": "h***@farmtheory.in",
+    "type": "role",
     "patternHint": "generic",
+    "pageType": "home",
     "roleOrContext": "Public hello contact",
     "sourceUrl": "http://farmtheory.in/"
   },
   {
     "domain": "mudrex.com",
     "maskedEmail": "h***@mudrex.com",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://mudrex.com"
   },
   {
     "domain": "khatabook.com",
     "maskedEmail": "s***@khatabook.com",
+    "type": "personal",
     "patternHint": "first",
+    "pageType": "home",
     "roleOrContext": "Published team/employee email",
     "sourceUrl": "https://khatabook.com/"
+  },
+  {
+    "domain": "ramain.ai",
+    "maskedEmail": "l***@northwind.ramain.ai",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "about",
+    "roleOrContext": "Published team/employee email (about)",
+    "sourceUrl": "https://ramain.ai/"
+  },
+  {
+    "domain": "frekil.com",
+    "maskedEmail": "f***@frekil.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public founders channel (privacy)",
+    "sourceUrl": "https://www.frekil.com/privacy/"
+  },
+  {
+    "domain": "lab0.ai",
+    "maskedEmail": "f***@lab0.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "about",
+    "roleOrContext": "Public founders channel (about)",
+    "sourceUrl": "https://lab0.ai/about"
+  },
+  {
+    "domain": "swadesh.co",
+    "maskedEmail": "h***@swadesh.co",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "legal",
+    "roleOrContext": "Public help channel (legal)",
+    "sourceUrl": "https://www.swadesh.co/legal/evolve-bank-trust-electronic-communication-consent"
+  },
+  {
+    "domain": "ramain.ai",
+    "maskedEmail": "s***@ramain.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "security",
+    "roleOrContext": "Public security channel (security)",
+    "sourceUrl": "https://ramain.ai/.well-known/security.txt"
+  },
+  {
+    "domain": "ramain.ai",
+    "maskedEmail": "p***@ramain.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "contact",
+    "roleOrContext": "Public privacy channel (contact)",
+    "sourceUrl": "https://ramain.ai/contact"
+  },
+  {
+    "domain": "ramain.ai",
+    "maskedEmail": "a***@ramain.ai",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "privacy",
+    "roleOrContext": "Grievance Officer",
+    "personRole": "Grievance Officer",
+    "sourceUrl": "https://ramain.ai/privacy/"
+  },
+  {
+    "domain": "ramain.ai",
+    "maskedEmail": "l***@ramain.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "contact",
+    "roleOrContext": "Public legal channel (contact)",
+    "personRole": "Grievance Officer",
+    "sourceUrl": "https://ramain.ai/contact"
+  },
+  {
+    "domain": "ramain.ai",
+    "maskedEmail": "f***@ramain.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "contact",
+    "roleOrContext": "Public founders channel (contact)",
+    "sourceUrl": "https://ramain.ai/contact"
+  },
+  {
+    "domain": "gromo.in",
+    "maskedEmail": "s***@gromo.in",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public support channel (privacy)",
+    "personRole": "GRIEVANCE OFFICER",
+    "sourceUrl": "https://gromo.in/privacy-policy"
+  },
+  {
+    "domain": "yenmo.in",
+    "maskedEmail": "a***@yenmo.in",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "privacy",
+    "roleOrContext": "Published team/employee email (privacy)",
+    "personName": "Aryan Agarwal",
+    "personRole": "Grievance Officer",
+    "sourceUrl": "https://yenmo.in/privacy"
+  },
+  {
+    "domain": "surebright.com",
+    "maskedEmail": "i***@surebright.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public info channel (privacy)",
+    "sourceUrl": "https://www.surebright.com/privacy-policy"
+  },
+  {
+    "domain": "surebright.com",
+    "maskedEmail": "h***@surebright.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "contactus",
+    "roleOrContext": "Public hello channel (contactus)",
+    "sourceUrl": "https://www.surebright.com/contactus"
+  },
+  {
+    "domain": "surebright.com",
+    "maskedEmail": "s***@surebright.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "contactus",
+    "roleOrContext": "Public support channel (contactus)",
+    "sourceUrl": "https://www.surebright.com/contactus"
+  },
+  {
+    "domain": "slidely.ai",
+    "maskedEmail": "p***@slidely.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public privacy channel (privacy)",
+    "sourceUrl": "https://slidely.ai/privacy"
+  },
+  {
+    "domain": "slidely.ai",
+    "maskedEmail": "l***@slidely.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "terms",
+    "roleOrContext": "Public legal channel (terms)",
+    "sourceUrl": "https://slidely.ai/terms"
+  },
+  {
+    "domain": "drdroid.io",
+    "maskedEmail": "p***@drdroid.io",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public privacy channel (privacy)",
+    "sourceUrl": "https://docs.drdroid.io/policies/privacy-policy"
+  },
+  {
+    "domain": "drdroid.io",
+    "maskedEmail": "s***@drdroid.io",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public support channel (privacy)",
+    "sourceUrl": "https://docs.drdroid.io/policies/privacy-policy"
+  },
+  {
+    "domain": "peoplebox.ai",
+    "maskedEmail": "s***@peoplebox.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public support channel (privacy)",
+    "sourceUrl": "https://www.peoplebox.ai/privacy-policy/"
+  },
+  {
+    "domain": "peoplebox.ai",
+    "maskedEmail": "h***@peoplebox.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "contact",
+    "roleOrContext": "Public hello channel (contact)",
+    "sourceUrl": "https://www.peoplebox.ai/contact/"
+  },
+  {
+    "domain": "cardboard.ai",
+    "maskedEmail": "i***@cardboard.ai",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "security",
+    "roleOrContext": "Published team/employee email (security)",
+    "sourceUrl": "https://www.cardboard.ai/.well-known/security.txt"
+  },
+  {
+    "domain": "hiration.com",
+    "maskedEmail": "t***@hiration.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "about-us",
+    "roleOrContext": "Public team channel (about-us)",
+    "sourceUrl": "https://www.hiration.com/about-us/"
+  },
+  {
+    "domain": "hiration.com",
+    "maskedEmail": "m***@hiration.com",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "legal-resume-samples",
+    "roleOrContext": "Published team/employee email (legal-resume-samples)",
+    "sourceUrl": "https://www.hiration.com/legal-resume-samples/legal-assistant-resume-sample/"
+  },
+  {
+    "domain": "hiration.com",
+    "maskedEmail": "s***@hiration.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "blog",
+    "roleOrContext": "Public support channel (blog)",
+    "sourceUrl": "https://www.hiration.com/blog/legal-assistant-resume/"
+  },
+  {
+    "domain": "hiration.com",
+    "maskedEmail": "k***@hiration.com",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "blog",
+    "roleOrContext": "Published team/employee email (blog)",
+    "sourceUrl": "https://www.hiration.com/blog/legal-assistant-resume/"
+  },
+  {
+    "domain": "weekday.works",
+    "maskedEmail": "f***@weekday.works",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "jobs",
+    "roleOrContext": "Public founders channel (jobs)",
+    "sourceUrl": "https://www.weekday.works/jobs"
+  },
+  {
+    "domain": "weekday.works",
+    "maskedEmail": "p***@weekday.works",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public privacy channel (privacy)",
+    "sourceUrl": "https://www.weekday.works/privacy"
+  },
+  {
+    "domain": "bolna.ai",
+    "maskedEmail": "h***@bolna.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public hello channel (privacy)",
+    "sourceUrl": "https://www.bolna.ai/privacy-policy"
+  },
+  {
+    "domain": "getcone.io",
+    "maskedEmail": "s***@getcone.io",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "terms",
+    "roleOrContext": "Public support channel (terms)",
+    "sourceUrl": "https://getcone.io/terms"
+  },
+  {
+    "domain": "fieldproxy.ai",
+    "maskedEmail": "p***@fieldproxy.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public privacy channel (privacy)",
+    "sourceUrl": "https://www.fieldproxy.ai/privacy-policy"
+  },
+  {
+    "domain": "100x.bot",
+    "maskedEmail": "p***@100x.bot",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public privacy channel (privacy)",
+    "sourceUrl": "https://100x.bot/privacy"
+  },
+  {
+    "domain": "koshex.com",
+    "maskedEmail": "h***@koshex.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public help channel (privacy)",
+    "sourceUrl": "https://koshex.com/privacy-policy"
+  },
+  {
+    "domain": "koshex.com",
+    "maskedEmail": "u***@koshex.com",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "privacy",
+    "roleOrContext": "Published team/employee email (privacy)",
+    "sourceUrl": "https://koshex.com/privacy-policy"
+  },
+  {
+    "domain": "vahan.ai",
+    "maskedEmail": "h***@vahan.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "careers",
+    "roleOrContext": "Public hr channel (careers)",
+    "sourceUrl": "https://www.vahan.ai/careers/"
+  },
+  {
+    "domain": "infinityapp.in",
+    "maskedEmail": "s***@infinityapp.in",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "faqs",
+    "roleOrContext": "Public support channel (faqs)",
+    "sourceUrl": "https://www.infinityapp.in/faqs/topic/security-compliance"
+  },
+  {
+    "domain": "codingal.com",
+    "maskedEmail": "b***@codingal.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "press",
+    "roleOrContext": "Public billing channel (press)",
+    "sourceUrl": "https://www.codingal.com/press/"
+  },
+  {
+    "domain": "farmako.ai",
+    "maskedEmail": "l***@farmako.ai",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public legal channel (privacy)",
+    "sourceUrl": "https://farmako.ai/policy/"
+  },
+  {
+    "domain": "farmako.ai",
+    "maskedEmail": "o***@farmako.ai",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "privacy",
+    "roleOrContext": "Published team/employee email (privacy)",
+    "sourceUrl": "https://farmako.ai/policy/"
+  },
+  {
+    "domain": "google.com",
+    "maskedEmail": "p***@google.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "contact",
+    "roleOrContext": "Public press channel (contact)",
+    "sourceUrl": "https://about.google/company-info/contact-google/"
+  },
+  {
+    "domain": "google.com",
+    "maskedEmail": "s***@google.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "security",
+    "roleOrContext": "Public security channel (security)",
+    "sourceUrl": "https://www.google.com/.well-known/security.txt"
+  },
+  {
+    "domain": "ethosx.finance",
+    "maskedEmail": "t***@ethosx.finance",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "team",
+    "roleOrContext": "Public team channel (team)",
+    "sourceUrl": "https://www.ethosx.finance/team/"
+  },
+  {
+    "domain": "docvita.com",
+    "maskedEmail": "a***@docvita.com",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "privacy",
+    "roleOrContext": "Published team/employee email (privacy)",
+    "sourceUrl": "https://docvita.com/privacy-policy/"
+  },
+  {
+    "domain": "docvita.com",
+    "maskedEmail": "g***@docvita.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public grievances channel (privacy)",
+    "sourceUrl": "https://docvita.com/privacy-policy/"
+  },
+  {
+    "domain": "swadesiway.com",
+    "maskedEmail": "h***@swadesiway.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "about",
+    "roleOrContext": "Public hi channel (about)",
+    "sourceUrl": "https://swadesiway.com/about"
+  },
+  {
+    "domain": "superkalam.com",
+    "maskedEmail": "j***@superkalam.com",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "jobs",
+    "roleOrContext": "Published team/employee email (jobs)",
+    "sourceUrl": "https://www.ycombinator.com/companies/superkalam/jobs"
+  },
+  {
+    "domain": "algouniversity.com",
+    "maskedEmail": "c***@algouniversity.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "privacy",
+    "roleOrContext": "Public contact channel (privacy)",
+    "sourceUrl": "https://www.algouniversity.com/privacy/"
+  },
+  {
+    "domain": "algouniversity.com",
+    "maskedEmail": "s***@algouniversity.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "terms",
+    "roleOrContext": "Public support channel (terms)",
+    "sourceUrl": "https://www.algouniversity.com/terms/"
+  },
+  {
+    "domain": "algouniversity.com",
+    "maskedEmail": "a***@algouniversity.com",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "contact",
+    "roleOrContext": "Published team/employee email (contact)",
+    "sourceUrl": "https://www.algouniversity.com/contact/"
+  },
+  {
+    "domain": "xpaycheckout.com",
+    "maskedEmail": "s***@xpaycheckout.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "contact-us",
+    "roleOrContext": "Public support channel (contact-us)",
+    "sourceUrl": "https://www.xpaycheckout.com/Contact-Us"
+  },
+  {
+    "domain": "xpaycheckout.com",
+    "maskedEmail": "r***@xpaycheckout.com",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "contact-us",
+    "roleOrContext": "Published team/employee email (contact-us)",
+    "sourceUrl": "https://www.xpaycheckout.com/Contact-Us"
+  },
+  {
+    "domain": "xpaycheckout.com",
+    "maskedEmail": "h***@xpaycheckout.com",
+    "type": "role",
+    "patternHint": "generic",
+    "pageType": "contact-us",
+    "roleOrContext": "Public hello channel (contact-us)",
+    "sourceUrl": "https://www.xpaycheckout.com/Contact-Us"
+  },
+  {
+    "domain": "dosteducation.com",
+    "maskedEmail": "w***@dosteducation.com",
+    "type": "personal",
+    "patternHint": "first",
+    "pageType": "careers",
+    "roleOrContext": "Published team/employee email (careers)",
+    "sourceUrl": "https://www.dosteducation.com/careers"
   }
 ]

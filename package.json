@@ -11,6 +11,8 @@
     "test": "node --test tests/*.test.js",
     "data:validate": "node scripts/validate-data.mjs",
     "email:intel": "node scripts/email-intel.mjs",
+    "pipeline": "node scripts/pipeline/run.mjs",
+    "pipeline:offline": "node scripts/pipeline/run.mjs --offline",
     "db:migrate": "node scripts/migrate.mjs",
     "db:seed": "node scripts/seed.mjs",
     "doctor": "node scripts/doctor.mjs"

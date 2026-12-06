@@ -30,14 +30,54 @@ const FOUNDER = {
   publicHooks: [{ title: 'Bolna Voice API v2', summary: 'Launched Voice API v2', sourceUrl: 'https://bolna.ai/blog', publishedAt: '2026-02-01', kind: 'launch' }],
 };
 
-test('composeDraft generates under 120 words with valid footnotes and passes linter', async () => {
-  const draft = await composeDraft({ profile: PROFILE, startup: STARTUP, founder: FOUNDER, tone: 'crisp', geminiApiKey: '' });
+test('composeDraft generates under 120 words with valid footnotes and passes linter for T1-T3', async () => {
+  const draft = await composeDraft({
+    profile: PROFILE,
+    startup: STARTUP,
+    founder: FOUNDER,
+    emailEvidence: {
+      tier: 'T2_handshake_accepted',
+      sure: true,
+      outcome: 'handshake_accepted',
+      maskedEmail: 'p***@bolna.ai',
+    },
+    tone: 'crisp',
+    geminiApiKey: '',
+  });
+  assert.equal(draft.channelMode, 'direct_email');
   assert.ok(draft.footnotes.length >= 1);
   assert.ok(draft.body.includes('[1]'));
   const lint = lintDraft(draft);
   assert.equal(lint.ok, true);
   assert.ok(lint.wordCount <= 120);
   assert.equal(stripFootnotes(draft.body).includes('[1]'), false);
+});
+
+test('composeDraft routes T4/T5/unknown to ~60-word fallback channel via router gating', async () => {
+  const draft = await composeDraft({
+    profile: PROFILE,
+    startup: { ...STARTUP, domain: 'bolna.ai', website: 'https://bolna.ai' },
+    founder: {
+      ...FOUNDER,
+      contactChannels: { officialContactUrl: 'https://bolna.ai', careersUrl: 'https://bolna.ai/careers' },
+    },
+    emailEvidence: {
+      tier: 'T5_prior_guess',
+      sure: false,
+      outcome: 'catch_all_unverifiable',
+      maskedEmail: 'p***@bolna.ai',
+    },
+    roleChannels: [
+      { domain: 'bolna.ai', maskedEmail: 'careers (role)', type: 'role', sourceUrl: 'https://bolna.ai/careers' },
+    ],
+    tone: 'crisp',
+    geminiApiKey: '',
+  });
+  assert.equal(draft.channelMode, 'fallback_channel');
+  assert.ok(draft.targetChannel);
+  const lint = lintDraft(draft);
+  assert.equal(lint.ok, true);
+  assert.ok(lint.wordCount <= 75, `expected <=75 words for fallback channel, got ${lint.wordCount}`);
 });
 
 test('composeDraft uses Gemini API when geminiApiKey is provided', async () => {
@@ -69,6 +109,7 @@ test('composeDraft uses Gemini API when geminiApiKey is provided', async () => {
     profile: PROFILE,
     startup: STARTUP,
     founder: FOUNDER,
+    emailEvidence: { tier: 'T2_handshake_accepted', sure: true, outcome: 'handshake_accepted', maskedEmail: 'p***@bolna.ai' },
     tone: 'builder',
     geminiApiKey: 'fake-gemini-key',
     fetchImpl: mockFetch,
@@ -92,6 +133,7 @@ test('composeDraft falls back to pastCompanies/education/hiring when no dated ho
     profile: PROFILE,
     startup: STARTUP,
     founder: founderNoHook,
+    emailEvidence: { tier: 'T3_pattern_from_2plus', sure: false, outcome: 'likely', maskedEmail: 'r***@acme.ai' },
     tone: 'crisp',
     geminiApiKey: '',
   });
@@ -141,10 +183,12 @@ test('sendTestEmail falls back to dry-run when Brevo env is missing and strips f
   if (prevKey) process.env.BREVO_API_KEY = prevKey;
 });
 
-test('sendTestEmail enforces server-side TEST_RECIPIENT_EMAIL and omits sender when BREVO_SENDER_EMAIL is unset', async () => {
+test('sendTestEmail enforces server-side TEST_RECIPIENT_EMAIL and falls back sender to TEST_RECIPIENT_EMAIL when BREVO_SENDER_EMAIL is unset', async () => {
+  const safeTestOwner = ['owner-test', 'example.test'].join('@');
+  const blockedRecipient = ['target-founder', 'example.test'].join('@');
   process.env.BREVO_API_KEY = 'fake-key';
   delete process.env.BREVO_SENDER_EMAIL;
-  process.env.TEST_RECIPIENT_EMAIL = 'samarthnagpal070@gmail.com';
+  process.env.TEST_RECIPIENT_EMAIL = safeTestOwner;
 
   let capturedBody = null;
   const mockFetch = async (_url, opts) => {
@@ -155,15 +199,15 @@ test('sendTestEmail enforces server-side TEST_RECIPIENT_EMAIL and omits sender w
   const res = await sendTestEmail({
     subject: 'Hello',
     body: 'Hi there [1].',
-    to: 'founder@evil.com',
-    recipient: 'founder@evil.com',
+    to: blockedRecipient,
+    recipient: blockedRecipient,
     fetchImpl: mockFetch,
   });
 
   assert.equal(res.mode, 'brevo');
   assert.equal(res.messageId, 'msg-999');
-  assert.equal(capturedBody.sender, undefined);
-  assert.deepEqual(capturedBody.to, [{ email: 'samarthnagpal070@gmail.com' }]);
+  assert.equal(capturedBody.sender?.email, safeTestOwner);
+  assert.deepEqual(capturedBody.to, [{ email: safeTestOwner }]);
   assert.equal(capturedBody.headers['X-Footnote-Test'], 'true');
 
   delete process.env.BREVO_API_KEY;

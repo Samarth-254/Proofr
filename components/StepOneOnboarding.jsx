@@ -406,12 +406,12 @@ export default function StepOneOnboarding({ initialProfile }) {
         </span>
         <button
           type="submit"
-          disabled={saving || !profile.name.trim()}
+          disabled={saving || parsing || !profile.name.trim()}
           className="inline-flex items-center gap-2 border border-[var(--ink)] bg-[var(--ink)] px-5 py-2.5 font-mono text-xs uppercase tracking-wider text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-50"
         >
-          <Check className="h-4 w-4" strokeWidth={1.5} />
+          {saving ? <Loader2 className="h-4 w-4 animate-spin" strokeWidth={1.75} /> : <Check className="h-4 w-4" strokeWidth={1.5} />}
           {saving ? 'Saving & Ranking…' : 'Confirm & Find Founders'}
-          <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
+          {!saving && <ArrowRight className="h-4 w-4" strokeWidth={1.5} />}
         </button>
       </div>
     </form>

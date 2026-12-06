@@ -5,8 +5,8 @@ import AppShell from '@/components/AppShell';
 import DossierActions from '@/components/DossierActions';
 import {
   Chip,
+  EmailProofPanel,
   EvidenceLadder,
-  ProofStamp,
   SectionHeader,
 } from '@/components/ui/ManuscriptPrimitives';
 import { getPageContext } from '@/lib/server-context';
@@ -38,6 +38,7 @@ function FactRow({ label, fact }) {
 
 export default async function DossierDetailPage({ params }) {
   const { id } = await params;
+  const decodedId = decodeURIComponent(id);
   const ctx = await getPageContext();
   const [profile, startups, founders, evidenceMap] = await Promise.all([
     ctx.workspace ? ctx.repo.getProfile(ctx.workspace.id) : null,
@@ -46,7 +47,7 @@ export default async function DossierDetailPage({ params }) {
     ctx.repo.getEmailEvidenceMap(),
   ]);
 
-  const founder = founders.find((f) => f.id === id);
+  const founder = founders.find((f) => f.id === decodedId || f.id === id);
   if (!founder) notFound();
 
   const startup = startups.find((s) => s.id === founder.startupId);
@@ -189,21 +190,13 @@ export default async function DossierDetailPage({ params }) {
           </section>
         </div>
 
-        {/* Right 4 cols: Contact Channels & Email Evidence Ladder */}
+        {/* Right 4 cols: Proof Panel, Channels & Email Evidence Ladder */}
         <aside className="lg:col-span-4 space-y-6">
           <div className="border border-[var(--rule)] bg-[var(--paper)] p-5 space-y-4">
-            <div className="flex items-center justify-between">
-              <h2 className="font-mono text-xs uppercase tracking-widest text-[var(--ink-2)]">
-                Email Evidence
-              </h2>
-              <ProofStamp outcome={emailEvidence?.outcome || 'unknown'} size="lg" />
-            </div>
-            <div className="border border-[var(--rule)] bg-[var(--paper-2)]/50 p-3 font-mono text-xs space-y-1">
-              <div>Masked: <strong>{emailEvidence?.maskedEmail || `—@${startup.domain}`}</strong></div>
-              <div>Provider: {emailEvidence?.mxProvider || 'Unknown'}</div>
-              <div>SPF: {emailEvidence?.hasSpf ? 'present' : 'missing'} · DMARC: {emailEvidence?.hasDmarc ? 'present' : 'missing'}</div>
-            </div>
-            <p className="text-xs text-[var(--ink-2)]">{emailEvidence?.reason || 'Not yet probed.'}</p>
+            <h2 className="font-mono text-xs uppercase tracking-widest text-[var(--ink-2)]">
+              Proof Panel &amp; Email Tier
+            </h2>
+            <EmailProofPanel emailEvidence={emailEvidence} domain={startup.domain} />
             <EvidenceLadder activeLevel={emailEvidence?.evidenceLevel || 'guess'} />
           </div>
 

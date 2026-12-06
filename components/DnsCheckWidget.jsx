@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { Loader2 } from 'lucide-react';
 
 export default function DnsCheckWidget() {
   const [domain, setDomain] = useState('razorpay.com');
@@ -39,8 +40,9 @@ export default function DnsCheckWidget() {
         <button
           type="submit"
           disabled={loading}
-          className="border border-[var(--ink)] bg-[var(--ink)] px-4 py-2 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-50"
+          className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-4 py-2 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] disabled:opacity-50"
         >
+          {loading && <Loader2 className="h-3.5 w-3.5 animate-spin" strokeWidth={1.75} />}
           {loading ? 'Checking…' : 'Check MX / SPF / DMARC'}
         </button>
       </form>

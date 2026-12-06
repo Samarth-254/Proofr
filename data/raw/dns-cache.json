@@ -1,0 +1,533 @@
+{
+  "adalat.ai": {
+    "domain": "adalat.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:22.044Z"
+  },
+  "ramain.ai": {
+    "domain": "ramain.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:21.905Z"
+  },
+  "surebright.com": {
+    "domain": "surebright.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Microsoft 365",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:23.412Z"
+  },
+  "algotest.in": {
+    "domain": "algotest.in",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:23.173Z"
+  },
+  "clinikally.com": {
+    "domain": "clinikally.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:23.937Z"
+  },
+  "gromo.in": {
+    "domain": "gromo.in",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:23.789Z"
+  },
+  "ressl.ai": {
+    "domain": "ressl.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:22.714Z"
+  },
+  "frekil.com": {
+    "domain": "frekil.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:22.717Z"
+  },
+  "yenmo.in": {
+    "domain": "yenmo.in",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:28.703Z"
+  },
+  "getcore.me": {
+    "domain": "getcore.me",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Custom/Other",
+    "hasSpf": false,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:32.456Z"
+  },
+  "drdroid.io": {
+    "domain": "drdroid.io",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:27.611Z"
+  },
+  "coupl.money": {
+    "domain": "coupl.money",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:28.703Z"
+  },
+  "craze.ai": {
+    "domain": "craze.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Custom/Other",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:26.426Z"
+  },
+  "slidely.ai": {
+    "domain": "slidely.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Microsoft 365",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:29.009Z"
+  },
+  "peoplebox.ai": {
+    "domain": "peoplebox.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:27.612Z"
+  },
+  "hiration.com": {
+    "domain": "hiration.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:27.599Z"
+  },
+  "karboncard.com": {
+    "domain": "karboncard.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Microsoft 365",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:34.334Z"
+  },
+  "weekday.works": {
+    "domain": "weekday.works",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:37.304Z"
+  },
+  "cardboard.ai": {
+    "domain": "cardboard.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:34.950Z"
+  },
+  "lab0.ai": {
+    "domain": "lab0.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:35.563Z"
+  },
+  "clueso.io": {
+    "domain": "clueso.io",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:35.768Z"
+  },
+  "bolna.ai": {
+    "domain": "bolna.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": false,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:33.618Z"
+  },
+  "cashfree.com": {
+    "domain": "cashfree.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:35.768Z"
+  },
+  "waybill.to": {
+    "domain": "waybill.to",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:35.574Z"
+  },
+  "result.dev": {
+    "domain": "result.dev",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:42.318Z"
+  },
+  "rowboatlabs.com": {
+    "domain": "rowboatlabs.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:40.376Z"
+  },
+  "floworks.ai": {
+    "domain": "floworks.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:41.707Z"
+  },
+  "100x.bot": {
+    "domain": "100x.bot",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:40.377Z"
+  },
+  "getcone.io": {
+    "domain": "getcone.io",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:41.421Z"
+  },
+  "fieldproxy.ai": {
+    "domain": "fieldproxy.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:40.888Z"
+  },
+  "koshex.com": {
+    "domain": "koshex.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:41.431Z"
+  },
+  "sparkstudio.co": {
+    "domain": "sparkstudio.co",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:41.447Z"
+  },
+  "statiq.in": {
+    "domain": "statiq.in",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Microsoft 365",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:44.881Z"
+  },
+  "enerjazz.tech": {
+    "domain": "enerjazz.tech",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:45.088Z"
+  },
+  "front.page": {
+    "domain": "front.page",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:47.032Z"
+  },
+  "codingal.com": {
+    "domain": "codingal.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:46.228Z"
+  },
+  "swadesh.co": {
+    "domain": "swadesh.co",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:46.225Z"
+  },
+  "infinityapp.in": {
+    "domain": "infinityapp.in",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:45.088Z"
+  },
+  "vahan.ai": {
+    "domain": "vahan.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:46.930Z"
+  },
+  "kailashlabs.com": {
+    "domain": "kailashlabs.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": false,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:45.087Z"
+  },
+  "redapto.com": {
+    "domain": "redapto.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:49.489Z"
+  },
+  "usesolari.ai": {
+    "domain": "usesolari.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:48.261Z"
+  },
+  "ethosx.finance": {
+    "domain": "ethosx.finance",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:48.261Z"
+  },
+  "docvita.com": {
+    "domain": "docvita.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": false,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:50.207Z"
+  },
+  "ivy.homes": {
+    "domain": "ivy.homes",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:49.489Z"
+  },
+  "zealth-ai.com": {
+    "domain": "zealth-ai.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:48.260Z"
+  },
+  "bimaplan.co": {
+    "domain": "bimaplan.co",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:48.261Z"
+  },
+  "swadesiway.com": {
+    "domain": "swadesiway.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:52.972Z"
+  },
+  "farmako.ai": {
+    "domain": "farmako.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:54.201Z"
+  },
+  "getkosh.com": {
+    "domain": "getkosh.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:53.297Z"
+  },
+  "dosteducation.com": {
+    "domain": "dosteducation.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": false,
+    "hasDmarc": false,
+    "inspectedAt": "2026-12-06T11:55:52.971Z"
+  },
+  "superkalam.com": {
+    "domain": "superkalam.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:54.201Z"
+  },
+  "materialdepot.com": {
+    "domain": "materialdepot.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:52.972Z"
+  },
+  "coulomb.ai": {
+    "domain": "coulomb.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:54.201Z"
+  },
+  "algouniversity.com": {
+    "domain": "algouniversity.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:52.971Z"
+  },
+  "retape.ai": {
+    "domain": "retape.ai",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:57.134Z"
+  },
+  "xpaycheckout.com": {
+    "domain": "xpaycheckout.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": false,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:56.016Z"
+  },
+  "primevault.com": {
+    "domain": "primevault.com",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:56.015Z"
+  },
+  "explorex.co": {
+    "domain": "explorex.co",
+    "mxRecords": [],
+    "hasMx": true,
+    "mxProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "inspectedAt": "2026-12-06T11:55:56.015Z"
+  }
+}
