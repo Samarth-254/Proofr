@@ -1,5 +1,6 @@
 import { Suspense } from 'react';
 import Link from 'next/link';
+import { redirect } from 'next/navigation';
 import { Show, SignInButton, SignUpButton, UserButton } from '@clerk/nextjs';
 import {
   ArrowRight,
@@ -23,7 +24,7 @@ const STEPS = [
   {
     num: '01',
     title: 'Add your background',
-    desc: 'Sign in and upload your PDF resume. Gemini 3.5 Flash Lite Vision extracts your college, internships, skills, and top 5 Spikes.',
+    desc: 'Sign in and upload your PDF resume. Footnote extracts your college, internships, skills, and top 5 Spikes.',
     icon: Upload,
   },
   {
@@ -82,7 +83,7 @@ const FAQS = [
   },
   {
     q: 'How is my resume parsed and stored?',
-    a: 'After you sign in, your PDF (<5 MB) is stored privately on the server and parsed via Gemini 3.5 Flash Lite Vision with a strict schema to extract real employers, college, skills, and 5 proof-of-work Spikes.',
+    a: 'After you sign in, your PDF (<5 MB) is stored privately on the server and parsed with structured schema extraction to capture real employers, college, skills, and 5 proof-of-work Spikes.',
   },
   {
     q: 'Can this accidentally email a real founder?',
@@ -104,6 +105,11 @@ export default async function LandingPage() {
   ]);
 
   const hasSession = Boolean(ctx.workspace && profile?.name);
+
+  // If the user is already signed in with Clerk, go straight to Step 1 (/profile) or Step 2 (/discover)
+  if (ctx.hasClerk && ctx.workspace) {
+    redirect(hasSession ? '/discover' : '/profile');
+  }
 
   // Pick 6 diverse startups across sectors/cities for the live preview strip
   const previewStartups = [];
@@ -152,12 +158,12 @@ export default async function LandingPage() {
             {ctx.hasClerk ? (
               <Suspense fallback={null}>
                 <Show when="signed-out">
-                  <SignInButton mode="redirect">
+                  <SignInButton mode="redirect" forceRedirectUrl="/profile">
                     <button type="button" className="text-[var(--ink)] hover:text-[var(--proof-red)]">
                       Sign in
                     </button>
                   </SignInButton>
-                  <SignUpButton mode="redirect">
+                  <SignUpButton mode="redirect" forceRedirectUrl="/profile">
                     <button
                       type="button"
                       className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3.5 py-2 text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] transition-colors"
@@ -214,7 +220,7 @@ export default async function LandingPage() {
                 {ctx.hasClerk ? (
                   <Suspense fallback={null}>
                     <Show when="signed-out">
-                      <SignUpButton mode="redirect">
+                      <SignUpButton mode="redirect" forceRedirectUrl="/profile">
                         <button
                           type="button"
                           className="inline-flex items-center gap-2 border border-[var(--ink)] bg-[var(--ink)] px-6 py-3 font-mono text-xs uppercase tracking-wider text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] transition-colors"

@@ -98,7 +98,7 @@ export default function ProfileClient({ initialProfile }) {
         type: 'ok',
         msg:
           parsed.parser === 'gemini-3.5-flash-lite-vision'
-            ? `Parsed via Gemini 3.5 Flash Lite Vision & stored on server (${upData.fileName}). Review & click Save Profile.`
+            ? `Resume parsed & stored on server (${upData.fileName}). Review & click Save Profile.`
             : `Parsed locally (${upData?.parseError || 'fallback'}). Review & click Save Profile.`,
       });
     } catch (err) {

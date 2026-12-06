@@ -36,7 +36,18 @@ export default function RootLayout({ children }) {
       className={`${instrumentSerif.variable} ${instrumentSans.variable} ${jetbrainsMono.variable}`}
     >
       <body className="min-h-screen paper-grain text-[var(--ink)]">
-        {hasClerk ? <ClerkProvider>{children}</ClerkProvider> : children}
+        {hasClerk ? (
+          <ClerkProvider
+            signInUrl="/sign-in"
+            signUpUrl="/sign-up"
+            signInFallbackRedirectUrl="/profile"
+            signUpFallbackRedirectUrl="/profile"
+          >
+            {children}
+          </ClerkProvider>
+        ) : (
+          children
+        )}
       </body>
     </html>
   );

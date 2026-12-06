@@ -21,7 +21,7 @@ export default function SignInPage() {
 
       {hasClerk ? (
         <Suspense fallback={<div className="font-mono text-xs">Loading sign-in…</div>}>
-          <SignIn fallbackRedirectUrl="/profile" signUpUrl="/sign-up" />
+          <SignIn forceRedirectUrl="/profile" fallbackRedirectUrl="/profile" signUpUrl="/sign-up" />
         </Suspense>
       ) : (
         <div className="max-w-md border border-[var(--ink)] bg-[var(--paper)] p-6 space-y-3 text-xs">

@@ -127,7 +127,7 @@ export default function DraftsClient({
           prev.map((item) => (item.id === activeDraft.id ? nextDraft : item))
         );
         setSelectedId(nextDraft.id);
-        setToast({ type: 'ok', msg: `Drafted in ${tone} tone via Gemini.` });
+        setToast({ type: 'ok', msg: `Drafted in ${tone} tone.` });
       }
     } finally {
       setBusy(false);

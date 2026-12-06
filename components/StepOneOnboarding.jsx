@@ -140,13 +140,13 @@ export default function StepOneOnboarding({ initialProfile }) {
               Upload your resume to <em className="italic text-[var(--proof-red)]">begin</em>
             </h2>
           </div>
-          <Chip>Gemini 3.5 Flash Lite Vision</Chip>
+          <Chip>Step 1 · PDF Parser</Chip>
         </div>
 
         <label className="flex cursor-pointer flex-col items-center justify-center border-2 border-dashed border-[var(--ink-2)] bg-[var(--paper-2)]/50 px-6 py-12 text-center hover:bg-[var(--paper-2)] transition-colors">
           <Upload className="h-7 w-7 text-[var(--proof-red)] mb-3" strokeWidth={1.5} />
           <span className="font-serif text-2xl text-[var(--ink)]">
-            {parsing ? 'Reading your resume with Gemini Vision…' : 'Drop your PDF resume here, or click to browse'}
+            {parsing ? 'Reading your resume…' : 'Drop your PDF resume here, or click to browse'}
           </span>
           <span className="mt-1.5 font-mono text-xs text-[var(--ink-2)]">
             PDF under 5 MB · Stored locally on server · Extracts education, internships, skills &amp; top 5 Spikes
