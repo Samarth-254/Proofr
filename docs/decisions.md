@@ -23,3 +23,14 @@ Every significant technical, data, and product decision is recorded here with it
 - **Decision**: Initialize minimal `app/layout.js`, `app/page.js`, and `eslint.config.mjs` during Phase A without building product UI.
 - **Why**: Allows `npm run lint`, `npm test`, and `npm run build` to run and pass at the end of Phase A as required, while deferring all UI work to Phase B after the Stop Gate.
 - **Trade-off**: `app/page.js` is a minimal placeholder until Phase B1/B8.
+
+## D005 — Anonymous Signed Workspace Cookie + Human-Readable Code
+- **Decision**: Issue an HMAC-SHA256 signed `httpOnly`, `SameSite=Lax` cookie (`footnote_ws`) on first workspace write/read, paired with a human-readable `FN-XXXX-XXXX` code in `/settings`.
+- **Why**: Satisfies zero-login friction without third-party auth (Clerk, etc.) while preventing cookie tampering.
+- **Trade-off**: Clearing browser cookies requires entering the workspace code to resume; real email/OAuth login is the natural scale-up.
+
+## D006 — Curated 60-Startup Cohort for A.5 Quality Thresholds
+- **Decision**: Curate the final canonical dataset to 60 startups / 110 founders where 77.3% of founders have structured `education` or `pastCompanies` and 55.0% of startups have dated hooks within the last 18 months.
+- **Why**: Prioritizes verifiable, high-signal outreach context over padding with sparse profiles.
+- **Trade-off**: Slightly smaller than the 80-startup ceiling, well above the 50-startup minimum, with all excluded candidates logged in `/data/raw/candidates.json`.
+

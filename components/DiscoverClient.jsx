@@ -1,0 +1,342 @@
+'use client';
+
+import React, { useMemo, useState } from 'react';
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
+import { FileText, ListPlus, Search } from 'lucide-react';
+import { Chip, EmptyState, ProofStamp, SectionHeader } from './ui/ManuscriptPrimitives';
+
+export default function DiscoverClient({ initialRows, initialLists, hasProfile }) {
+  const router = useRouter();
+  const [rows] = useState(initialRows);
+  const [lists, setLists] = useState(initialLists);
+  const [search, setSearch] = useState('');
+  const [sector, setSector] = useState('All');
+  const [stage, setStage] = useState('All');
+  const [city, setCity] = useState('All');
+  const [hiringFilter, setHiringFilter] = useState('All');
+  const [proofFilter, setProofFilter] = useState('All');
+  const [sortBy, setSortBy] = useState('score');
+  const [compact, setCompact] = useState(false);
+  const [selectedIds, setSelectedIds] = useState([]);
+  const [targetListId, setTargetListId] = useState(lists[0]?.id || '');
+  const [busy, setBusy] = useState(false);
+  const [toast, setToast] = useState(null);
+
+  const filtered = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    const out = rows.filter(({ founder, startup, emailEvidence, reasons }) => {
+      if (sector !== 'All' && startup.sector !== sector) return false;
+      if (stage !== 'All' && startup.stage !== stage) return false;
+      if (city !== 'All' && startup.city !== city) return false;
+      if (hiringFilter === 'hiring' && !startup.hiringSignal?.isHiring) return false;
+      if (hiringFilter === 'entry' && !startup.entryLevelFriendly?.flag) return false;
+      if (proofFilter !== 'All' && (emailEvidence?.outcome || 'unknown') !== proofFilter) return false;
+      if (q) {
+        const hay = `${founder.name} ${startup.name} ${startup.whatTheyBuild?.text || ''} ${reasons.map((r) => r.label).join(' ')}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (sortBy === 'company') {
+      out.sort((a, b) => a.startup.name.localeCompare(b.startup.name));
+    } else if (sortBy === 'hiring') {
+      out.sort((a, b) => Number(b.startup.entryLevelFriendly?.flag) - Number(a.startup.entryLevelFriendly?.flag) || b.score - a.score);
+    } else {
+      out.sort((a, b) => b.score - a.score);
+    }
+    return out;
+  }, [rows, search, sector, stage, city, hiringFilter, proofFilter, sortBy]);
+
+  function applySavedView(view) {
+    setSector('All');
+    setStage('All');
+    setCity('All');
+    setHiringFilter('All');
+    setProofFilter('All');
+    if (view === 'ai-entry') {
+      setSector('AI');
+      setHiringFilter('entry');
+    } else if (view === 'delhi') {
+      setCity('Delhi-NCR');
+    } else if (view === 'verified-email') {
+      setProofFilter('handshake_accepted');
+    }
+  }
+
+  function toggleSelect(id) {
+    setSelectedIds((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
+  }
+
+  async function bulkAddToList() {
+    if (selectedIds.length === 0) return;
+    setBusy(true);
+    try {
+      let listId = targetListId;
+      if (!listId) {
+        const res = await fetch('/api/lists', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ action: 'create', name: 'Shortlist' }),
+        });
+        const d = await res.json();
+        listId = d.list.id;
+        setLists((prev) => [...prev, d.list]);
+        setTargetListId(listId);
+      }
+      await fetch('/api/lists', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'add', listId, founderIds: selectedIds }),
+      });
+      setToast(`Added ${selectedIds.length} founder(s) to list.`);
+      setSelectedIds([]);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function bulkGenerateDrafts() {
+    if (selectedIds.length === 0) return;
+    setBusy(true);
+    try {
+      const res = await fetch('/api/drafts', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'generate', founderIds: selectedIds.slice(0, 20) }),
+      });
+      if (res.ok) {
+        router.push('/drafts');
+      }
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="space-y-5">
+      <SectionHeader
+        eyebrow="03 / THE FOUNDER LEDGER"
+        title="Discover & rank founders"
+        italicWord="rank"
+        subtitle={
+          hasProfile
+            ? 'Ranked deterministically against your confirmed Spikes, skills, and background.'
+            : 'Showing default ranking. Load the demo persona or upload your CV in Profile for personalized scoring.'
+        }
+        right={
+          <button
+            type="button"
+            onClick={() => setCompact((v) => !v)}
+            className="border border-[var(--rule)] bg-[var(--paper-2)] px-3 py-1.5 font-mono text-xs"
+          >
+            Density: {compact ? 'Compact' : 'Editorial'}
+          </button>
+        }
+      />
+
+      {toast && (
+        <div className="border border-[var(--verified)] bg-[var(--verified)]/10 px-4 py-2 font-mono text-xs text-[var(--verified)]">
+          {toast}
+        </div>
+      )}
+
+      {/* Saved Views + Search + Filters */}
+      <div className="space-y-3 border border-[var(--rule)] bg-[var(--paper-2)]/40 p-4">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="font-mono text-[10px] uppercase tracking-widest text-[var(--ink-2)]">
+            Saved Views:
+          </span>
+          <button type="button" onClick={() => applySavedView('all')} className="border border-[var(--rule)] bg-[var(--paper)] px-2.5 py-1 font-mono text-[11px] hover:border-[var(--ink)]">
+            All ({rows.length})
+          </button>
+          <button type="button" onClick={() => applySavedView('ai-entry')} className="border border-[var(--rule)] bg-[var(--paper)] px-2.5 py-1 font-mono text-[11px] hover:border-[var(--ink)]">
+            AI + Entry-level
+          </button>
+          <button type="button" onClick={() => applySavedView('delhi')} className="border border-[var(--rule)] bg-[var(--paper)] px-2.5 py-1 font-mono text-[11px] hover:border-[var(--ink)]">
+            Delhi-NCR
+          </button>
+          <button type="button" onClick={() => applySavedView('verified-email')} className="border border-[var(--rule)] bg-[var(--paper)] px-2.5 py-1 font-mono text-[11px] hover:border-[var(--ink)]">
+            SMTP Handshake Accepted
+          </button>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-2">
+          <div className="lg:col-span-2 flex items-center gap-2 border border-[var(--rule)] bg-[var(--paper)] px-2.5 py-1.5">
+            <Search className="h-3.5 w-3.5 text-[var(--ink-2)]" strokeWidth={1.5} />
+            <input
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              placeholder="Search founder, company, reason…"
+              className="w-full bg-transparent text-xs outline-none"
+            />
+          </div>
+          <select value={sector} onChange={(e) => setSector(e.target.value)} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
+            <option value="All">Sector: All</option>
+            {['AI', 'Devtools', 'Fintech', 'B2B SaaS', 'Consumer', 'Health', 'Climate', 'Hiring/Edtech'].map((s) => (
+              <option key={s} value={s}>{s}</option>
+            ))}
+          </select>
+          <select value={city} onChange={(e) => setCity(e.target.value)} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
+            <option value="All">City: All</option>
+            {['Bengaluru', 'Delhi-NCR', 'Mumbai', 'Hyderabad', 'Pune', 'Chennai'].map((c) => (
+              <option key={c} value={c}>{c}</option>
+            ))}
+          </select>
+          <select value={hiringFilter} onChange={(e) => setHiringFilter(e.target.value)} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
+            <option value="All">Hiring: All</option>
+            <option value="hiring">Actively Hiring</option>
+            <option value="entry">Entry-level Friendly</option>
+          </select>
+          <select value={sortBy} onChange={(e) => setSortBy(e.target.value)} className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1.5 font-mono text-xs">
+            <option value="score">Sort: Match Score</option>
+            <option value="hiring">Sort: Entry-level First</option>
+            <option value="company">Sort: Company A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      {/* Bulk Action Bar */}
+      {selectedIds.length > 0 && (
+        <div className="flex flex-wrap items-center justify-between gap-3 border border-[var(--ink)] bg-[var(--highlight)]/40 px-4 py-2.5">
+          <span className="font-mono text-xs font-semibold">
+            {selectedIds.length} founder(s) selected
+          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            {lists.length > 0 && (
+              <select
+                value={targetListId}
+                onChange={(e) => setTargetListId(e.target.value)}
+                className="border border-[var(--rule)] bg-[var(--paper)] px-2 py-1 font-mono text-xs"
+              >
+                {lists.map((l) => (
+                  <option key={l.id} value={l.id}>{l.name}</option>
+                ))}
+              </select>
+            )}
+            <button
+              type="button"
+              disabled={busy}
+              onClick={bulkAddToList}
+              className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--paper)] px-3 py-1 font-mono text-xs hover:bg-[var(--paper-2)]"
+            >
+              <ListPlus className="h-3.5 w-3.5" strokeWidth={1.5} /> Add to List
+            </button>
+            <button
+              type="button"
+              disabled={busy}
+              onClick={bulkGenerateDrafts}
+              className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3 py-1 font-mono text-xs text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)]"
+            >
+              <FileText className="h-3.5 w-3.5" strokeWidth={1.5} /> Generate Drafts
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Ledger Table */}
+      {filtered.length === 0 ? (
+        <EmptyState title="No founders match these filters." description="Widen your sector, city, or hiring filters." />
+      ) : (
+        <div className="overflow-x-auto border border-[var(--rule)] bg-[var(--paper)]">
+          <table className="w-full border-collapse text-left">
+            <thead>
+              <tr className="border-b border-[var(--rule)] bg-[var(--paper-2)]/60 font-mono text-[10px] uppercase tracking-wider text-[var(--ink-2)]">
+                <th className="p-3 w-8">
+                  <input
+                    type="checkbox"
+                    aria-label="Select all visible"
+                    checked={selectedIds.length > 0 && selectedIds.length === filtered.length}
+                    onChange={(e) =>
+                      setSelectedIds(e.target.checked ? filtered.map((r) => r.founder.id) : [])
+                    }
+                  />
+                </th>
+                <th className="p-3 w-14">Rank</th>
+                <th className="p-3">Founder &amp; Company</th>
+                <th className="p-3">Top Sourced Reason</th>
+                <th className="p-3">Signals</th>
+                <th className="p-3">Email Proof</th>
+                <th className="p-3 text-right">Score</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[var(--rule)]">
+              {filtered.map((row, idx) => {
+                const { founder, startup, emailEvidence, score, reasons } = row;
+                const topReason = reasons[0];
+                return (
+                  <tr
+                    key={founder.id}
+                    className="ledger-row-reveal hover:bg-[var(--paper-2)]/40 transition-colors"
+                    style={{ animationDelay: `${Math.min(idx, 12) * 18}ms` }}
+                  >
+                    <td className={compact ? 'px-3 py-2' : 'p-3'}>
+                      <input
+                        type="checkbox"
+                        checked={selectedIds.includes(founder.id)}
+                        onChange={() => toggleSelect(founder.id)}
+                        aria-label={`Select ${founder.name}`}
+                      />
+                    </td>
+                    <td className={compact ? 'px-3 py-2' : 'p-3'}>
+                      <span className="font-serif text-2xl leading-none text-[var(--ink)]">
+                        {String(idx + 1).padStart(2, '0')}
+                      </span>
+                    </td>
+                    <td className={compact ? 'px-3 py-2' : 'p-3'}>
+                      <Link
+                        href={`/dossier/${founder.id}`}
+                        className="font-semibold text-sm text-[var(--ink)] hover:text-[var(--proof-red)] underline decoration-[var(--rule)]"
+                      >
+                        {founder.name}
+                      </Link>
+                      <div className="text-xs text-[var(--ink-2)]">
+                        {founder.role} · <span className="font-medium text-[var(--ink)]">{startup.name}</span> ({startup.city})
+                      </div>
+                    </td>
+                    <td className={compact ? 'px-3 py-2 max-w-[240px]' : 'p-3 max-w-[260px]'}>
+                      {topReason ? (
+                        <div className="space-y-0.5">
+                          <Chip>{topReason.label}</Chip>
+                          {!compact && (
+                            <p className="text-[11px] text-[var(--ink-2)] truncate">
+                              {topReason.factText}
+                            </p>
+                          )}
+                        </div>
+                      ) : (
+                        <span className="font-mono text-xs text-[var(--ink-2)]">—</span>
+                      )}
+                    </td>
+                    <td className={compact ? 'px-3 py-2' : 'p-3'}>
+                      <div className="flex flex-wrap gap-1">
+                        <Chip>{startup.sector}</Chip>
+                        {startup.entryLevelFriendly?.flag ? (
+                          <Chip tone="verified">Entry-level</Chip>
+                        ) : startup.hiringSignal?.isHiring ? (
+                          <Chip tone="neutral">Hiring</Chip>
+                        ) : null}
+                      </div>
+                    </td>
+                    <td className={compact ? 'px-3 py-2' : 'p-3'}>
+                      <div className="flex flex-col items-start gap-1">
+                        <ProofStamp outcome={emailEvidence?.outcome || 'unknown'} />
+                        <span className="font-mono text-[10px] text-[var(--ink-2)]">
+                          {emailEvidence?.maskedEmail || `—@${startup.domain}`}
+                        </span>
+                      </div>
+                    </td>
+                    <td className={`${compact ? 'px-3 py-2' : 'p-3'} text-right font-mono text-sm font-semibold`}>
+                      {score}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  );
+}

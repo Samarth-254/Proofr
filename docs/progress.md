@@ -11,12 +11,13 @@
 - [x] A6: Stop Gate report & approved with A.5 conditions
 - [x] A.5: Structured edu/pastCompanies (77.3%), 18m dated hooks (55.0%), entry-level roles (10), calibrated email-intel, 40/40 URL check
 
-## Phase B — Product (Active)
-- [ ] B0: DB migrations, Neon + Local repo adapters, contract tests, signed workspace cookie, `npm run doctor`, DB-backed rate limit
-- [ ] B1: Design system ("The Annotated Manuscript") + 11-section app shell + `/design`
-- [ ] B2: Profile (client-side PDF parsing, What we read, 3 questions, 5 Spikes, demo persona)
-- [ ] B3: Discover + Dossier (deterministic matcher + ledger + dossier drawer/page)
-- [ ] B5: Drafts + Brevo (bulk generate, 3-pane editor, footnotes, margin notes, linter, test-send guardrail)
-- [ ] B6: Outreach + Follow-ups (board/table, day 3/7/14 drafts, export, bell, activity)
-- [ ] B7: Desk + Analytics (real data + hand-built SVG charts)
-- [ ] B8–B10: Data room, Settings, `/`, `/method` (live DNS), `/privacy`, `/remove`, polish, README, tests
+## Phase B — Product (Complete)
+- [x] B0: DB migrations, Neon + Local repo adapters, contract tests, signed workspace cookie, `npm run doctor`, DB-backed rate limit
+- [x] B1: Design system ("The Annotated Manuscript") + 11-section app shell + `/design`
+- [x] B2: Profile (client-side PDF parsing, What we read, 3 questions, 5 Spikes, demo persona)
+- [x] B3: Discover + Dossier (deterministic matcher + ledger + dossier drawer/page)
+- [x] B4: Lists (create/rename/delete, add/remove, export)
+- [x] B5: Drafts + Brevo (bulk generate, 3-pane editor, footnotes, margin notes, linter, test-send guardrail)
+- [x] B6: Outreach + Follow-ups (board/table, day 3/7/14 drafts, export, bell, activity)
+- [x] B7: Desk + Analytics (real data + hand-built SVG charts)
+- [x] B8–B10: Data room, Settings, `/`, `/method` (live DNS), `/privacy`, `/remove`, polish, README, tests

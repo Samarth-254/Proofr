@@ -12,7 +12,84 @@
   --caution: #B8741A;
 }
 
+@theme inline {
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-sans: var(--font-instrument-sans), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+* {
+  border-color: var(--rule);
+}
+
 body {
   background-color: var(--paper);
   color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--proof-red);
+  outline-offset: 2px;
+}
+
+/* Subtle ~4% paper grain via inline SVG noise */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+}
+
+@keyframes highlightDraw {
+  from {
+    background-size: 0% 42%;
+  }
+  to {
+    background-size: 100% 42%;
+  }
+}
+
+.fn-highlight {
+  background-image: linear-gradient(transparent 58%, var(--highlight) 58%);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 42%;
+  animation: highlightDraw 380ms ease-out forwards;
+}
+
+@keyframes stampPress {
+  0% {
+    transform: rotate(-5deg) scale(1.18);
+    opacity: 0.4;
+  }
+  100% {
+    transform: rotate(-3deg) scale(1);
+    opacity: 1;
+  }
+}
+
+.proof-stamp-anim {
+  animation: stampPress 160ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes ledgerReveal {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ledger-row-reveal {
+  animation: ledgerReveal 220ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fn-highlight,
+  .proof-stamp-anim,
+  .ledger-row-reveal {
+    animation: none !important;
+  }
 }
