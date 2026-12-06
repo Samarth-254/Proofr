@@ -91,7 +91,7 @@ test('parseCvPdfWithGemini sends base64 PDF + responseSchema and validates struc
 
   assert.equal(res.name, 'Samarth Nagpal');
   assert.deepEqual(res.pastCompanies, ['Spendline', 'Datagen Internet Services Pvt. Ltd.', 'DishTv']);
-  assert.equal(res.parser, 'gemini-2.5-flash-vision');
+  assert.equal(res.parser, 'gemini-3.5-flash-lite-vision');
   assert.equal(capturedBody.generationConfig.responseMimeType, 'application/json');
   assert.ok(capturedBody.generationConfig.responseSchema);
   assert.equal(capturedBody.contents[0].parts[0].inlineData.mimeType, 'application/pdf');

@@ -75,7 +75,7 @@ test('composeDraft uses Gemini API when geminiApiKey is provided', async () => {
   });
 
   assert.ok(calledUrl.includes('generativelanguage.googleapis.com'));
-  assert.equal(draft.generator, 'gemini-2.5-flash');
+  assert.equal(draft.generator, 'gemini-3.5-flash-lite');
   assert.ok(draft.body.includes('[1]'));
   assert.equal(lintDraft(draft).ok, true);
 });

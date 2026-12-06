@@ -97,8 +97,8 @@ export default function ProfileClient({ initialProfile }) {
       setToast({
         type: 'ok',
         msg:
-          parsed.parser === 'gemini-2.5-flash-vision'
-            ? `Parsed via Gemini Vision & stored on server (${upData.fileName}). Review & click Save Profile.`
+          parsed.parser === 'gemini-3.5-flash-lite-vision'
+            ? `Parsed via Gemini 3.5 Flash Lite Vision & stored on server (${upData.fileName}). Review & click Save Profile.`
             : `Parsed locally (${upData?.parseError || 'fallback'}). Review & click Save Profile.`,
       });
     } catch (err) {
