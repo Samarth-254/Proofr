@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #F3EEE4;
+  --paper-2: #EAE3D4;
+  --ink: #15120F;
+  --ink-2: #4A433B;
+  --rule: #D6CDBB;
+  --proof-red: #D9381E;
+  --highlight: #F4DC6B;
+  --verified: #2E6B4F;
+  --caution: #B8741A;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+}

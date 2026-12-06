@@ -1,0 +1,4168 @@
+[
+  {
+    "id": "adalat-ai",
+    "name": "Adalat AI",
+    "domain": "adalat.ai",
+    "website": "https://adalat.ai/",
+    "whatTheyBuild": {
+      "text": "AI OS transforming courts, accelerating justice",
+      "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Fall 2026)",
+      "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~80)",
+      "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Senior Full Stack Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D113087&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=34695",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Full Stack Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D113091&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=34695",
+          "isInternFriendly": false
+        },
+        {
+          "title": "User Researcher",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D113093&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=34695",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Lead Product Designer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D113094&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=34695",
+          "isInternFriendly": false
+        },
+        {
+          "title": "ML Researcher - NLP",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D113095&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=34695",
+          "isInternFriendly": false
+        },
+        {
+          "title": "ML Engineer - Runtime",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D113096&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=34695",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/adalat-ai"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "adalat-ai-utkarsh-saxena",
+      "adalat-ai-arghya-bhattacharya"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/adalat-ai"
+  },
+  {
+    "id": "lab0",
+    "name": "Lab0",
+    "domain": "lab0.ai",
+    "website": "https://lab0.ai",
+    "whatTheyBuild": {
+      "text": "Agent harness for ERP implementations",
+      "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Spring 2026)",
+      "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~10)",
+      "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Go",
+        "sourceUrl": "https://www.ycombinator.com/companies/lab0",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Founding Product Marketer (AI-native)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D109013&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=31424",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Founding GTM (AI-native)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D115426&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=31424",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Member of Technical Staff (MTS): Agent Harness",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D125711&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=31424",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Forward Deployed Engineer (FDE): Enterprise Implementations",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D125712&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=31424",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/lab0"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "lab0-onkar-borade",
+      "lab0-lakshya-gupta",
+      "lab0-sujay-srivastava"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/lab0"
+  },
+  {
+    "id": "cardboard",
+    "name": "Cardboard",
+    "domain": "cardboard.ai",
+    "website": "https://cardboard.ai",
+    "whatTheyBuild": {
+      "text": "AI video editor (raw footage into finished videos)",
+      "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2026)",
+      "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~8)",
+      "sourceUrl": "https://www.ycombinator.com/companies/cardboard",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "careersUrl": "https://jobs.ashbyhq.com/cardboard",
+      "roles": [
+        {
+          "title": "Backend Engineer",
+          "url": "https://jobs.ashbyhq.com/cardboard/71a37ec3-d1df-4769-b018-a1c8f986bc1f",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Founding Designer",
+          "url": "https://jobs.ashbyhq.com/cardboard/921e0575-f829-4721-923d-36c2a8d6c7c7",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Founding Design Engineer",
+          "url": "https://jobs.ashbyhq.com/cardboard/8ef0724c-e8f8-48ca-9f11-e21096b7474c",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Product Engineer (Fullstack)",
+          "url": "https://jobs.ashbyhq.com/cardboard/744b9881-cf83-4b20-b6dd-5ef8e8082e62",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Applied ML Engineer, Evals & Data",
+          "url": "https://jobs.ashbyhq.com/cardboard/2aa3c489-f09e-4b92-b338-67dc86feec7d",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Open Application",
+          "url": "https://jobs.ashbyhq.com/cardboard/15059bdf-1221-42a1-b5b5-ea7e4f92f52f",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Product Engineer (Mobile)",
+          "url": "https://jobs.ashbyhq.com/cardboard/a18a5b6c-8b4a-4418-be14-55235744313f",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Applied ML Engineer, Evals &amp; Data",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D106737&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=31178",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Fullstack Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D107332&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=31178",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/cardboard"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "cardboard-saksham-aggarwal",
+      "cardboard-ishan-sharma"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/cardboard"
+  },
+  {
+    "id": "ramain",
+    "name": "RamAIn",
+    "domain": "ramain.ai",
+    "website": "https://ramain.ai",
+    "whatTheyBuild": {
+      "text": "RamAIn - AI Employees with a computer to perform business tasks just…",
+      "sourceUrl": "https://www.ycombinator.com/companies/ramain",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2026)",
+      "sourceUrl": "https://www.ycombinator.com/companies/ramain",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~7)",
+      "sourceUrl": "https://www.ycombinator.com/companies/ramain",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Founding AI/ML Research Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D92604&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=31145",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Founding GTM Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D95468&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=31145",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/ramain"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "ramain-shourya-vir-jain",
+      "ramain-vansh-ramani"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/ramain"
+  },
+  {
+    "id": "bolna-ai",
+    "name": "Bolna AI",
+    "domain": "bolna.ai",
+    "website": "https://bolna.ai",
+    "whatTheyBuild": {
+      "text": "Voice AI to enable India's next billion",
+      "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Fall 2025)",
+      "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~21)",
+      "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "careersUrl": "https://jobs.ashbyhq.com/bolna",
+      "roles": [
+        {
+          "title": "AI Solutions Engineer",
+          "url": "https://jobs.ashbyhq.com/bolna/131e206f-3fd9-4905-9f4c-c3fdc4c32cc9",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Enterprise Lead ",
+          "url": "https://jobs.ashbyhq.com/bolna/3781a40c-abca-4c5a-881d-69b85ad08735",
+          "isInternFriendly": false
+        },
+        {
+          "title": "IT & Compliance  Operations",
+          "url": "https://jobs.ashbyhq.com/bolna/2ceb7349-ccd0-46b8-957c-03321846cf59",
+          "isInternFriendly": false
+        },
+        {
+          "title": "GTM Associate",
+          "url": "https://jobs.ashbyhq.com/bolna/b193b75d-93b3-40b4-93fa-43a2c9d50583",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://jobs.ashbyhq.com/bolna/e18828d6-f33f-4530-9efe-0768d26cdfa5",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Conversation Quality Analyst ",
+          "url": "https://jobs.ashbyhq.com/bolna/13723577-e495-4ba5-b604-356d9465ff03",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Product Engineer, Backend",
+          "url": "https://jobs.ashbyhq.com/bolna/a95b26d8-00d6-496f-a9b3-290d09273de7",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Product Engineer, Backend",
+          "url": "https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/bolna"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "bolna-ai-maitreya-wagh",
+      "bolna-ai-prateek-sachan"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/bolna-ai"
+  },
+  {
+    "id": "optifye-ai",
+    "name": "Optifye.ai",
+    "domain": "optifye.ai",
+    "website": "https://www.optifye.ai",
+    "whatTheyBuild": {
+      "text": "AI cameras for workforce monitoring",
+      "sourceUrl": "https://www.ycombinator.com/companies/optifye-ai",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2025)",
+      "sourceUrl": "https://www.ycombinator.com/companies/optifye-ai",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~12)",
+      "sourceUrl": "https://www.ycombinator.com/companies/optifye-ai",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Founding Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D74288&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=30315",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Founding Engineer - AI/ML",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D79224&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=30315",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/optifye-ai"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "optifye-ai-vivaan-baid",
+      "optifye-ai-kushal-mohta"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/optifye-ai"
+  },
+  {
+    "id": "surebright",
+    "name": "SureBright",
+    "domain": "surebright.com",
+    "website": "https://surebright.com/",
+    "whatTheyBuild": {
+      "text": "Apple Care-like warranty program for every retailer",
+      "sourceUrl": "https://www.ycombinator.com/companies/surebright",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Series A",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2024)",
+      "sourceUrl": "https://www.ycombinator.com/companies/surebright",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~35)",
+      "sourceUrl": "https://www.ycombinator.com/companies/surebright",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for LLM",
+        "sourceUrl": "https://www.ycombinator.com/companies/surebright",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Software Engineer, Founder’s Office",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D95252&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=29850",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/surebright"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "surebright-manish-chauhan",
+      "surebright-sanket-munjal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/surebright"
+  },
+  {
+    "id": "xpay",
+    "name": "xPay",
+    "domain": "xpaycheckout.com",
+    "website": "https://www.xpaycheckout.com/",
+    "whatTheyBuild": {
+      "text": "International Billing Ops, Sales Tax and Payments for SaaS businesses",
+      "sourceUrl": "https://www.ycombinator.com/companies/xpay",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2024)",
+      "sourceUrl": "https://www.ycombinator.com/companies/xpay",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~3)",
+      "sourceUrl": "https://www.ycombinator.com/companies/xpay",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Founding Sales lead",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D94657&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=29448",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/xpay"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "xpay-aniket-gupta",
+      "xpay-rakshit-bansal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/xpay"
+  },
+  {
+    "id": "infinity",
+    "name": "Infinity",
+    "domain": "infinityapp.in",
+    "website": "https://www.infinityapp.in/",
+    "whatTheyBuild": {
+      "text": "Business banking for cross-border SMBs & Startups",
+      "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2024)",
+      "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~15)",
+      "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/infinity",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Software Engineer - Backend",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D75959&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=29343",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/infinity"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "infinity-sourav-choraria",
+      "infinity-sidharth-choraria"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/infinity"
+  },
+  {
+    "id": "shortloop",
+    "name": "ShortLoop",
+    "domain": "shortloop.dev",
+    "website": "https://shortloop.dev/",
+    "whatTheyBuild": {
+      "text": "Phone AI that Captures Every Dealership Revenue Opportunity",
+      "sourceUrl": "https://www.ycombinator.com/companies/shortloop",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2023)",
+      "sourceUrl": "https://www.ycombinator.com/companies/shortloop",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~8)",
+      "sourceUrl": "https://www.ycombinator.com/companies/shortloop",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Founder&#x27;s Office – GTM &amp; Partnerships",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D120266&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27892",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/shortloop"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "shortloop-vishnu-vinjam",
+      "shortloop-sumit-mulchandani",
+      "shortloop-deepak-thakur"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/shortloop"
+  },
+  {
+    "id": "superkalam",
+    "name": "SuperKalam",
+    "domain": "superkalam.com",
+    "website": "https://superkalam.com",
+    "whatTheyBuild": {
+      "text": "AI-Powered Super Mentor for Test Prep",
+      "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2023)",
+      "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~20)",
+      "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for React",
+        "sourceUrl": "https://www.ycombinator.com/companies/superkalam",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Product Designer (Internship)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D66020&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27978",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Backend Engineer (Fullstack)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D66031&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27978",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Mobile Engineer - React Native (Internship)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D67538&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27978",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Growth (&amp; Marketing) - Full Time - Bangalore",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D71445&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27978",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Product Designer (2 - 4yrs experience)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D81534&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27978",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Growth (&amp; Marketing) - Internship (to PPO) - Bangalore",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D88014&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27978",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/superkalam"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "superkalam-vimal-singh-rathore",
+      "superkalam-aseem-gupta"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/superkalam"
+  },
+  {
+    "id": "primevault",
+    "name": "PrimeVault",
+    "domain": "primevault.com",
+    "website": "https://www.primevault.com",
+    "whatTheyBuild": {
+      "text": "Infrastructure powering stablecoin and digital finance",
+      "sourceUrl": "https://www.ycombinator.com/companies/primevault",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/primevault",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~11)",
+      "sourceUrl": "https://www.ycombinator.com/companies/primevault",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Full-time Backend Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D65428&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27137",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Marketing &amp; Growth Lead ",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D79609&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27137",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/primevault"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "primevault-prashant-upadhyay",
+      "primevault-vivek-kumar"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/primevault"
+  },
+  {
+    "id": "algotest",
+    "name": "AlgoTest",
+    "domain": "algotest.in",
+    "website": "https://algotest.in",
+    "whatTheyBuild": {
+      "text": "Ecosystem for options trading in India",
+      "sourceUrl": "https://www.ycombinator.com/companies/algotest",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/algotest",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~40)",
+      "sourceUrl": "https://www.ycombinator.com/companies/algotest",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Founding Frontend Engineer (ReactJS)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D55672&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27191",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Founding Full Stack Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D56643&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27191",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/algotest"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "algotest-raghav-malik"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/algotest"
+  },
+  {
+    "id": "landeed",
+    "name": "Landeed",
+    "domain": "landeed.com",
+    "website": "https://www.landeed.com/",
+    "whatTheyBuild": {
+      "text": "Landeed is India’s digital infrastructure for property intelligence,…",
+      "sourceUrl": "https://www.ycombinator.com/companies/landeed",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Hyderabad",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/landeed",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~35)",
+      "sourceUrl": "https://www.ycombinator.com/companies/landeed",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Go",
+        "sourceUrl": "https://www.ycombinator.com/companies/landeed",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Head of Corporate Affairs, Public Policy and Government Relations (CPG)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D57082&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27252",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Legal Associate",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D57083&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27252",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D57298&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27252",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Growth and Marketing Lead",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D60420&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27252",
+          "isInternFriendly": false
+        },
+        {
+          "title": "EIR: Entrepreneur In Residence",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D60434&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27252",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Business Development And Enterprise Sales (BDES)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D65257&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=27252",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/landeed"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "landeed-sanjay-mandava",
+      "landeed-j-richards"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/landeed"
+  },
+  {
+    "id": "clinikally",
+    "name": "Clinikally",
+    "domain": "clinikally.com",
+    "website": "https://www.clinikally.com/",
+    "whatTheyBuild": {
+      "text": "India's Telemedicine Platform & Online Pharmacy for Dermatology Care",
+      "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
+      "confidence": "high"
+    },
+    "sector": "Health",
+    "stage": "Series B",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~125)",
+      "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for LLM",
+        "sourceUrl": "https://www.ycombinator.com/companies/clinikally",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Formulation Scientist ",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D53218&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26525",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Medical Operations Specialist",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D53280&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26525",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Clinical Researcher ",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D57068&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26525",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Telemedicine Specialist",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D59368&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26525",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Finance Manager ",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D61386&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26525",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Head of Category &amp; Brand Management",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D71365&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26525",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/clinikally"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "clinikally-arjun-soin"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/clinikally"
+  },
+  {
+    "id": "apollo",
+    "name": "Apollo",
+    "domain": "apollofirst.xyz",
+    "website": "https://www.apollofirst.xyz/",
+    "whatTheyBuild": {
+      "text": "Payments & Loyalty Infrastructure",
+      "sourceUrl": "https://www.ycombinator.com/companies/apollo-3",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/apollo-3",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~11)",
+      "sourceUrl": "https://www.ycombinator.com/companies/apollo-3",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/apollo-3",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "JS/Web3 Full Stack Engineer (YC backed Web3 + FinTech company)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D54621&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=25106",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/apollo-3"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "apollo-tanmaay-k",
+      "apollo-s-g"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/apollo-3"
+  },
+  {
+    "id": "material-depot",
+    "name": "Material Depot",
+    "domain": "materialdepot.com",
+    "website": "https://materialdepot.com",
+    "whatTheyBuild": {
+      "text": "India's Fastest Growing Home Decor destination for Floor & Wall Decor",
+      "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
+      "confidence": "high"
+    },
+    "sector": "Consumer",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~50)",
+      "sourceUrl": "https://www.ycombinator.com/companies/material-depot",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Pre-sales Business Development Executive",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D59679&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=25810",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Business Development Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D59680&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=25810",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Content designer ",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D59891&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=25810",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Graphic Design | Visual Story teller",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D60763&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=25810",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Architectural Content Strategist",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D60764&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=25810",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Pre Sales Specialist ",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D63492&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=25810",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/material-depot"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "material-depot-manish-reddy",
+      "material-depot-sarthak-agrawal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/material-depot"
+  },
+  {
+    "id": "gosats",
+    "name": "GoSats",
+    "domain": "gosats.io",
+    "website": "https://gosats.io",
+    "whatTheyBuild": {
+      "text": "GoSats helps you earn free bitcoin when you shop in India.",
+      "sourceUrl": "https://www.ycombinator.com/companies/gosats",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/gosats",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~26)",
+      "sourceUrl": "https://www.ycombinator.com/companies/gosats",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/gosats",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "VP, Growth",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D82165&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26108",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Principal Officer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D92589&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26108",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Software Engineer (Full-Stack)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D93238&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26108",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Product Manager - Cards &amp; Payments",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D93240&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26108",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Product Manager - AI / Product Intelligence",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D93243&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26108",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Backend Engineer (SDE 2)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D93244&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=26108",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/gosats"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "gosats-mohammed-roshan",
+      "gosats-roshni-aslam"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/gosats"
+  },
+  {
+    "id": "coulomb-ai",
+    "name": "Coulomb AI",
+    "domain": "coulomb.ai",
+    "website": "https://coulomb.ai/",
+    "whatTheyBuild": {
+      "text": "Battery Observability Platform for Electric Vehicles",
+      "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
+      "confidence": "high"
+    },
+    "sector": "Devtools",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~10)",
+      "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Senior Frontend Developer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D50033&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24045",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Full Stack Developer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D57772&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24045",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Backend Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D63506&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24045",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Data Scientist",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D65856&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24045",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Battery Modelling Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D68169&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24045",
+          "isInternFriendly": false
+        },
+        {
+          "title": "UX Designer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D69825&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24045",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/coulomb-ai"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "coulomb-ai-khushboo-shrivastava",
+      "coulomb-ai-santanu-mondal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/coulomb-ai"
+  },
+  {
+    "id": "enerjazz",
+    "name": "Enerjazz",
+    "domain": "enerjazz.tech",
+    "website": "https://www.enerjazz.tech/",
+    "whatTheyBuild": {
+      "text": "Making electric vehicle batteries affordable",
+      "sourceUrl": "https://www.ycombinator.com/companies/enerjazz",
+      "confidence": "high"
+    },
+    "sector": "Climate",
+    "stage": "Series A",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/enerjazz",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~9)",
+      "sourceUrl": "https://www.ycombinator.com/companies/enerjazz",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Field Sales Executive/Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D67528&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24258",
+          "isInternFriendly": false
+        },
+        {
+          "title": "HR Executive/Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D68877&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24258",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Admin executive/ Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D68931&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24258",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Collection Executive",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D69066&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24258",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Management Trainee (work with founders)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D73857&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24258",
+          "isInternFriendly": true
+        },
+        {
+          "title": "Engineering Trainee (Work with founders)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D73860&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24258",
+          "isInternFriendly": true
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/enerjazz"
+    },
+    "internFriendly": {
+      "flag": true,
+      "evidence": {
+        "text": "Open role: Management Trainee (work with founders)",
+        "sourceUrl": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D73857&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24258",
+        "confidence": "high"
+      }
+    },
+    "founderIds": [
+      "enerjazz-ravi-bharihoke"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/enerjazz"
+  },
+  {
+    "id": "infer",
+    "name": "Infer",
+    "domain": "infer.so",
+    "website": "https://www.infer.so/",
+    "whatTheyBuild": {
+      "text": "Operating system for insurance agencies",
+      "sourceUrl": "https://www.ycombinator.com/companies/infer",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/infer",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~9)",
+      "sourceUrl": "https://www.ycombinator.com/companies/infer",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Senior backend Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D46681&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24615",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Forward Deployed Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D94474&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24615",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Engineering Lead",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D94745&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24615",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Applied AI Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D94746&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24615",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/infer"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "infer-urvin-soneta",
+      "infer-suneel-matham",
+      "infer-vaibhav-saxena"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/infer"
+  },
+  {
+    "id": "frontpage",
+    "name": "FrontPage",
+    "domain": "front.page",
+    "website": "https://front.page",
+    "whatTheyBuild": {
+      "text": "Community for 100M Indian Financial Market Traders & Investors",
+      "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~5)",
+      "sourceUrl": "https://www.ycombinator.com/companies/frontpage",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Engineering Intern: Testing, Automation &amp; Development",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D122543&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24038",
+          "isInternFriendly": true
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/frontpage"
+    },
+    "internFriendly": {
+      "flag": true,
+      "evidence": {
+        "text": "Open role: Engineering Intern: Testing, Automation &amp; Development",
+        "sourceUrl": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D122543&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24038",
+        "confidence": "high"
+      }
+    },
+    "founderIds": [
+      "frontpage-avijit-sharma"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/frontpage"
+  },
+  {
+    "id": "rivia-ai",
+    "name": "Rivia.AI",
+    "domain": "rivia.ai",
+    "website": "https://rivia.ai",
+    "whatTheyBuild": {
+      "text": "Interactive Product Demos",
+      "sourceUrl": "https://www.ycombinator.com/companies/rivia-ai",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/rivia-ai",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~5)",
+      "sourceUrl": "https://www.ycombinator.com/companies/rivia-ai",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Python",
+        "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/rivia",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "careersUrl": "https://jobs.ashbyhq.com/rivia",
+      "roles": [
+        {
+          "title": "Account Executive",
+          "url": "https://jobs.ashbyhq.com/rivia/c9774382-e2f8-40bd-ae7f-6253f7925e49",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior AI Engineer",
+          "url": "https://jobs.ashbyhq.com/rivia/66567ab7-1783-4d2e-9c38-4cfdacfbad6b",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Frontend (Full-stack) Engineer",
+          "url": "https://jobs.ashbyhq.com/rivia/c6da3c4d-8923-4fe0-90f8-30ac2e6f80b8",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Infrastructure Engineer",
+          "url": "https://jobs.ashbyhq.com/rivia/45254842-5fa5-448c-83db-a69fcd1900cd",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Backend (Full-stack) Engineer",
+          "url": "https://jobs.ashbyhq.com/rivia/b3aecdb3-7cdb-4d43-9704-3bf221e296f4",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Customer Engagement Manager",
+          "url": "https://jobs.ashbyhq.com/rivia/2589c323-7c87-44b6-893b-f42b3c3e5958",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Product Manager",
+          "url": "https://jobs.ashbyhq.com/rivia/0929307d-d49a-4fe4-931e-ff8a05bbcd24",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Marketing Lead",
+          "url": "https://jobs.ashbyhq.com/rivia/a6feb488-fd61-4528-8aad-6a8b55fc7ec4",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Backend Engineer - Python",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D63158&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24083",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/rivia"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "rivia-ai-samay-jain"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/rivia-ai"
+  },
+  {
+    "id": "algouniversity",
+    "name": "AlgoUniversity",
+    "domain": "algouniversity.com",
+    "website": "http://algouniversity.com/",
+    "whatTheyBuild": {
+      "text": "Building Job driven Virtual Tech University for India 🇮🇳",
+      "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
+      "confidence": "high"
+    },
+    "sector": "Hiring/Edtech",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~40)",
+      "sourceUrl": "https://www.ycombinator.com/companies/algouniversity",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "CEO&#x27;s Office",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D54040&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24094",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Digital Marketing Specialist",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D64053&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24094",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Visual Communication Designer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D64180&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24094",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Business Development Associate",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D64450&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24094",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Community Growth &amp; Partnerships ",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D84337&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24094",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Software Engineer (Fullstack/AI) - Work from Office",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D104198&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=24094",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/algouniversity"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "algouniversity-manas-kumar-verma",
+      "algouniversity-swapnil-daga"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/algouniversity"
+  },
+  {
+    "id": "codingal",
+    "name": "Codingal",
+    "domain": "codingal.com",
+    "website": "https://www.codingal.com/?utm_source=yc",
+    "whatTheyBuild": {
+      "text": "Leading online after-school for kids & teens to learn AI & coding",
+      "sourceUrl": "https://www.ycombinator.com/companies/codingal",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/codingal",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~100)",
+      "sourceUrl": "https://www.ycombinator.com/companies/codingal",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Python",
+        "sourceUrl": "https://www.ycombinator.com/companies/codingal",
+        "confidence": "medium"
+      },
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/codingal",
+        "confidence": "medium"
+      },
+      {
+        "text": "Uses or hires for Java",
+        "sourceUrl": "https://www.ycombinator.com/companies/codingal",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Customer Service Associate (US Shift)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D91420&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22997",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Business Development Associate",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D91645&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22997",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Business Development Associate",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D92327&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22997",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Performance Marketing Specialist",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D111524&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22997",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Pre-Sales Associate",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D119837&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22997",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/codingal"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "codingal-vivek-prakash",
+      "codingal-satyam-baranwal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/codingal"
+  },
+  {
+    "id": "rocketsdr",
+    "name": "RocketSDR",
+    "domain": "rocketsdr.ai",
+    "website": "https://rocketsdr.ai",
+    "whatTheyBuild": {
+      "text": "AI Native Sales Outreach Platform",
+      "sourceUrl": "https://www.ycombinator.com/companies/rocketsdr",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/rocketsdr",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~30)",
+      "sourceUrl": "https://www.ycombinator.com/companies/rocketsdr",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Golang",
+        "sourceUrl": "https://www.ycombinator.com/companies/rocketsdr",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Founding Engineer (Golang/ReactJS)",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D81053&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22660",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/rocketsdr"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "rocketsdr-ayush-pateria",
+      "rocketsdr-keshav-chouksey"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/rocketsdr"
+  },
+  {
+    "id": "gromo",
+    "name": "GroMo",
+    "domain": "gromo.in",
+    "website": "https://www.gromo.in",
+    "whatTheyBuild": {
+      "text": "App for independent agents to sell financial products in India",
+      "sourceUrl": "https://www.ycombinator.com/companies/gromo",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series B",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/gromo",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~100)",
+      "sourceUrl": "https://www.ycombinator.com/companies/gromo",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Growth Marketer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D96054&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22677",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Business Development Manager/ Enterprise Partnerships",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D105388&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22677",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Marketing Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D105492&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22677",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/gromo"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "gromo-ankit-khandelwal",
+      "gromo-darpan-khurana"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/gromo"
+  },
+  {
+    "id": "weekday",
+    "name": "Weekday",
+    "domain": "weekday.works",
+    "website": "https://weekday.works",
+    "whatTheyBuild": {
+      "text": "AI recruiter that runs outbound sourcing campaigns to find top talent",
+      "sourceUrl": "https://www.ycombinator.com/companies/weekday",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/weekday",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~38)",
+      "sourceUrl": "https://www.ycombinator.com/companies/weekday",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/weekday",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Founder&#x27;s Office",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D65622&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22719",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Account Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D69132&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22719",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Account Manager Intern",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D98426&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22719",
+          "isInternFriendly": true
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/weekday"
+    },
+    "internFriendly": {
+      "flag": true,
+      "evidence": {
+        "text": "Open role: Account Manager Intern",
+        "sourceUrl": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D98426&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=22719",
+        "confidence": "high"
+      }
+    },
+    "founderIds": [
+      "weekday-amit-singh",
+      "weekday-chetan-dalal",
+      "weekday-anubhav-malik"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/weekday"
+  },
+  {
+    "id": "businessonbot",
+    "name": "BusinessOnBot",
+    "domain": "businessonbot.com",
+    "website": "https://www.businessonbot.com/",
+    "whatTheyBuild": {
+      "text": "Automated user acquisition & selling on WhatsApp for businesses",
+      "sourceUrl": "https://www.ycombinator.com/companies/businessonbot",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/businessonbot",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~25)",
+      "sourceUrl": "https://www.ycombinator.com/companies/businessonbot",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/businessonbot",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Lead Software Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D49227&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=23371",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Frontend Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D55932&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=23371",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D65295&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=23371",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Mobile App Developer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D71020&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=23371",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Product Designer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D71196&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=23371",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/businessonbot"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "businessonbot-kirushanth-kumar"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/businessonbot"
+  },
+  {
+    "id": "explorex",
+    "name": "Explorex",
+    "domain": "explorex.co",
+    "website": "https://explorex.co",
+    "whatTheyBuild": {
+      "text": "Ecosystem Platform for Restaurants in India",
+      "sourceUrl": "https://www.ycombinator.com/companies/explorex",
+      "confidence": "high"
+    },
+    "sector": "Consumer",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2020)",
+      "sourceUrl": "https://www.ycombinator.com/companies/explorex",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~25)",
+      "sourceUrl": "https://www.ycombinator.com/companies/explorex",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Backend Engineer II+",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D50345&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=21828",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Front End Engineer Lead",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D50581&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=21828",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Front End Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D60971&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=21828",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Dev-Ops Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D62872&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=21828",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Sales Executive",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D63181&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=21828",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Social Media Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D66039&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=21828",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/explorex"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "explorex-mainak-sarkar",
+      "explorex-pritam-khan"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/explorex"
+  },
+  {
+    "id": "morphle-labs",
+    "name": "Morphle Labs",
+    "domain": "morphlelabs.com",
+    "website": "https://morphlelabs.com",
+    "whatTheyBuild": {
+      "text": "Robotic Automation for cancer diagnostics - Robotic Microscopes &…",
+      "sourceUrl": "https://www.ycombinator.com/companies/morphle-labs",
+      "confidence": "high"
+    },
+    "sector": "Health",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2020)",
+      "sourceUrl": "https://www.ycombinator.com/companies/morphle-labs",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~65)",
+      "sourceUrl": "https://www.ycombinator.com/companies/morphle-labs",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/morphle-labs",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Senior Software Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D67506&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=13351",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/morphle-labs"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "morphle-labs-rohit-hiwale"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/morphle-labs"
+  },
+  {
+    "id": "fampay",
+    "name": "FamPay",
+    "domain": "fampay.in",
+    "website": "https://fampay.in",
+    "whatTheyBuild": {
+      "text": "India’s first neobank for teenagers",
+      "sourceUrl": "https://www.ycombinator.com/companies/fampay",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2019)",
+      "sourceUrl": "https://www.ycombinator.com/companies/fampay",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~24)",
+      "sourceUrl": "https://www.ycombinator.com/companies/fampay",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "careersUrl": "https://jobs.lever.co/fampay",
+      "roles": [
+        {
+          "title": "Data Analyst",
+          "url": "https://jobs.lever.co/fampay/811d4537-ade2-43fa-83c5-e2d07839b402",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Data Engineer (SDE 2)",
+          "url": "https://jobs.lever.co/fampay/01750a61-a53b-433f-8d8c-bfb5a18417f8",
+          "isInternFriendly": false
+        },
+        {
+          "title": "People and Culture Manager",
+          "url": "https://jobs.lever.co/fampay/751d9bef-0cc3-43b3-ae59-7431010ba53b",
+          "isInternFriendly": false
+        },
+        {
+          "title": "People Operations Associate",
+          "url": "https://jobs.lever.co/fampay/a7e3ad38-e09a-4d2a-8b6f-83d74a6c122c",
+          "isInternFriendly": false
+        },
+        {
+          "title": "People Operations Intern",
+          "url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
+          "isInternFriendly": true
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://jobs.lever.co/fampay/b11c81ce-fe5c-4eb6-a3e1-d268dd3ad926",
+          "isInternFriendly": false
+        },
+        {
+          "title": "SDE 2 Infra",
+          "url": "https://jobs.lever.co/fampay/9b8d4eaa-cd29-4aec-8dcc-a33fd78d5657",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Security Engineer 2",
+          "url": "https://jobs.lever.co/fampay/df8548ac-a0e4-4cd6-a97c-427231b4b3e9",
+          "isInternFriendly": false
+        },
+        {
+          "title": "[India] FamPay- Site Reliability Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D42151&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12760",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://api.lever.co/v0/postings/fampay?mode=json"
+    },
+    "internFriendly": {
+      "flag": true,
+      "evidence": {
+        "text": "Open role: People Operations Intern",
+        "sourceUrl": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
+        "confidence": "high"
+      }
+    },
+    "founderIds": [
+      "fampay-sambhav-jain",
+      "fampay-kush-taneja"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/fampay"
+  },
+  {
+    "id": "vahan",
+    "name": "Vahan",
+    "domain": "vahan.ai",
+    "website": "https://vahan.ai",
+    "whatTheyBuild": {
+      "text": "AI recruiter for India's massive blue-collar workforce",
+      "sourceUrl": "https://www.ycombinator.com/companies/vahan",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2019)",
+      "sourceUrl": "https://www.ycombinator.com/companies/vahan",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~85)",
+      "sourceUrl": "https://www.ycombinator.com/companies/vahan",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Lead Product Designer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D61720&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12738",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Product Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D95988&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12738",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Director of Product",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D96329&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12738",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Lead AI Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D108650&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12738",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/vahan"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "vahan-madhav-krishna"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/vahan"
+  },
+  {
+    "id": "binks",
+    "name": "Binks",
+    "domain": "getbinks.com",
+    "website": "https://getbinks.com/",
+    "whatTheyBuild": {
+      "text": "A zero inventory, zero returns factory-to-consumer apparel company",
+      "sourceUrl": "https://www.ycombinator.com/companies/binks",
+      "confidence": "high"
+    },
+    "sector": "Consumer",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2019)",
+      "sourceUrl": "https://www.ycombinator.com/companies/binks",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~70)",
+      "sourceUrl": "https://www.ycombinator.com/companies/binks",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Go",
+        "sourceUrl": "https://www.ycombinator.com/companies/binks",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "SEO Associate",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D51784&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12711",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/binks"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "binks-aamna-khan",
+      "binks-raj-vardhan"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/binks"
+  },
+  {
+    "id": "inito",
+    "name": "Inito",
+    "domain": "inito.com",
+    "website": "https://www.inito.com/",
+    "whatTheyBuild": {
+      "text": "Enabling better self care with at-home hormone tracking.",
+      "sourceUrl": "https://www.ycombinator.com/companies/inito",
+      "confidence": "high"
+    },
+    "sector": "Health",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2019)",
+      "sourceUrl": "https://www.ycombinator.com/companies/inito",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~100)",
+      "sourceUrl": "https://www.ycombinator.com/companies/inito",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Machine Learning Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D66043&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12274",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Software Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D66550&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12274",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/inito"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "inito-varun-av",
+      "inito-aayush-rai"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/inito"
+  },
+  {
+    "id": "cityfurnish",
+    "name": "Cityfurnish",
+    "domain": "cityfurnish.com",
+    "website": "https://cityfurnish.com/",
+    "whatTheyBuild": {
+      "text": "Cityfurnish - Commitment-free furniture rentals for a better you!",
+      "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish",
+      "confidence": "high"
+    },
+    "sector": "Consumer",
+    "stage": "Series B",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2019)",
+      "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~90)",
+      "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Founder’s Office - Intern",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D75274&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12257",
+          "isInternFriendly": true
+        },
+        {
+          "title": "Data Analytics AI Specialist",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D79474&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12257",
+          "isInternFriendly": false
+        },
+        {
+          "title": "UI/UX Design Intern",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D87659&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12257",
+          "isInternFriendly": true
+        },
+        {
+          "title": "Brand Lead",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D95373&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12257",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Video Editor",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D97108&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12257",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Video Editor Intern",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D98519&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12257",
+          "isInternFriendly": true
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/cityfurnish"
+    },
+    "internFriendly": {
+      "flag": true,
+      "evidence": {
+        "text": "Open role: Founder’s Office - Intern",
+        "sourceUrl": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D75274&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12257",
+        "confidence": "high"
+      }
+    },
+    "founderIds": [
+      "cityfurnish-neerav-jain",
+      "cityfurnish-saurabh-gupta"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/cityfurnish"
+  },
+  {
+    "id": "acciojob",
+    "name": "AccioJob",
+    "domain": "acciojob.com",
+    "website": "https://acciojob.com",
+    "whatTheyBuild": {
+      "text": "Offline-first tech skilling and placement for India",
+      "sourceUrl": "https://www.ycombinator.com/companies/acciojob",
+      "confidence": "high"
+    },
+    "sector": "Hiring/Edtech",
+    "stage": "Series B",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2019)",
+      "sourceUrl": "https://www.ycombinator.com/companies/acciojob",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~120)",
+      "sourceUrl": "https://www.ycombinator.com/companies/acciojob",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Java",
+        "sourceUrl": "https://www.ycombinator.com/companies/acciojob",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Junior AI Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D128154&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12242",
+          "isInternFriendly": true
+        },
+        {
+          "title": "Senior AI Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D128155&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12242",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/acciojob"
+    },
+    "internFriendly": {
+      "flag": true,
+      "evidence": {
+        "text": "Open role: Junior AI Engineer",
+        "sourceUrl": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D128154&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12242",
+        "confidence": "high"
+      }
+    },
+    "founderIds": [
+      "acciojob-vishu-bansal",
+      "acciojob-harsh-sharma",
+      "acciojob-priyanshu-agarwal",
+      "acciojob-yashwardhan-burad"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/acciojob"
+  },
+  {
+    "id": "swadesh",
+    "name": "Swadesh",
+    "domain": "swadesh.co",
+    "website": "http://www.swadesh.co",
+    "whatTheyBuild": {
+      "text": "We setup Immigrants with a free US Bank Account, Credit Card, SIM…",
+      "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series B",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2019)",
+      "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~10)",
+      "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/swadesh",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Senior Software Engineer - Fullstack",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D41394&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12008",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Software Engineer - Backend",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D50585&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12008",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Sales &amp; Marketing Intern",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D61650&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12008",
+          "isInternFriendly": true
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/swadesh"
+    },
+    "internFriendly": {
+      "flag": true,
+      "evidence": {
+        "text": "Open role: Sales &amp; Marketing Intern",
+        "sourceUrl": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D61650&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=12008",
+        "confidence": "high"
+      }
+    },
+    "founderIds": [
+      "swadesh-prateek-swain"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/swadesh"
+  },
+  {
+    "id": "leena-ai",
+    "name": "Leena AI",
+    "domain": "leena.ai",
+    "website": "https://www.leena.ai",
+    "whatTheyBuild": {
+      "text": "We at Leena AI build a virtual assistant that answers employee's…",
+      "sourceUrl": "https://www.ycombinator.com/companies/leena-ai",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Growth",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2018)",
+      "sourceUrl": "https://www.ycombinator.com/companies/leena-ai",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "201-500 employees (reported ~500)",
+      "sourceUrl": "https://www.ycombinator.com/companies/leena-ai",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Go",
+        "sourceUrl": "https://www.ycombinator.com/companies/leena-ai",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Sales Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D33530&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=2017",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/leena-ai"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "leena-ai-mayank-goyal",
+      "leena-ai-adit-jain",
+      "leena-ai-anand-kumar-prajapati"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/leena-ai"
+  },
+  {
+    "id": "ziffyhomes",
+    "name": "ZiffyHomes",
+    "domain": "ziffyhomes.com",
+    "website": "https://www.ziffyhomes.com/",
+    "whatTheyBuild": {
+      "text": "ZiffyHomes is managed corporate housing for white collar employees in…",
+      "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes",
+      "confidence": "high"
+    },
+    "sector": "Consumer",
+    "stage": "Growth",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2018)",
+      "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~57)",
+      "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Rust",
+        "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Founding Team - Rust and Substrate Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D47961&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=1995",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "ziffyhomes-sanchal-ranjan",
+      "ziffyhomes-saurabh-kumar"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/ziffyhomes"
+  },
+  {
+    "id": "groww",
+    "name": "Groww",
+    "domain": "groww.in",
+    "website": "https://groww.in",
+    "whatTheyBuild": {
+      "text": "Making financial services simple, transparent and delightful.",
+      "sourceUrl": "https://www.ycombinator.com/companies/groww",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2018)",
+      "sourceUrl": "https://www.ycombinator.com/companies/groww",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "500+ employees (reported ~1050)",
+      "sourceUrl": "https://www.ycombinator.com/companies/groww",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for React",
+        "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/groww/jobs",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "careersUrl": "https://boards.greenhouse.io/groww",
+      "roles": [
+        {
+          "title": "Assistant Manager - Internal Audit",
+          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/4970739101",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Associate - Influencer Marketing",
+          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5056757101",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Content - Intern",
+          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101",
+          "isInternFriendly": true
+        },
+        {
+          "title": "Creative Illustrator ",
+          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/4979964101",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Finance Content Creator",
+          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5000706101",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Portfolio Specialist - Wealth",
+          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/4714065101",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Product Research Specialist (W from Groww)",
+          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/4714061101",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Relationship Manager",
+          "url": "https://job-boards.eu.greenhouse.io/groww/jobs/4528370101",
+          "isInternFriendly": false
+        },
+        {
+          "title": "React Native Developer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D14441&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=1839",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Software Developer ",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D15730&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=1839",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/groww/jobs"
+    },
+    "internFriendly": {
+      "flag": true,
+      "evidence": {
+        "text": "Open role: Content - Intern",
+        "sourceUrl": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101",
+        "confidence": "high"
+      }
+    },
+    "founderIds": [
+      "groww-lalit-keshre",
+      "groww-ishan-bansal",
+      "groww-harsh-jain",
+      "groww-neeraj-singh"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/groww"
+  },
+  {
+    "id": "cashfree-payments",
+    "name": "Cashfree Payments",
+    "domain": "cashfree.com",
+    "website": "https://www.cashfree.com/",
+    "whatTheyBuild": {
+      "text": "Next-gen digital payments provider for India.",
+      "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2017)",
+      "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~200)",
+      "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
+        "confidence": "medium"
+      },
+      {
+        "text": "Uses or hires for React",
+        "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
+        "confidence": "medium"
+      },
+      {
+        "text": "Uses or hires for Go",
+        "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Engineering Manager",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D32072&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=1713",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/cashfree-payments"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "cashfree-payments-akash-sinha",
+      "cashfree-payments-reeju-datta"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/cashfree-payments"
+  },
+  {
+    "id": "onefin",
+    "name": "OneFin",
+    "domain": "onefin.in",
+    "website": "https://www.onefin.in",
+    "whatTheyBuild": {
+      "text": "Shopify for Financial Services",
+      "sourceUrl": "https://www.ycombinator.com/companies/onefin",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2017)",
+      "sourceUrl": "https://www.ycombinator.com/companies/onefin",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~50)",
+      "sourceUrl": "https://www.ycombinator.com/companies/onefin",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "onefin-pratish-gandhi",
+      "onefin-harshit-vaishnav"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/onefin"
+  },
+  {
+    "id": "wifi-dabba-inc",
+    "name": "Wifi Dabba, Inc.",
+    "domain": "dabba.com",
+    "website": "https://dabba.com",
+    "whatTheyBuild": {
+      "text": "Decentralised broadband connectivity.",
+      "sourceUrl": "https://www.ycombinator.com/companies/wifi-dabba-inc",
+      "confidence": "high"
+    },
+    "sector": "Consumer",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2017)",
+      "sourceUrl": "https://www.ycombinator.com/companies/wifi-dabba-inc",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~21)",
+      "sourceUrl": "https://www.ycombinator.com/companies/wifi-dabba-inc",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Wifi Dabba - Software Engineer (Fullstack)  4+Yrs",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D54487&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=1535",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Wifi Dabba - Blockchain Engineer  2+ Yrs ",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D54489&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=1535",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Wifi Dabba - DevOps Engineer 4+ years",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D60745&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=1535",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/wifi-dabba-inc"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "wifi-dabba-inc-karam-lakshman",
+      "wifi-dabba-inc-shubhendu-sharma"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/wifi-dabba-inc"
+  },
+  {
+    "id": "meesho",
+    "name": "Meesho",
+    "domain": "meesho.com",
+    "website": "http://www.meesho.com",
+    "whatTheyBuild": {
+      "text": "Democratizing internet commerce for everyone in India",
+      "sourceUrl": "https://www.ycombinator.com/companies/meesho",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2016)",
+      "sourceUrl": "https://www.ycombinator.com/companies/meesho",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "500+ employees (reported ~1450)",
+      "sourceUrl": "https://www.ycombinator.com/companies/meesho",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "meesho-vidit-aatrey",
+      "meesho-sanjeev-barnwal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/meesho"
+  },
+  {
+    "id": "razorpay",
+    "name": "Razorpay",
+    "domain": "razorpay.com",
+    "website": "https://razorpay.com",
+    "whatTheyBuild": {
+      "text": "India's only full-stack financial solutions company for businesses.",
+      "sourceUrl": "https://www.ycombinator.com/companies/razorpay",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2015)",
+      "sourceUrl": "https://www.ycombinator.com/companies/razorpay",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "500+ employees (reported ~2700)",
+      "sourceUrl": "https://www.ycombinator.com/companies/razorpay",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "roles": [
+        {
+          "title": "Senior / Principal Engineers",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D77&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=827",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior Infrastructure Engineer",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D6516&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=827",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Senior/Principal Engineer/Manager, Frontend Engineering",
+          "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D16046&amp;defaults%5BsignUpActive%5D=true&amp;defaults%5Bwaas_company%5D=827",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://www.ycombinator.com/companies/razorpay"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "razorpay-harshil-mathur",
+      "razorpay-shashank-kumar"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/razorpay"
+  },
+  {
+    "id": "kailash-labs",
+    "name": "Kailash Labs",
+    "domain": "kailashlabs.com",
+    "website": "https://www.kailashlabs.com/",
+    "whatTheyBuild": {
+      "text": "A factory for small and specialized video reasoning models",
+      "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Fall 2026)",
+      "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~2)",
+      "sourceUrl": "https://www.ycombinator.com/companies/kailash-labs",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "kailash-labs-shubham-sharma"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/kailash-labs"
+  },
+  {
+    "id": "waybill",
+    "name": "Waybill",
+    "domain": "waybill.to",
+    "website": "https://www.waybill.to/",
+    "whatTheyBuild": {
+      "text": "Agentic procurement & inventory for deep tech teams.",
+      "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2026)",
+      "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~3)",
+      "sourceUrl": "https://www.ycombinator.com/companies/waybill",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "waybill-rishi-laddha",
+      "waybill-tushar-goyal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/waybill"
+  },
+  {
+    "id": "result",
+    "name": "Result",
+    "domain": "result.dev",
+    "website": "https://result.dev/",
+    "whatTheyBuild": {
+      "text": "Where new internet entrepreneurs build and run their companies",
+      "sourceUrl": "https://www.ycombinator.com/companies/result",
+      "confidence": "high"
+    },
+    "sector": "Consumer",
+    "stage": "Seed",
+    "city": "Mumbai",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Spring 2026)",
+      "sourceUrl": "https://www.ycombinator.com/companies/result",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~2)",
+      "sourceUrl": "https://www.ycombinator.com/companies/result",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "result-aaryan-kushwah",
+      "result-savio-martin"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/result"
+  },
+  {
+    "id": "ressl-ai",
+    "name": "Ressl AI",
+    "domain": "ressl.ai",
+    "website": "https://ressl.ai",
+    "whatTheyBuild": {
+      "text": "Train, eval and build autonomous agents",
+      "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2026)",
+      "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~3)",
+      "sourceUrl": "https://www.ycombinator.com/companies/ressl-ai",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "ressl-ai-arushi-gandhi",
+      "ressl-ai-abhishek-e"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/ressl-ai"
+  },
+  {
+    "id": "efficient-computation-inc",
+    "name": "Efficient Computation Inc.",
+    "domain": "ecomp.so",
+    "website": "https://ecomp.so/",
+    "whatTheyBuild": {
+      "text": "building principled reinforcement learning environments",
+      "sourceUrl": "https://www.ycombinator.com/companies/efficient-computation-inc",
+      "confidence": "high"
+    },
+    "sector": "Hiring/Edtech",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Fall 2025)",
+      "sourceUrl": "https://www.ycombinator.com/companies/efficient-computation-inc",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~4)",
+      "sourceUrl": "https://www.ycombinator.com/companies/efficient-computation-inc",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "efficient-computation-inc-samrath-chadha"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/efficient-computation-inc"
+  },
+  {
+    "id": "redapto",
+    "name": "Redapto",
+    "domain": "redapto.com",
+    "website": "https://www.redapto.com/",
+    "whatTheyBuild": {
+      "text": "Intelligence that moves the world",
+      "sourceUrl": "https://www.ycombinator.com/companies/redapto",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Fall 2025)",
+      "sourceUrl": "https://www.ycombinator.com/companies/redapto",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~7)",
+      "sourceUrl": "https://www.ycombinator.com/companies/redapto",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "redapto-anirudh-pupneja"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/redapto"
+  },
+  {
+    "id": "frekil",
+    "name": "Frekil",
+    "domain": "frekil.com",
+    "website": "https://www.frekil.com",
+    "whatTheyBuild": {
+      "text": "RWE Generation in minutes",
+      "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+      "confidence": "high"
+    },
+    "sector": "Consumer",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Spring 2025)",
+      "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~2)",
+      "sourceUrl": "https://www.ycombinator.com/companies/frekil",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "frekil-nikhil-tiwari",
+      "frekil-shivesh-gupta"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/frekil"
+  },
+  {
+    "id": "paasa",
+    "name": "Paasa",
+    "domain": "paasa.com",
+    "website": "https://paasa.com",
+    "whatTheyBuild": {
+      "text": "Invest in Global Stocks, ETFs, and Strategies from India",
+      "sourceUrl": "https://www.ycombinator.com/companies/paasa",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Seed",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2024)",
+      "sourceUrl": "https://www.ycombinator.com/companies/paasa",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~14)",
+      "sourceUrl": "https://www.ycombinator.com/companies/paasa",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "paasa-nitish-sahni",
+      "paasa-sparsh-sharma"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/paasa"
+  },
+  {
+    "id": "rowboat-labs",
+    "name": "Rowboat Labs",
+    "domain": "rowboatlabs.com",
+    "website": "https://www.rowboatlabs.com",
+    "whatTheyBuild": {
+      "text": "Open-source AI coworker with memory",
+      "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2024)",
+      "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~3)",
+      "sourceUrl": "https://www.ycombinator.com/companies/rowboat-labs",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "rowboat-labs-arjun-maheswaran",
+      "rowboat-labs-ramnique-singh"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/rowboat-labs"
+  },
+  {
+    "id": "solari-ai",
+    "name": "Solari AI",
+    "domain": "usesolari.ai",
+    "website": "https://www.usesolari.ai/",
+    "whatTheyBuild": {
+      "text": "Gives non-technical team members agents that work right out of the box",
+      "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Seed",
+    "city": "Mumbai",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2024)",
+      "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~1)",
+      "sourceUrl": "https://www.ycombinator.com/companies/solari-ai",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "solari-ai-sahil-sinha"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/solari-ai"
+  },
+  {
+    "id": "yenmo",
+    "name": "Yenmo",
+    "domain": "yenmo.in",
+    "website": "https://yenmo.in/",
+    "whatTheyBuild": {
+      "text": "Loans against mutual funds and shares from 9.89% p.a",
+      "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2024)",
+      "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~5)",
+      "sourceUrl": "https://www.ycombinator.com/companies/yenmo",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "yenmo-ashutosh-purohit",
+      "yenmo-aryan-agarwal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/yenmo"
+  },
+  {
+    "id": "core",
+    "name": "CORE",
+    "domain": "getcore.me",
+    "website": "https://getcore.me",
+    "whatTheyBuild": {
+      "text": "Your AI butler that understands you really well and proactively acts…",
+      "sourceUrl": "https://www.ycombinator.com/companies/heysol",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2023)",
+      "sourceUrl": "https://www.ycombinator.com/companies/heysol",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~3)",
+      "sourceUrl": "https://www.ycombinator.com/companies/heysol",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "core-manik-aggarwal",
+      "core-manoj-koncha"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/heysol"
+  },
+  {
+    "id": "superapi",
+    "name": "SuperAPI",
+    "domain": "trysuperapi.com",
+    "website": "https://trysuperapi.com",
+    "whatTheyBuild": {
+      "text": "Programmable API gateway that makes APIs cacheable",
+      "sourceUrl": "https://www.ycombinator.com/companies/superapi",
+      "confidence": "high"
+    },
+    "sector": "Devtools",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2023)",
+      "sourceUrl": "https://www.ycombinator.com/companies/superapi",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~2)",
+      "sourceUrl": "https://www.ycombinator.com/companies/superapi",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "superapi-adithya-kavuluru"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/superapi"
+  },
+  {
+    "id": "floworks",
+    "name": "Floworks",
+    "domain": "floworks.ai",
+    "website": "https://floworks.ai/",
+    "whatTheyBuild": {
+      "text": "Hire the best AI Sales employees | AI SDR | AI RevOps | AI EA",
+      "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2023)",
+      "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~20)",
+      "sourceUrl": "https://www.ycombinator.com/companies/floworks",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "floworks-sarthak-shrivastava",
+      "floworks-sudipta-biswas"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/floworks"
+  },
+  {
+    "id": "clueso",
+    "name": "Clueso",
+    "domain": "clueso.io",
+    "website": "https://clueso.io",
+    "whatTheyBuild": {
+      "text": "Create beautiful videos & docs for any product or process in minutes",
+      "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2023)",
+      "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~25)",
+      "sourceUrl": "https://www.ycombinator.com/companies/clueso",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "careersUrl": "https://jobs.ashbyhq.com/clueso",
+      "roles": [
+        {
+          "title": "Senior Product Designer",
+          "url": "https://jobs.ashbyhq.com/clueso/b0e86aa8-0d88-4f6d-b70b-3c718a9db78d",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Performance Marketer",
+          "url": "https://jobs.ashbyhq.com/clueso/1fca4d56-ae9b-4371-8eca-ff25b71e1b5a",
+          "isInternFriendly": false
+        },
+        {
+          "title": "Founding Account Executive",
+          "url": "https://jobs.ashbyhq.com/clueso/4c8327a5-395f-43ec-b9dc-51c1e670338e",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/clueso"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "clueso-akash-anand",
+      "clueso-neel-balar",
+      "clueso-prajwal-prakash"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/clueso"
+  },
+  {
+    "id": "retape",
+    "name": "Retape",
+    "domain": "retape.ai",
+    "website": "https://www.retape.ai/",
+    "whatTheyBuild": {
+      "text": "AI Operating System for Debt Settlement",
+      "sourceUrl": "https://www.ycombinator.com/companies/retape",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2023)",
+      "sourceUrl": "https://www.ycombinator.com/companies/retape",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~3)",
+      "sourceUrl": "https://www.ycombinator.com/companies/retape",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Go",
+        "sourceUrl": "https://www.ycombinator.com/companies/retape",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "retape-sahil-singla",
+      "retape-ankit-goyal",
+      "retape-shubham-rana"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/retape"
+  },
+  {
+    "id": "drdroid",
+    "name": "DrDroid",
+    "domain": "drdroid.io",
+    "website": "https://drdroid.io/",
+    "whatTheyBuild": {
+      "text": "Your best friend in production.",
+      "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2023)",
+      "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~8)",
+      "sourceUrl": "https://www.ycombinator.com/companies/drdroid",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "drdroid-siddarth-jain",
+      "drdroid-dipesh-mittal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/drdroid"
+  },
+  {
+    "id": "gullak-money",
+    "name": "Gullak Money",
+    "domain": "gullak.money",
+    "website": "https://gullak.money",
+    "whatTheyBuild": {
+      "text": "Gullak automates savings & invests these in gold",
+      "sourceUrl": "https://www.ycombinator.com/companies/gullak-money",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/gullak-money",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~15)",
+      "sourceUrl": "https://www.ycombinator.com/companies/gullak-money",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Go",
+        "sourceUrl": "https://www.ycombinator.com/companies/gullak-money",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "gullak-money-naimisha-rao",
+      "gullak-money-dilip-jain",
+      "gullak-money-manthan-shah"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/gullak-money"
+  },
+  {
+    "id": "coupl",
+    "name": "Coupl",
+    "domain": "coupl.money",
+    "website": "https://coupl.money/",
+    "whatTheyBuild": {
+      "text": "Banking designed for Indian couples.",
+      "sourceUrl": "https://www.ycombinator.com/companies/coupl",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Mumbai",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/coupl",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~8)",
+      "sourceUrl": "https://www.ycombinator.com/companies/coupl",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "coupl-kushagra-manglik"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/coupl"
+  },
+  {
+    "id": "craze",
+    "name": "Craze",
+    "domain": "craze.ai",
+    "website": "https://www.craze.ai/?utm_source=yc",
+    "whatTheyBuild": {
+      "text": "The AI video platform where creatives make something people watch",
+      "sourceUrl": "https://www.ycombinator.com/companies/craze",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Mumbai",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/craze",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~8)",
+      "sourceUrl": "https://www.ycombinator.com/companies/craze",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "careersUrl": "https://jobs.ashbyhq.com/craze",
+      "roles": [
+        {
+          "title": "Video Editor",
+          "url": "https://jobs.ashbyhq.com/craze/d0d6e259-c943-42e0-abb8-62cc0e806df3",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/craze"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "craze-kabir-nagral",
+      "craze-deepit-patil"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/craze"
+  },
+  {
+    "id": "slidely-ai",
+    "name": "Slidely AI",
+    "domain": "slidely.ai",
+    "website": "https://slidely.ai/",
+    "whatTheyBuild": {
+      "text": "AI for professional PowerPoint presentations, available in PowerPoint",
+      "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~5)",
+      "sourceUrl": "https://www.ycombinator.com/companies/slidely-ai",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "slidely-ai-apoorve-singhal",
+      "slidely-ai-nikhil-shah"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/slidely-ai"
+  },
+  {
+    "id": "flatx",
+    "name": "FlatX",
+    "domain": "flatx.co",
+    "website": "https://www.flatx.co/",
+    "whatTheyBuild": {
+      "text": "AI-Powered Rental Platform for Urban Renters",
+      "sourceUrl": "https://www.ycombinator.com/companies/flatx",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/flatx",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~2)",
+      "sourceUrl": "https://www.ycombinator.com/companies/flatx",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "flatx-vedant-kumar",
+      "flatx-paras-rajput"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/flatx"
+  },
+  {
+    "id": "ethosx",
+    "name": "EthosX",
+    "domain": "ethosx.finance",
+    "website": "https://www.ethosx.finance/",
+    "whatTheyBuild": {
+      "text": "The protocol for derivatives on blockchains",
+      "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~2)",
+      "sourceUrl": "https://www.ycombinator.com/companies/ethosx",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "ethosx-deepanshu",
+      "ethosx-smit-patoliya"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/ethosx"
+  },
+  {
+    "id": "raven",
+    "name": "Raven",
+    "domain": "startraven.com",
+    "website": "https://startraven.com",
+    "whatTheyBuild": {
+      "text": "AI Assistants for Manufacturing Operations",
+      "sourceUrl": "https://www.ycombinator.com/companies/raven",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/raven",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~4)",
+      "sourceUrl": "https://www.ycombinator.com/companies/raven",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": true,
+      "careersUrl": "https://boards.greenhouse.io/raven",
+      "roles": [
+        {
+          "title": "Raven StealthCo - Scientist/Senior Scientist, Biology and Pharmacology ",
+          "url": "https://job-boards.greenhouse.io/raven/jobs/5457566008",
+          "isInternFriendly": false
+        }
+      ],
+      "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/raven/jobs"
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "raven-priyansh-srivastava",
+      "raven-sriyansh-srivastava"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/raven"
+  },
+  {
+    "id": "maya-labs",
+    "name": "Maya Labs",
+    "domain": "mayalabs.io",
+    "website": "https://mayalabs.io",
+    "whatTheyBuild": {
+      "text": "Building self-programming machines",
+      "sourceUrl": "https://www.ycombinator.com/companies/maya-labs",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/maya-labs",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~5)",
+      "sourceUrl": "https://www.ycombinator.com/companies/maya-labs",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "maya-labs-sibesh-kar",
+      "maya-labs-shubham-mishra"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/maya-labs"
+  },
+  {
+    "id": "compup",
+    "name": "CompUp",
+    "domain": "compup.io",
+    "website": "https://www.compup.io",
+    "whatTheyBuild": {
+      "text": "Building a compensation graph to help companies optimise people spend",
+      "sourceUrl": "https://www.ycombinator.com/companies/compup",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/compup",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~35)",
+      "sourceUrl": "https://www.ycombinator.com/companies/compup",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "compup-anurag-dixit",
+      "compup-ramesh-konatham",
+      "compup-anshul-mishra"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/compup"
+  },
+  {
+    "id": "100x",
+    "name": "100x",
+    "domain": "100x.bot",
+    "website": "https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122",
+    "whatTheyBuild": {
+      "text": "Create, Share, and Monetize AI Agents",
+      "sourceUrl": "https://www.ycombinator.com/companies/100x",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/100x",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~3)",
+      "sourceUrl": "https://www.ycombinator.com/companies/100x",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/100x",
+        "confidence": "medium"
+      },
+      {
+        "text": "Uses or hires for React",
+        "sourceUrl": "https://www.ycombinator.com/companies/100x",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "100x-shardul-lavekar",
+      "100x-parth-mudgal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/100x"
+  },
+  {
+    "id": "cone",
+    "name": "Cone",
+    "domain": "getcone.io",
+    "website": "https://www.getcone.io",
+    "whatTheyBuild": {
+      "text": "Work operating system for professional service businesses",
+      "sourceUrl": "https://www.ycombinator.com/companies/cone",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Hyderabad",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/cone",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "1-10 employees (reported ~8)",
+      "sourceUrl": "https://www.ycombinator.com/companies/cone",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for JavaScript",
+        "sourceUrl": "https://www.ycombinator.com/companies/cone",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "cone-jahangir-mohammed",
+      "cone-bharath-kumar-reddy"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/cone"
+  },
+  {
+    "id": "peoplebox-ai",
+    "name": "Peoplebox.ai",
+    "domain": "peoplebox.ai",
+    "website": "https://www.peoplebox.ai",
+    "whatTheyBuild": {
+      "text": "AI talent platform to hire, manage, and grow your people",
+      "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Summer 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~75)",
+      "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "peoplebox-ai-abhinav-chugh",
+      "peoplebox-ai-alagu-m"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/peoplebox"
+  },
+  {
+    "id": "flux-auto",
+    "name": "Flux Auto",
+    "domain": "fluxauto.ai",
+    "website": "https://fluxauto.ai",
+    "whatTheyBuild": {
+      "text": "Physical AI for Warehouses and Factories",
+      "sourceUrl": "https://www.ycombinator.com/companies/flux-auto",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2021)",
+      "sourceUrl": "https://www.ycombinator.com/companies/flux-auto",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "51-200 employees (reported ~56)",
+      "sourceUrl": "https://www.ycombinator.com/companies/flux-auto",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "flux-auto-pranav-manpuria",
+      "flux-auto-abhishek-gupta"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/flux-auto"
+  },
+  {
+    "id": "recordbook",
+    "name": "RecordBook",
+    "domain": "play.google.com",
+    "website": "https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp",
+    "whatTheyBuild": {
+      "text": "Airtable for 400 Million SMBs Globally",
+      "sourceUrl": "https://www.ycombinator.com/companies/recordbook",
+      "confidence": "high"
+    },
+    "sector": "B2B SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/recordbook",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~15)",
+      "sourceUrl": "https://www.ycombinator.com/companies/recordbook",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "recordbook-abhishek-choudhary"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/recordbook"
+  },
+  {
+    "id": "salt",
+    "name": "SALT",
+    "domain": "salt.pe",
+    "website": "https://salt.pe",
+    "whatTheyBuild": {
+      "text": "B2B Cross-Border Payment & Compliance Platform",
+      "sourceUrl": "https://www.ycombinator.com/companies/salt",
+      "confidence": "high"
+    },
+    "sector": "Fintech",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/salt",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~14)",
+      "sourceUrl": "https://www.ycombinator.com/companies/salt",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "salt-ankit-parasher",
+      "salt-udita-pal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/salt"
+  },
+  {
+    "id": "kaagaz",
+    "name": "Kaagaz",
+    "domain": "kaagaz.app",
+    "website": "https://kaagaz.app",
+    "whatTheyBuild": {
+      "text": "'Office' Suite for Mobile-first Businesses in India",
+      "sourceUrl": "https://www.ycombinator.com/companies/kaagaz",
+      "confidence": "high"
+    },
+    "sector": "Consumer",
+    "stage": "Series A",
+    "city": "Delhi-NCR",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/kaagaz",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~11)",
+      "sourceUrl": "https://www.ycombinator.com/companies/kaagaz",
+      "confidence": "high"
+    },
+    "stackSignals": [
+      {
+        "text": "Uses or hires for Go",
+        "sourceUrl": "https://www.ycombinator.com/companies/kaagaz",
+        "confidence": "medium"
+      }
+    ],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "kaagaz-snehanshu-gandhi",
+      "kaagaz-tamanjit-bindra",
+      "kaagaz-gaurav-shrishrimal"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/kaagaz"
+  },
+  {
+    "id": "fieldproxy",
+    "name": "Fieldproxy",
+    "domain": "fieldproxy.ai",
+    "website": "http://fieldproxy.ai/",
+    "whatTheyBuild": {
+      "text": "AI-native field service software built around how you work",
+      "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
+      "confidence": "high"
+    },
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Chennai",
+    "lastFunding": {
+      "text": "Backed by Y Combinator (Winter 2022)",
+      "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
+      "confidence": "high"
+    },
+    "teamSizeBand": {
+      "text": "11-50 employees (reported ~15)",
+      "sourceUrl": "https://www.ycombinator.com/companies/fieldproxy",
+      "confidence": "high"
+    },
+    "stackSignals": [],
+    "hiringSignal": {
+      "isHiring": false,
+      "roles": []
+    },
+    "internFriendly": {
+      "flag": false
+    },
+    "founderIds": [
+      "fieldproxy-swaroop-vijayakumar",
+      "fieldproxy-balakrishna-balasubramanian"
+    ],
+    "discoveredFrom": "https://www.ycombinator.com/companies/fieldproxy"
+  }
+]
