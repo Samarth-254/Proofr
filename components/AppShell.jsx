@@ -181,13 +181,13 @@ export default function AppShell({
           </div>
           <div className="mt-1 flex items-center gap-3 text-[11px] font-mono">
             <Link href="/method" className="underline decoration-[var(--rule)] hover:text-[var(--ink)]">
-              /method
+              Method
             </Link>
             <Link href="/privacy" className="underline decoration-[var(--rule)] hover:text-[var(--ink)]">
-              /privacy
+              Privacy
             </Link>
             <Link href="/remove" className="underline decoration-[var(--rule)] hover:text-[var(--ink)]">
-              /remove
+              Removal
             </Link>
           </div>
         </div>
@@ -348,7 +348,6 @@ export default function AppShell({
                       </span>
                       <span className="flex items-center gap-2 font-mono text-[10px] text-[var(--ink-2)]">
                         <kbd className="border border-[var(--rule)] bg-[var(--paper-2)] px-1">{it.shortcut}</kbd>
-                        <span>{it.href}</span>
                       </span>
                     </button>
                   </li>

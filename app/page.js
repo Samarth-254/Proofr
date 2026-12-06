@@ -447,7 +447,7 @@ export default async function LandingPage() {
               </div>
             </div>
             <Link href="/method" className="inline-block font-mono text-xs underline hover:text-[var(--proof-red)]">
-              Try the live read-only DNS checker in /method →
+              Try the live read-only DNS checker →
             </Link>
           </div>
           <div className="lg:col-span-6 border-t lg:border-t-0 lg:border-l border-[var(--rule)] pt-6 lg:pt-0 lg:pl-8">
@@ -475,10 +475,10 @@ export default async function LandingPage() {
         <div className="max-w-[1200px] mx-auto flex flex-wrap items-center justify-between gap-4 font-mono text-xs text-[var(--ink-2)]">
           <span>Footnote — Outreach with receipts · 60 Startups · 110 Founders</span>
           <div className="flex items-center gap-4">
-            <Link href="/method" className="hover:text-[var(--ink)]">/method</Link>
-            <Link href="/data-room" className="hover:text-[var(--ink)]">/data-room</Link>
-            <Link href="/privacy" className="hover:text-[var(--ink)]">/privacy</Link>
-            <Link href="/remove" className="hover:text-[var(--ink)]">/remove</Link>
+            <Link href="/method" className="hover:text-[var(--ink)]">Method</Link>
+            <Link href="/data-room" className="hover:text-[var(--ink)]">Data Room</Link>
+            <Link href="/privacy" className="hover:text-[var(--ink)]">Privacy</Link>
+            <Link href="/remove" className="hover:text-[var(--ink)]">Removal</Link>
           </div>
         </div>
       </footer>

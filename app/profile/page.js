@@ -1,4 +1,6 @@
+import { Suspense } from 'react';
 import Link from 'next/link';
+import { Show, UserButton } from '@clerk/nextjs';
 import AppShell from '@/components/AppShell';
 import ProfileClient from '@/components/ProfileClient';
 import StepOneOnboarding from '@/components/StepOneOnboarding';
@@ -19,9 +21,13 @@ export default async function ProfilePage() {
             <Link href="/" className="font-serif text-2xl text-[var(--ink)]">
               Footnote
             </Link>
-            <Link href="/data-room" className="font-mono text-xs text-[var(--ink-2)] hover:text-[var(--ink)]">
-              /data-room
-            </Link>
+            {ctx.hasClerk && (
+              <Suspense fallback={null}>
+                <Show when="signed-in">
+                  <UserButton />
+                </Show>
+              </Suspense>
+            )}
           </div>
         </header>
         <main className="flex-1 max-w-[920px] w-full mx-auto px-6 sm:px-10 py-10">
