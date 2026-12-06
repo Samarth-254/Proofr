@@ -1,10 +1,13 @@
 import fs from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
 import { NextResponse } from 'next/server';
 import { withWorkspaceContext } from '@/lib/api-helpers.js';
 import { parseCvPdfWithGemini } from '@/lib/services/gemini-cv.js';
 
-const UPLOAD_DIR = path.join(process.cwd(), 'private', 'uploads');
+const UPLOAD_DIR = process.env.VERCEL
+  ? path.join(os.tmpdir(), 'footnote-uploads')
+  : path.join(process.cwd(), 'private', 'uploads');
 const MAX_BYTES = 5 * 1024 * 1024;
 
 export async function POST(req) {
