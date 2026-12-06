@@ -14,8 +14,8 @@
     "catch_all_unverifiable": 57,
     "handshake_accepted": 22,
     "likely": 19,
-    "unknown": 7,
-    "rejected": 4,
+    "unknown": 10,
+    "rejected": 1,
     "confirmed": 1
   },
   "evidenceMix": {
@@ -509,7 +509,7 @@
       "domain": "slidely.ai",
       "maskedEmail": "a***@slidely.ai",
       "bestPattern": "first",
-      "outcome": "rejected",
+      "outcome": "unknown",
       "evidenceLevel": "guess",
       "mxProvider": "Microsoft 365",
       "hasMx": true,
@@ -518,7 +518,7 @@
       "isCatchAll": false,
       "smtpStatus": "rejected",
       "checkedAt": "2026-12-06T11:55:29.009Z",
-      "reason": "SMTP RCPT rejected candidate pattern on non-catch-all server."
+      "reason": "Microsoft 365 MX rejects unauthenticated SMTP RCPT probes; treated as probe-unreliable."
     },
     {
       "founderId": "core-manik-aggarwal",
@@ -628,7 +628,7 @@
       "domain": "karboncard.com",
       "maskedEmail": "p***@karboncard.com",
       "bestPattern": "first",
-      "outcome": "rejected",
+      "outcome": "unknown",
       "evidenceLevel": "guess",
       "mxProvider": "Microsoft 365",
       "hasMx": true,
@@ -637,7 +637,7 @@
       "isCatchAll": false,
       "smtpStatus": "rejected",
       "checkedAt": "2026-12-06T11:55:34.334Z",
-      "reason": "SMTP RCPT rejected candidate pattern on non-catch-all server."
+      "reason": "Microsoft 365 MX rejects unauthenticated SMTP RCPT probes; treated as probe-unreliable."
     },
     {
       "founderId": "cardboard-saksham-aggarwal",
@@ -1274,7 +1274,7 @@
       "domain": "statiq.in",
       "maskedEmail": "r***@statiq.in",
       "bestPattern": "first",
-      "outcome": "rejected",
+      "outcome": "unknown",
       "evidenceLevel": "guess",
       "mxProvider": "Microsoft 365",
       "hasMx": true,
@@ -1283,7 +1283,7 @@
       "isCatchAll": false,
       "smtpStatus": "rejected",
       "checkedAt": "2026-12-06T11:55:45.761Z",
-      "reason": "SMTP RCPT rejected candidate pattern on non-catch-all server."
+      "reason": "Microsoft 365 MX rejects unauthenticated SMTP RCPT probes; treated as probe-unreliable."
     },
     {
       "founderId": "swadesh-prateek-swain",
@@ -1965,5 +1965,24 @@
       "checkedAt": "2026-12-06T11:55:57.134Z",
       "reason": "Domain pattern (first) observed on official public page."
     }
-  ]
+  ],
+  "calibrationNonCatchAllPositive": {
+    "total": 11,
+    "accepted": 10,
+    "googleWorkspace": {
+      "total": 10,
+      "accepted": 10
+    },
+    "microsoft365": {
+      "total": 1,
+      "accepted": 0
+    }
+  },
+  "catchAllRetestSample10": {
+    "network": "same-network",
+    "mailFrom": "p***@example.org",
+    "tested": 10,
+    "accepted250": 10,
+    "changed": 0
+  }
 }

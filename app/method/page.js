@@ -49,9 +49,9 @@ export default async function MethodPage() {
             ))}
           </ul>
           <p className="text-xs text-[var(--ink-2)] pt-2">
-            51.8% of founders sit on catch-all Google Workspace domains (74.1% of Workspace
-            domains), which Footnote labels <code>catch_all_unverifiable</code> rather than
-            falsely claiming verification.
+            51.8% of founders sit on Google Workspace domains that accepted random probes
+            (40/54 Workspace domains vs 0/5 M365/Custom). Footnote labels these{' '}
+            <code>catch_all_unverifiable</code> rather than falsely claiming verification.
           </p>
         </div>
       </section>

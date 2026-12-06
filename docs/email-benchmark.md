@@ -13,33 +13,38 @@
 | `catch_all_unverifiable` | 57 | 51.8% | `guess` | MX accepts random non-existent addresses; individual mailbox cannot be verified via SMTP |
 | `handshake_accepted` | 22 | 20.0% | `smtp_accepted_non_catchall` | SMTP `RCPT TO` accepted (`250`) on a non-catch-all MX server |
 | `likely` | 19 | 17.3% | `pattern_inferred` | Non-generic employee email pattern observed on an official public page |
-| `unknown` | 7 | 6.4% | `guess` | MX returned 4xx/greylisting or connection timed out; aborted politely |
-| `rejected` | 4 | 3.6% | `guess` | Top 3 candidate patterns rejected (`550`) on a non-catch-all MX server |
+| `unknown` | 10 | 9.1% | `guess` | MX returned 4xx/greylisting, timed out, or uses Microsoft 365 (probe-unreliable) |
+| `rejected` | 1 | 0.9% | `guess` | Top 3 candidate patterns rejected (`550`) on a non-catch-all, probe-reliable MX server |
 | `confirmed` | 1 | 0.9% | `confirmed_public` | Exact founder address directly published on an official company page |
 
 **Counts by Evidence Type**:
 - `confirmed_public`: **1**
 - `pattern_inferred`: **19**
 - `smtp_accepted_non_catchall`: **22**
-- `guess`: **68** (57 catch-all + 7 unknown + 4 rejected)
+- `guess`: **68** (57 catch-all + 10 unknown + 1 rejected)
 
 ---
 
-## 2. Probe Calibration (Positive & Negative Controls)
-- **Positive Controls** (30 published addresses extracted from official company pages):
-  - **28 / 30 (93.3%)** accepted via `RCPT TO`:
-    - Google Workspace: **28 / 28 (100.0%)** accepted
-    - Microsoft 365: **0 / 2 (0.0%)** accepted (both rejected `550` on unauthenticated probe)
+## 2. Probe Calibration (Non-Catch-All Positive Controls & Negative Controls)
+- **Positive Controls on Non-Catch-All Domains** (published official addresses on domains where the random negative control was rejected):
+  - **10 / 11 (90.9%)** accepted via `RCPT TO`:
+    - Google Workspace: **10 / 10 (100.0%)** accepted
+    - Microsoft 365: **0 / 1 (0.0%)** accepted (`karboncard.com` rejected unauthenticated `RCPT TO`, so Microsoft 365 is treated as **probe-unreliable** and any M365 `rejected` result is mapped to `unknown`).
 - **Negative Controls** (59 random nonexistent local-parts across 59 MX-active domains):
   - **18 / 59** rejected (`non-catch-all`), **40 / 59** accepted (`catch-all`), **1 / 59** greylisted/error:
-    - Google Workspace (54 domains): **40 catch-all (74.1%)**, **14 non-catch-all (25.9%)**
-    - Microsoft 365 (4 domains): **0 catch-all (0.0%)**, **3 non-catch-all**, **1 greylisted/error**
-    - Custom/Other (1 domain): **0 catch-all (0.0%)**, **1 non-catch-all**
+    - Google Workspace (54 domains): **40 accepted random probe (74.1%)**, **14 rejected (25.9%)**
+    - Microsoft 365 (4 domains): **0 accepted (0.0%)**, **3 rejected**, **1 greylisted/error**
+    - Custom/Other (1 domain): **0 accepted (0.0%)**, **1 rejected**
+- **10-Domain Catch-All Re-test**:
+  - Re-tested 10 Google Workspace catch-all domains (`ramain.ai`, `ressl.ai`, `algotest.in`, `hiration.com`, `drdroid.io`, `peoplebox.ai`, `yenmo.in`, `coupl.money`, `bolna.ai`, `rowboatlabs.com`) using a different `MAIL FROM` (`probe-retest@example.org`) on the **same network** (a second outbound network was not available in this environment): **10 / 10 returned `accepted_250` (0 changed)**.
 
-## 3. Data-Backed Explanation of the ~50% Catch-All Rate
-1. **100% of catch-all domains (40/40) are on Google Workspace**, where **74.1% (40/54)** of the sampled Indian startups have catch-all routing enabled, compared to **0% (0/5)** on Microsoft 365 and Custom/Other.
-2. Because Google Workspace powers 90% of the domains in this dataset, its 74.1% catch-all rate directly produces the overall **51.8% (`57/110`)** `catch_all_unverifiable` founder rate.
-3. On non-catch-all Google Workspace domains (14 domains), positive controls passed 100% and negative controls were rejected 100%, confirming the probe accurately distinguishes real vs nonexistent mailboxes whenever catch-all is disabled.
+## 3. What the Data Shows on the ~51.8% Catch-All Rate
+- Every domain that accepted our random probe in this sample (`40 / 40`) used Google Workspace (`40 / 54` Workspace domains, vs `0 / 5` on Microsoft 365 and Custom/Other).
+- Possible causes (not mutually exclusive, and not asserted as a single cause without multi-network testing):
+  1. **Domain-level catch-all routing** enabled by startup admins in Google Workspace (common for small teams so mistyped customer/inbound mail is not dropped).
+  2. **Google MX anti-enumeration / deferred-reject behavior** where certain Workspace configurations accept `RCPT TO` at the edge and bounce later rather than rejecting at SMTP handshake time.
+  3. **Sender-IP / `MAIL FROM` reputation effects** on unauthenticated port 25 probes from a single residential/cloud IP.
+- Footnote labels all such domains `catch_all_unverifiable` rather than claiming verification.
 
 ---
 

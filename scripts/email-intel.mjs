@@ -305,6 +305,7 @@ async function main() {
 
           const classification = classifyEmailResult({
             hasMx: dnsInfo.hasMx,
+            mxProvider: dnsInfo.mxProvider,
             confirmedPublic,
             publicPatternHint: publicHint,
             isCatchAll,

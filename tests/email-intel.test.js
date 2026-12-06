@@ -104,4 +104,15 @@ test('classifyEmailResult follows the evidence ladder and outcome rules', () => 
   });
   assert.equal(blocked.outcome, 'unknown');
   assert.match(blocked.reason, /port 25/i);
+
+  // Microsoft 365 rejected -> unknown (probe-unreliable)
+  const m365 = classifyEmailResult({
+    hasMx: true,
+    mxProvider: 'Microsoft 365',
+    publicPatternHint: null,
+    isCatchAll: false,
+    smtpStatus: 'rejected',
+  });
+  assert.equal(m365.outcome, 'unknown');
+  assert.match(m365.reason, /Microsoft 365/i);
 });

@@ -21,7 +21,12 @@ All data in Footnote was collected exclusively from unauthenticated, public, non
 - **No raw founder emails in Git**: Raw email patterns and probe outputs go strictly to `/private/` (gitignored). Public files (`/data/public-emails.json`, `/data/email-benchmark.json`) contain masked emails (`p***@domain.com`) only.
 - **100% Sourced Facts**: Every stored fact (`{ text, sourceUrl, confidence }`) carries an explicit `sourceUrl`. Unsourced claims are dropped.
 
-## 3. Exclusions & Rejections
+## 3. Exclusions, Rejections & Phase A.5 Curation (80/158 -> 60/110)
+The initial Phase A pass enriched 80 startups and 158 founders. During Phase A.5 quality curation, we tightened the bar to eliminate sparse profiles and undated hooks:
+- Required `>= 50%` of a startup's founders to have structured `education` or `pastCompanies` extracted from public bios.
+- Dropped undated hooks and hooks older than 18 months (`publishedAt < 2025-06-06`).
+- Curated down to the top **60 startups / 110 founders** (achieving **77.3%** founders with structured education/past-company facts and **55.0%** startups with a dated 18-month hook). The 20 excluded startups and all earlier directory exclusions are logged in `/data/raw/candidates.json`.
+
 Candidates in `/data/raw/candidates.json` were rejected for any of the following reasons:
 - Marked `Inactive` or `Acquired` in public directories.
 - Located outside the target 6 Indian startup hubs (Bengaluru, Delhi-NCR, Mumbai, Hyderabad, Pune, Chennai).

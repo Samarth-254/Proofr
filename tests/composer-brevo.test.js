@@ -82,3 +82,49 @@ test('sendTestEmail enforces server-side TEST_RECIPIENT_EMAIL and cannot be over
   delete process.env.BREVO_SENDER_EMAIL;
   delete process.env.TEST_RECIPIENT_EMAIL;
 });
+
+test('composeDraft falls back to pastCompanies/education/hiring when no dated hook exists', () => {
+  const founderNoHook = {
+    id: 'f-no-hook',
+    name: 'Riya Sen',
+    education: [{ text: 'IIT Delhi', sourceUrl: 'https://acme.ai/about', confidence: 'high' }],
+    pastCompanies: [{ text: 'Flipkart', sourceUrl: 'https://acme.ai/about', confidence: 'high' }],
+    publicHooks: [],
+  };
+  const draft = composeDraft({
+    profile: PROFILE,
+    startup: STARTUP,
+    founder: founderNoHook,
+    tone: 'crisp',
+  });
+  assert.equal(Boolean(draft.insufficientFacts), false);
+  assert.ok(draft.body.includes('Flipkart'));
+  assert.ok(draft.footnotes.length >= 1);
+  assert.equal(lintDraft(draft).ok, true);
+});
+
+test('composeDraft returns insufficientFacts when no verified facts exist (never invents)', () => {
+  const emptyStartup = {
+    id: 'empty-co',
+    name: 'Empty Co',
+    sector: 'AI',
+    stackSignals: [],
+    entryLevelFriendly: { flag: false },
+  };
+  const emptyFounder = {
+    id: 'empty-f',
+    name: 'Unknown Founder',
+    education: [],
+    pastCompanies: [],
+    publicHooks: [],
+  };
+  const draft = composeDraft({
+    profile: PROFILE,
+    startup: emptyStartup,
+    founder: emptyFounder,
+    tone: 'crisp',
+  });
+  assert.equal(draft.insufficientFacts, true);
+  assert.equal(draft.footnotes.length, 0);
+  assert.equal(draft.body, '');
+});

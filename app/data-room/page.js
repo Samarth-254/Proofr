@@ -114,13 +114,15 @@ export default async function DataRoomPage() {
               Calibration &amp; Catch-All Analysis
             </h2>
             <p className="text-xs text-[var(--ink-2)] leading-relaxed">
-              Positive controls (published official addresses) achieved{' '}
-              <strong className="text-[var(--ink)]">28/28 (100%)</strong> acceptance on Google
-              Workspace and 0/2 on Microsoft 365. Negative controls (random nonexistent locals)
-              showed <strong className="text-[var(--ink)]">40/54 (74.1%)</strong> of Google
-              Workspace domains have catch-all enabled vs <strong className="text-[var(--ink)]">0/5 (0%)</strong> on
-              M365/Custom — explaining 100% of the overall {bench.outcomeMix?.catch_all_unverifiable || 57}/110
-              catch-all rate.
+              On non-catch-all domains (where random negative controls were rejected), positive
+              controls achieved <strong className="text-[var(--ink)]">10/11 (90.9%)</strong>{' '}
+              acceptance (<strong className="text-[var(--ink)]">10/10</strong> on Google Workspace,{' '}
+              <strong className="text-[var(--ink)]">0/1</strong> on Microsoft 365; M365 is treated as
+              probe-unreliable and mapped to <code>unknown</code>). Every domain accepting the
+              random probe in our sample (40/40) used Google Workspace (40/54 Workspace domains vs
+              0/5 M365/Custom); a 10-domain re-test with a different <code>MAIL FROM</code> on the
+              same network returned 10/10 <code>250</code>. Possible causes include domain-level
+              catch-all routing, Google MX deferred-reject behavior, or single-IP probe effects.
             </p>
           </section>
         </div>
