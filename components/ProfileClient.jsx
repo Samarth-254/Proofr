@@ -46,41 +46,60 @@ export default function ProfileClient({ initialProfile }) {
     setParsing(true);
     setToast(null);
     try {
-      const pdfjs = await import('pdfjs-dist');
-      pdfjs.GlobalWorkerOptions.workerSrc = '/pdf.worker.min.mjs';
-      const buf = await file.arrayBuffer();
-      const doc = await pdfjs.getDocument({ data: buf }).promise;
-      let fullText = '';
-      for (let i = 1; i <= doc.numPages; i++) {
-        const page = await doc.getPage(i);
-        const content = await page.getTextContent();
-        fullText += content.items.map((it) => it.str).join(' ') + '\n';
-      }
-      const parsed = parseCvText(fullText);
-      setWhatWeRead(parsed.whatWeRead);
-
-      // Store PDF locally on server (/private/uploads)
+      // 1. Upload & parse via Gemini Vision + structured schema on server
       const fd = new FormData();
       fd.append('file', file);
       const upRes = await fetch('/api/cv-upload', { method: 'POST', body: fd });
       const upData = upRes.ok ? await upRes.json() : null;
       if (upData?.stored) setStoredPdfName(upData.fileName);
 
+      let parsed = upData?.parsed || null;
+
+      // 2. Fallback to browser pdfjs-dist only if Gemini parser was unavailable
+      if (!parsed) {
+        const pdfjs = await import('pdfjs-dist');
+        pdfjs.GlobalWorkerOptions.workerSrc = '/pdf.worker.min.mjs';
+        const buf = await file.arrayBuffer();
+        const doc = await pdfjs.getDocument({ data: buf }).promise;
+        let fullText = '';
+        for (let i = 1; i <= doc.numPages; i++) {
+          const page = await doc.getPage(i);
+          const content = await page.getTextContent();
+          fullText += content.items.map((it) => it.str).join('\n') + '\n';
+        }
+        const heuristic = parseCvText(fullText);
+        parsed = {
+          ...heuristic,
+          college: heuristic.education[0] || '',
+          parser: 'browser-fallback',
+        };
+      }
+
+      setWhatWeRead(parsed.whatWeRead || []);
       setProfile((prev) => ({
         ...prev,
         name: parsed.name || prev.name,
-        college: parsed.education[0] || prev.college,
-        pastCompanies: parsed.pastCompanies.length ? parsed.pastCompanies : prev.pastCompanies,
-        skills: parsed.skills.length ? parsed.skills : prev.skills,
+        college: parsed.college || prev.college,
+        graduationYear: parsed.graduationYear || prev.graduationYear,
+        pastCompanies: parsed.pastCompanies?.length ? parsed.pastCompanies : prev.pastCompanies,
+        skills: parsed.skills?.length ? parsed.skills : prev.skills,
+        lookingForRole: parsed.lookingForRole || prev.lookingForRole,
+        whatBuiltProudOf: parsed.whatBuiltProudOf || prev.whatBuiltProudOf,
+        whySmallStartups: parsed.whySmallStartups || prev.whySmallStartups,
         githubUrl: parsed.githubUrl || prev.githubUrl,
-        spikes: parsed.spikes.length ? parsed.spikes : prev.spikes,
-        signature: prev.signature || (parsed.name ? `Best,\n${parsed.name}` : ''),
+        portfolioUrl: parsed.portfolioUrl || prev.portfolioUrl,
+        spikes: parsed.spikes?.length ? parsed.spikes : prev.spikes,
+        signature:
+          prev.signature ||
+          (parsed.name ? `Best,\n${parsed.name}${parsed.college ? `\n${parsed.college}` : ''}` : ''),
       }));
+
       setToast({
         type: 'ok',
-        msg: upData?.stored
-          ? `CV parsed & stored on server (${upData.fileName}). Review & save below.`
-          : 'CV parsed locally. Review & save below.',
+        msg:
+          parsed.parser === 'gemini-2.5-flash-vision'
+            ? `Parsed via Gemini Vision & stored on server (${upData.fileName}). Review & click Save Profile.`
+            : `Parsed locally (${upData?.parseError || 'fallback'}). Review & click Save Profile.`,
       });
     } catch (err) {
       setToast({ type: 'error', msg: `Could not parse PDF: ${err.message}` });

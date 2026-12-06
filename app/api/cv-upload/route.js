@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { NextResponse } from 'next/server';
 import { withWorkspaceContext } from '@/lib/api-helpers.js';
+import { parseCvPdfWithGemini } from '@/lib/services/gemini-cv.js';
 
 const UPLOAD_DIR = path.join(process.cwd(), 'private', 'uploads');
 const MAX_BYTES = 5 * 1024 * 1024;
@@ -30,10 +31,22 @@ export async function POST(req) {
     const safeName = String(file.name || 'resume.pdf').replace(/[^a-zA-Z0-9._-]/g, '_').slice(0, 120);
     await repo.logActivity(workspace.id, 'cv_stored_server', { fileName: safeName, bytes: buf.length });
 
+    let parsed = null;
+    let parseError = null;
+    if (process.env.GEMINI_API_KEY) {
+      try {
+        parsed = await parseCvPdfWithGemini(buf);
+      } catch (err) {
+        parseError = err.message;
+      }
+    }
+
     return NextResponse.json({
       stored: true,
       fileName: safeName,
       bytes: buf.length,
+      parsed,
+      ...(parseError ? { parseError } : {}),
     });
   });
 }
