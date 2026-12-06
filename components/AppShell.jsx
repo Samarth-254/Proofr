@@ -139,6 +139,7 @@ export default function AppShell({
                     <li key={item.href}>
                       <Link
                         href={item.href}
+                        prefetch={true}
                         className={`relative flex items-center justify-between px-3 py-2 text-sm transition-colors ${
                           active
                             ? 'bg-[var(--paper)] font-semibold text-[var(--ink)]'
@@ -247,6 +248,7 @@ export default function AppShell({
                 {i > 0 && <span className="text-[var(--rule)] mx-1">→</span>}
                 <Link
                   href={st.href}
+                  prefetch={true}
                   className={`px-2 py-0.5 transition-colors ${
                     active
                       ? 'bg-[var(--ink)] text-[var(--paper)] font-semibold'
