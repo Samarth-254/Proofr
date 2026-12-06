@@ -1,4 +1,5 @@
 import { Instrument_Serif, Instrument_Sans, JetBrains_Mono } from 'next/font/google';
+import { ClerkProvider } from '@clerk/nextjs';
 import './globals.css';
 
 const instrumentSerif = Instrument_Serif({
@@ -27,12 +28,15 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
+  const hasClerk = Boolean(process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY);
   return (
     <html
       lang="en"
       className={`${instrumentSerif.variable} ${instrumentSans.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="min-h-screen paper-grain text-[var(--ink)]">{children}</body>
+      <body className="min-h-screen paper-grain text-[var(--ink)]">
+        {hasClerk ? <ClerkProvider>{children}</ClerkProvider> : children}
+      </body>
     </html>
   );
 }

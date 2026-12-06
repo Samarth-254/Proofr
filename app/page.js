@@ -1,4 +1,6 @@
+import { Suspense } from 'react';
 import Link from 'next/link';
+import { Show, SignInButton, SignUpButton, UserButton } from '@clerk/nextjs';
 import { ArrowRight, ShieldCheck, Upload, Compass, BookOpen, FileText, FolderKanban } from 'lucide-react';
 import SampleAnnotatedEmail from '@/components/SampleAnnotatedEmail';
 import { getPageContext } from '@/lib/server-context';
@@ -41,7 +43,7 @@ const STEPS = [
 export default async function LandingPage() {
   const ctx = await getPageContext();
   const profile = ctx.workspace ? await ctx.repo.getProfile(ctx.workspace.id) : null;
-  const hasSession = Boolean(profile?.name);
+  const hasSession = Boolean(ctx.workspace && profile?.name);
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -61,19 +63,48 @@ export default async function LandingPage() {
             <Link href="/data-room" className="text-[var(--ink-2)] hover:text-[var(--ink)]">
               Data Room
             </Link>
-            <Link
-              href={hasSession ? '/discover' : '/profile'}
-              className="text-[var(--ink)] hover:text-[var(--proof-red)]"
-            >
-              Sign in
-            </Link>
-            <Link
-              href={hasSession ? '/discover' : '/profile'}
-              className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3.5 py-2 text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] transition-colors"
-            >
-              {hasSession ? 'Open Workspace' : 'Get Started'}
-              <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.5} />
-            </Link>
+
+            {ctx.hasClerk ? (
+              <Suspense fallback={null}>
+                <Show when="signed-out">
+                  <SignInButton mode="redirect">
+                    <button type="button" className="text-[var(--ink)] hover:text-[var(--proof-red)]">
+                      Sign in
+                    </button>
+                  </SignInButton>
+                  <SignUpButton mode="redirect">
+                    <button
+                      type="button"
+                      className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3.5 py-2 text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] transition-colors"
+                    >
+                      Get Started <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.5} />
+                    </button>
+                  </SignUpButton>
+                </Show>
+                <Show when="signed-in">
+                  <Link
+                    href={hasSession ? '/discover' : '/profile'}
+                    className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3.5 py-2 text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] transition-colors"
+                  >
+                    {hasSession ? 'Open Workspace' : 'Step 1: Upload Resume'}
+                    <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.5} />
+                  </Link>
+                  <UserButton />
+                </Show>
+              </Suspense>
+            ) : (
+              <>
+                <Link href="/sign-in" className="text-[var(--ink)] hover:text-[var(--proof-red)]">
+                  Sign in
+                </Link>
+                <Link
+                  href="/sign-up"
+                  className="inline-flex items-center gap-1.5 border border-[var(--ink)] bg-[var(--ink)] px-3.5 py-2 text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] transition-colors"
+                >
+                  Get Started <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.5} />
+                </Link>
+              </>
+            )}
           </nav>
         </div>
       </header>
@@ -95,13 +126,36 @@ export default async function LandingPage() {
               invented.
             </p>
             <div className="pt-2 flex flex-wrap items-center gap-3">
-              <Link
-                href={hasSession ? '/discover' : '/profile'}
-                className="inline-flex items-center gap-2 border border-[var(--ink)] bg-[var(--ink)] px-6 py-3 font-mono text-xs uppercase tracking-wider text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] transition-colors"
-              >
-                {hasSession ? 'Continue to Ranked Founders' : 'Sign up & Upload Resume'}
-                <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
-              </Link>
+              {ctx.hasClerk ? (
+                <Suspense fallback={null}>
+                  <Show when="signed-out">
+                    <SignUpButton mode="redirect">
+                      <button
+                        type="button"
+                        className="inline-flex items-center gap-2 border border-[var(--ink)] bg-[var(--ink)] px-6 py-3 font-mono text-xs uppercase tracking-wider text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] transition-colors"
+                      >
+                        Sign up to Start <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
+                      </button>
+                    </SignUpButton>
+                  </Show>
+                  <Show when="signed-in">
+                    <Link
+                      href={hasSession ? '/discover' : '/profile'}
+                      className="inline-flex items-center gap-2 border border-[var(--ink)] bg-[var(--ink)] px-6 py-3 font-mono text-xs uppercase tracking-wider text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] transition-colors"
+                    >
+                      {hasSession ? 'Continue to Ranked Founders' : 'Go to Step 1: Upload Resume'}
+                      <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
+                    </Link>
+                  </Show>
+                </Suspense>
+              ) : (
+                <Link
+                  href="/sign-up"
+                  className="inline-flex items-center gap-2 border border-[var(--ink)] bg-[var(--ink)] px-6 py-3 font-mono text-xs uppercase tracking-wider text-[var(--paper)] hover:bg-[var(--proof-red)] hover:border-[var(--proof-red)] transition-colors"
+                >
+                  Sign up to Start <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
+                </Link>
+              )}
               <Link
                 href="/method"
                 className="inline-flex items-center gap-2 border border-[var(--rule)] bg-[var(--paper-2)] px-5 py-3 font-mono text-xs uppercase tracking-wider text-[var(--ink)] hover:border-[var(--ink)]"

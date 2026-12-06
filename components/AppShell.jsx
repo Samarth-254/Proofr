@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
+import { Show, UserButton } from '@clerk/nextjs';
 import {
   Bell,
   BookOpen,
@@ -236,6 +237,11 @@ export default function AppShell({
             >
               {workspaceCode}
             </Link>
+            {process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ? (
+              <Show when="signed-in">
+                <UserButton />
+              </Show>
+            ) : null}
           </div>
         </header>
 
