@@ -8,9 +8,7 @@ export default async function SettingsPage() {
   const ctx = await getPageContext();
   const initialProfile = ctx.workspace ? await ctx.repo.getProfile(ctx.workspace.id) : null;
   const sendMode =
-    process.env.BREVO_API_KEY &&
-    process.env.BREVO_SENDER_EMAIL &&
-    process.env.TEST_RECIPIENT_EMAIL
+    process.env.BREVO_API_KEY && process.env.TEST_RECIPIENT_EMAIL
       ? 'brevo'
       : 'dry-run';
 

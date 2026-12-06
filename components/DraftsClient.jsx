@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Check, RefreshCw, Send, Sparkles, Clock } from 'lucide-react';
-import { composeDraft, lintDraft, stripFootnotes, TONES } from '@/lib/services/composer';
+import { lintDraft, stripFootnotes, TONES } from '@/lib/services/composer';
 import { Chip, EmptyState, MarginNote, ProofStamp, SectionHeader } from './ui/ManuscriptPrimitives';
 
 export default function DraftsClient({
@@ -73,15 +73,31 @@ export default function DraftsClient({
     );
   }
 
-  function regenerateTone(tone) {
-    if (!activeDraft || !activeFounder || !activeStartup) return;
-    const composed = composeDraft({
-      profile,
-      startup: activeStartup,
-      founder: activeFounder,
-      tone,
-    });
-    updateActiveLocal(composed);
+  async function regenerateTone(tone) {
+    if (!activeDraft || !activeFounder) return;
+    setBusy(true);
+    try {
+      const res = await fetch('/api/drafts', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'generate',
+          founderIds: [activeFounder.id],
+          tone,
+        }),
+      });
+      const d = await res.json();
+      if (res.ok && d.created?.[0]) {
+        const nextDraft = d.created[0];
+        setDrafts((prev) =>
+          prev.map((item) => (item.id === activeDraft.id ? nextDraft : item))
+        );
+        setSelectedId(nextDraft.id);
+        setToast({ type: 'ok', msg: `Drafted in ${tone} tone via Gemini.` });
+      }
+    } finally {
+      setBusy(false);
+    }
   }
 
   async function saveDraft(statusOverride) {

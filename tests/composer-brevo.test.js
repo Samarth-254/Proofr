@@ -27,17 +27,105 @@ const FOUNDER = {
   name: 'Prateek Sachan',
   education: [],
   pastCompanies: [{ text: 'Zomato', sourceUrl: 'https://bolna.ai', confidence: 'high' }],
-  publicHooks: [{ title: 'Bolna Voice API v2', sourceUrl: 'https://bolna.ai/blog', publishedAt: '2026-02-01', kind: 'launch' }],
+  publicHooks: [{ title: 'Bolna Voice API v2', summary: 'Launched Voice API v2', sourceUrl: 'https://bolna.ai/blog', publishedAt: '2026-02-01', kind: 'launch' }],
 };
 
-test('composeDraft generates under 120 words with valid footnotes and passes linter', () => {
-  const draft = composeDraft({ profile: PROFILE, startup: STARTUP, founder: FOUNDER, tone: 'crisp' });
+test('composeDraft generates under 120 words with valid footnotes and passes linter', async () => {
+  const draft = await composeDraft({ profile: PROFILE, startup: STARTUP, founder: FOUNDER, tone: 'crisp', geminiApiKey: '' });
   assert.ok(draft.footnotes.length >= 1);
   assert.ok(draft.body.includes('[1]'));
   const lint = lintDraft(draft);
   assert.equal(lint.ok, true);
   assert.ok(lint.wordCount <= 120);
   assert.equal(stripFootnotes(draft.body).includes('[1]'), false);
+});
+
+test('composeDraft uses Gemini API when geminiApiKey is provided', async () => {
+  let calledUrl = '';
+  const mockFetch = async (url) => {
+    calledUrl = url;
+    return {
+      ok: true,
+      json: async () => ({
+        candidates: [
+          {
+            content: {
+              parts: [
+                {
+                  text: JSON.stringify({
+                    subject: 'Bolna AI Voice API v2 × Aarav',
+                    body: 'Hi Prateek,\n\nSaw Bolna Voice API v2 [1] and your work at Zomato [2]. I reduced webhook latency by 34% at Razorpay.\n\nOpen to a 10-minute chat?\n\nBest,\nAarav',
+                  }),
+                },
+              ],
+            },
+          },
+        ],
+      }),
+    };
+  };
+
+  const draft = await composeDraft({
+    profile: PROFILE,
+    startup: STARTUP,
+    founder: FOUNDER,
+    tone: 'builder',
+    geminiApiKey: 'fake-gemini-key',
+    fetchImpl: mockFetch,
+  });
+
+  assert.ok(calledUrl.includes('generativelanguage.googleapis.com'));
+  assert.equal(draft.generator, 'gemini-2.5-flash');
+  assert.ok(draft.body.includes('[1]'));
+  assert.equal(lintDraft(draft).ok, true);
+});
+
+test('composeDraft falls back to pastCompanies/education/hiring when no dated hook exists', async () => {
+  const founderNoHook = {
+    id: 'f-no-hook',
+    name: 'Riya Sen',
+    education: [{ text: 'IIT Delhi', sourceUrl: 'https://acme.ai/about', confidence: 'high' }],
+    pastCompanies: [{ text: 'Flipkart', sourceUrl: 'https://acme.ai/about', confidence: 'high' }],
+    publicHooks: [],
+  };
+  const draft = await composeDraft({
+    profile: PROFILE,
+    startup: STARTUP,
+    founder: founderNoHook,
+    tone: 'crisp',
+    geminiApiKey: '',
+  });
+  assert.equal(Boolean(draft.insufficientFacts), false);
+  assert.ok(draft.body.includes('Flipkart'));
+  assert.ok(draft.footnotes.length >= 1);
+  assert.equal(lintDraft(draft).ok, true);
+});
+
+test('composeDraft returns insufficientFacts when no verified facts exist (never invents)', async () => {
+  const emptyStartup = {
+    id: 'empty-co',
+    name: 'Empty Co',
+    sector: 'AI',
+    stackSignals: [],
+    entryLevelFriendly: { flag: false },
+  };
+  const emptyFounder = {
+    id: 'empty-f',
+    name: 'Unknown Founder',
+    education: [],
+    pastCompanies: [],
+    publicHooks: [],
+  };
+  const draft = await composeDraft({
+    profile: PROFILE,
+    startup: emptyStartup,
+    founder: emptyFounder,
+    tone: 'crisp',
+    geminiApiKey: '',
+  });
+  assert.equal(draft.insufficientFacts, true);
+  assert.equal(draft.footnotes.length, 0);
+  assert.equal(draft.body, '');
 });
 
 test('sendTestEmail falls back to dry-run when Brevo env is missing and strips footnotes', async () => {
@@ -53,10 +141,10 @@ test('sendTestEmail falls back to dry-run when Brevo env is missing and strips f
   if (prevKey) process.env.BREVO_API_KEY = prevKey;
 });
 
-test('sendTestEmail enforces server-side TEST_RECIPIENT_EMAIL and cannot be overridden', async () => {
+test('sendTestEmail enforces server-side TEST_RECIPIENT_EMAIL and omits sender when BREVO_SENDER_EMAIL is unset', async () => {
   process.env.BREVO_API_KEY = 'fake-key';
-  process.env.BREVO_SENDER_EMAIL = 'sender@example.com';
-  process.env.TEST_RECIPIENT_EMAIL = 'owner@example.com';
+  delete process.env.BREVO_SENDER_EMAIL;
+  process.env.TEST_RECIPIENT_EMAIL = 'samarthnagpal070@gmail.com';
 
   let capturedBody = null;
   const mockFetch = async (_url, opts) => {
@@ -64,7 +152,6 @@ test('sendTestEmail enforces server-side TEST_RECIPIENT_EMAIL and cannot be over
     return { ok: true, json: async () => ({ messageId: 'msg-999' }) };
   };
 
-  // Even if caller passes extra fields, recipient is strictly TEST_RECIPIENT_EMAIL
   const res = await sendTestEmail({
     subject: 'Hello',
     body: 'Hi there [1].',
@@ -75,56 +162,10 @@ test('sendTestEmail enforces server-side TEST_RECIPIENT_EMAIL and cannot be over
 
   assert.equal(res.mode, 'brevo');
   assert.equal(res.messageId, 'msg-999');
-  assert.deepEqual(capturedBody.to, [{ email: 'owner@example.com' }]);
+  assert.equal(capturedBody.sender, undefined);
+  assert.deepEqual(capturedBody.to, [{ email: 'samarthnagpal070@gmail.com' }]);
   assert.equal(capturedBody.headers['X-Footnote-Test'], 'true');
 
   delete process.env.BREVO_API_KEY;
-  delete process.env.BREVO_SENDER_EMAIL;
   delete process.env.TEST_RECIPIENT_EMAIL;
-});
-
-test('composeDraft falls back to pastCompanies/education/hiring when no dated hook exists', () => {
-  const founderNoHook = {
-    id: 'f-no-hook',
-    name: 'Riya Sen',
-    education: [{ text: 'IIT Delhi', sourceUrl: 'https://acme.ai/about', confidence: 'high' }],
-    pastCompanies: [{ text: 'Flipkart', sourceUrl: 'https://acme.ai/about', confidence: 'high' }],
-    publicHooks: [],
-  };
-  const draft = composeDraft({
-    profile: PROFILE,
-    startup: STARTUP,
-    founder: founderNoHook,
-    tone: 'crisp',
-  });
-  assert.equal(Boolean(draft.insufficientFacts), false);
-  assert.ok(draft.body.includes('Flipkart'));
-  assert.ok(draft.footnotes.length >= 1);
-  assert.equal(lintDraft(draft).ok, true);
-});
-
-test('composeDraft returns insufficientFacts when no verified facts exist (never invents)', () => {
-  const emptyStartup = {
-    id: 'empty-co',
-    name: 'Empty Co',
-    sector: 'AI',
-    stackSignals: [],
-    entryLevelFriendly: { flag: false },
-  };
-  const emptyFounder = {
-    id: 'empty-f',
-    name: 'Unknown Founder',
-    education: [],
-    pastCompanies: [],
-    publicHooks: [],
-  };
-  const draft = composeDraft({
-    profile: PROFILE,
-    startup: emptyStartup,
-    founder: emptyFounder,
-    tone: 'crisp',
-  });
-  assert.equal(draft.insufficientFacts, true);
-  assert.equal(draft.footnotes.length, 0);
-  assert.equal(draft.body, '');
 });

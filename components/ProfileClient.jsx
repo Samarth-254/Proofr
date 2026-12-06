@@ -57,6 +57,13 @@ export default function ProfileClient({ initialProfile }) {
       }
       const parsed = parseCvText(fullText);
       setWhatWeRead(parsed.whatWeRead);
+
+      // Store PDF locally on server (/private/uploads)
+      const fd = new FormData();
+      fd.append('file', file);
+      const upRes = await fetch('/api/cv-upload', { method: 'POST', body: fd });
+      const upOk = upRes.ok;
+
       setProfile((prev) => ({
         ...prev,
         name: parsed.name || prev.name,
@@ -67,7 +74,12 @@ export default function ProfileClient({ initialProfile }) {
         spikes: parsed.spikes.length ? parsed.spikes : prev.spikes,
         signature: prev.signature || (parsed.name ? `Best,\n${parsed.name}` : ''),
       }));
-      setToast({ type: 'ok', msg: 'CV parsed in browser (file never uploaded). Review & save below.' });
+      setToast({
+        type: 'ok',
+        msg: upOk
+          ? 'CV parsed & stored locally on server. Review & save below.'
+          : 'CV parsed locally. Review & save below.',
+      });
     } catch (err) {
       setToast({ type: 'error', msg: `Could not parse PDF: ${err.message}` });
     } finally {

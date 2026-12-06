@@ -58,7 +58,8 @@ export async function POST(req) {
         const startup = startupMap.get(founder.startupId);
         if (!startup) continue;
 
-        const composed = composeDraft({ profile, startup, founder, tone });
+        const composed = await composeDraft({ profile, startup, founder, tone });
+        if (composed.insufficientFacts) continue;
         const saved = await repo.upsertDraft(workspace.id, {
           founderId: fId,
           ...composed,
